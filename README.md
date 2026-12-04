@@ -17,3 +17,9 @@ licença LGPL-2.1 (`vendor/SOUNDTOUCH-LICENSE.txt`).
 
 Em cada música, o botão **Ouvir o mapa** toca o mapa com piano simples e clique, no BPM escolhido
 (botões − / + ou **Toque no tempo**). O BPM fica salvo no aparelho.
+
+## Percepção
+
+Treino de ouvido em níveis, com XP, estrelas, sequência de dias, meta diária, desafio do dia e conquistas
+(progresso salvo no aparelho). Trilhas: acordes em números (1, 4, 5, 6…), progressões (incluindo ditado),
+notas na escala, maior ou menor e intervalos. 8 de 10 acertos liberam o próximo nível.
