@@ -64,6 +64,7 @@ body.culto .emenda .meta{display:block}
 body.culto .top h1::after{content:" · culto";color:var(--ch);font-weight:600}
 .ext{margin-top:16px;border:1px dashed var(--line);border-radius:12px;padding:10px 14px;background:var(--card)}.ext p{margin:0 0 8px}.ext .meta{margin:8px 0 0;font-size:14px}
 dialog .ext{margin-top:10px}
+.pill.lx{color:var(--acc);border-color:var(--acc)}
 
 .top h1 span{font-weight:400;color:var(--mut)}
 .ctl{display:flex;gap:6px;flex-wrap:wrap}
@@ -274,10 +275,11 @@ function list(){
  const cu=ccHit(q);if(cu){q="";bid=cu;view="song";render();scrollTo(0,0);return}
  const t=nrm(q).trim().split(/\s+/).filter(Boolean);
  bl=ORDER.filter(k=>{if(!t.length)return true;const s=BANK[k],hay=nrm([s.t,s.n,s.a,(s.al||[]).join(" ")].join(" "));return t.every(w=>hay.includes(w))});
+ LXM=new Set();if(t.length){const ex=lxHits(q).filter(k=>!bl.includes(k));ex.forEach(k=>LXM.add(k));bl=bl.concat(ex)}
  if(t.length){const ph=t.join(" "),sc=k=>{const s=BANK[k],tt=nrm(s.t+" "+(s.n||""));return tt.startsWith(ph)?0:tt.includes(ph)?1:nrm((s.al||[]).join("|")).includes(ph)?2:3};bl=bl.map(k=>[sc(k),k]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])}
  const np=Object.values(BANK).filter(s=>s.p).length;
- m.innerHTML='<div class="head"><div style="flex:1 1 300px"><h2>Banco de músicas</h2><div class="meta">'+bl.length+' de '+ORDER.length+' músicas · '+SETS.length+' repertórios · '+np+' a confirmar</div></div></div>'+
- '<div class="bank">'+bl.map(k=>{const s=BANK[k],n=(PLAYED[k]||[]).length;return '<button class="card" data-b="'+k+'"><b>'+esc(s.t)+'</b><span>'+esc([s.n?"“"+s.n+"”":"",s.a].filter(Boolean).join(" · ")||" ")+'</span><span class="row">'+(s.o?'<i class="k">'+s.o+(s.mi?"m":"")+'</i>':'')+(n?'<i>'+n+'× tocada</i>':'')+(s.p?'<i class="pill warn">a confirmar</i>':'')+(s.nc?'<i class="pill">sem cifra</i>':'')+'</span></button>'}).join("")+'</div>'+
+ m.innerHTML='<div class="head"><div style="flex:1 1 300px"><h2>Banco de músicas</h2><div class="meta">'+bl.length+' de '+ORDER.length+' músicas · '+SETS.length+' repertórios · '+np+' a confirmar</div><div class="meta" id="lxs">'+lxStatus()+'</div></div></div>'+
+ '<div class="bank">'+bl.map(k=>{const s=BANK[k],n=(PLAYED[k]||[]).length;return '<button class="card" data-b="'+k+'"><b>'+esc(s.t)+'</b><span>'+esc([s.n?"“"+s.n+"”":"",s.a].filter(Boolean).join(" · ")||" ")+'</span><span class="row">'+(s.o?'<i class="k">'+s.o+(s.mi?"m":"")+'</i>':'')+(n?'<i>'+n+'× tocada</i>':'')+(LXM.has(k)?'<i class="pill lx">achou no trecho</i>':'')+(s.p?'<i class="pill warn">a confirmar</i>':'')+(s.nc?'<i class="pill">sem cifra</i>':'')+'</span></button>'}).join("")+'</div>'+
  (bl.length?'':'<p class="note">Nada no banco com “'+esc(q)+'”.</p>')+(q.trim()?extHTML(q,true):'');
  m.querySelectorAll(".card").forEach(b=>b.onclick=()=>{bid=b.dataset.b;view="song";render();scrollTo(0,0)});bindExt(m,q)}
 const hs=h=>{if(location.hash!==h)history.replaceState(null,"",h)};
@@ -357,6 +359,7 @@ function picker(cb,noKey,ttl){openDlg('<h3>'+(ttl||'Puxar música')+'</h3><div c
  const draw=()=>{const t=nrm(pq.value).trim().split(/\s+/).filter(Boolean);
   const r=ORDER.filter(k=>{const s=BANK[k],h=nrm([s.t,s.n,s.a,(s.al||[]).join(" ")].join(" "));return t.every(w=>h.includes(w))}).slice(0,40);
   const c0=ccHit(pq.value);if(c0&&!r.includes(c0))r.unshift(c0);
+  lxHits(pq.value).forEach(k=>{if(!r.includes(k)&&r.length<40)r.push(k)});
   pl.innerHTML=r.map(k=>{const s=BANK[k];return '<button type="button" data-b="'+k+'"><b>'+esc(s.t)+'</b><small>'+esc([s.a,okey(s)].filter(Boolean).join(" · "))+'</small></button>'}).join("")||'<p class="meta">Nada encontrado.</p>';
   if(!noKey&&pq.value.trim())pl.innerHTML+=extHTML(pq.value,false);
   pl.querySelectorAll("button[data-b]").forEach(b=>b.onclick=()=>noKey?(closeDlg(),cb(b.dataset.b)):keyPick(b.dataset.b,cb));bindExt(pl,pq.value)};
@@ -454,6 +457,34 @@ function ligar(t,id){const ap=nrm(t).replace(/\s+/g," ").trim(),s=BANK[id];
  openDlg('<h3>Pronto</h3><p>Agora “'+esc(t)+'” acha <b>'+esc(s.t)+'</b> neste aparelho.</p><p class="meta">Para valer para todo mundo, mande para quem cuida do banco: entra em <code>apelidos</code> da música no musicas.json.</p><div class="acts"><button type="button" class="go" id="lnW">Enviar no WhatsApp</button><button type="button" id="lnO">Abrir a música</button></div>',d=>{
   d.querySelector("#lnW").onclick=()=>{wa("🔎 Apelido novo para "+s.t+" ("+id+"): \""+ap+"\"\n"+SITE+"#m/"+id);closeDlg()};
   d.querySelector("#lnO").onclick=()=>{closeDlg();q=t;bid=id;view="song";render();scrollTo(0,0)}})}
+
+// ---------- Busca dentro da letra ----------
+// As letras NÃO ficam no banco nem no site. Cada aparelho consulta o LRCLIB (base aberta de letras, lrclib.net)
+// devagar, em segundo plano, e guarda só um índice de busca (texto minúsculo, sem acento) no próprio aparelho.
+let LXM=new Set(),LX={v:1,d:{}},lxRun=false;
+try{const o=JSON.parse(localStorage.getItem("ss-lx")||"null");if(o&&o.v==1)LX=o}catch(e){}
+const lxN=s=>nrm(s).replace(/[^a-z0-9 ]+/g," ").replace(/\s+/g," ").trim();
+function lxSave(){try{localStorage.setItem("ss-lx",JSON.stringify(LX))}catch(e){}}
+function lxHits(v){const ph=lxN(v);if(ph.length<8||ph.split(" ").length<2)return[];const tk=ph.split(" ").filter(w=>w.length>2),A=[],B=[];
+ for(const id of ORDER){const x=LX.d[id];if(!x||!x.l)continue;if(x.l.includes(ph))A.push(id);else if(tk.length>=3&&tk.every(w=>x.l.includes(w)))B.push(id)}return A.concat(B)}
+function lxStatus(){const n=ORDER.length,f=ORDER.filter(k=>LX.d[k]&&LX.d[k].l).length,c=ORDER.filter(k=>LX.d[k]).length;
+ if(!n)return"";if(c<n)return"Busca por trecho da letra: preparando neste aparelho ("+c+" de "+n+")…"+(navigator.onLine===false?" (sem internet agora)":"");
+ return"Busca por trecho da letra: "+f+" de "+n+" músicas."}
+async function lxOne(id){const s=BANK[id],t=lxN((s.n||s.t).replace(/\(.*?\)/g,"")),a=lxN(s.a||""),w2=t.split(" ").slice(0,2).join(" ");
+ const r=await fetch("https://lrclib.net/api/search?q="+encodeURIComponent(t+" "+a));if(r.status==429)return"wait";if(!r.ok)return"err";
+ const L=(await r.json()).filter(y=>y.plainLyrics&&lxN(y.trackName).startsWith(w2));
+ const h=L.find(y=>a&&lxN(y.artistName).includes(a.split(" ")[0]))||L[0];
+ LX.d[id]=h?{l:lxN(h.plainLyrics),at:Date.now()}:{l:"",at:Date.now()};return"ok"}
+function lxStart(){if(lxRun)return;if(!ORDER.length){setTimeout(lxStart,3000);return}
+ const old=Date.now()-30*864e5,todo=ORDER.filter(k=>!LX.d[k]||(!LX.d[k].l&&LX.d[k].at<old)).sort((a,b)=>(PLAYED[b]||[]).length-(PLAYED[a]||[]).length);if(!todo.length)return;lxRun=true;let i=0,wait=1200;
+ const tick=async()=>{if(i>=todo.length||navigator.onLine===false){lxRun=false;lxSave();return}
+  let r;try{r=await lxOne(todo[i])}catch(e){r="err"}
+  if(r=="wait"){wait=Math.min(wait*2,20000)}else{i++;wait=1200;if(i%5==0)lxSave()}
+  const el=document.getElementById("lxs");if(el)el.textContent=lxStatus();
+  if(i>=todo.length){lxRun=false;lxSave();if(el)el.textContent=lxStatus();return}setTimeout(tick,wait)};
+ tick()}
+addEventListener("online",()=>lxStart());
+setTimeout(lxStart,4000);
 // ---------- Identificador de tom ----------
 const K=document.getElementById("k");let kOn=false,kCh=[],kMin=false;
 const KN=i=>NF[md(i)]=="Gb"?"F#":NF[md(i)];

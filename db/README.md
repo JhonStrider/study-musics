@@ -75,3 +75,7 @@ Para mudar um repertório ou corrigir uma música, edite o JSON e faça o commit
 - **+ Música**, **Emendar** e **Editar** guardam a mudança só no aparelho (o repertório aparece como "editado"). **Desfazer edições** volta ao que está no arquivo.
 - **Novo** cria um repertório no aparelho ("criado aqui"). **Enviar** manda a lista no WhatsApp com um link que abre o mesmo repertório em outro aparelho.
 - Para tornar oficial: em **Editar**, toque em **Copiar para o banco** e cole o bloco em `repertorios.json`.
+
+## Busca por trecho da letra
+
+As letras não ficam neste repositório. Cada aparelho consulta o [LRCLIB](https://lrclib.net) (base aberta de letras) devagar, em segundo plano, na primeira vez que abre o app com internet, e guarda só um índice de busca no próprio aparelho. Leva uns 4 minutos; as músicas mais tocadas entram primeiro. Música que o LRCLIB não tem é tentada de novo depois de 30 dias. Para essas, use o botão **Já sei qual é** (vira apelido).
