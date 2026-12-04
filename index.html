@@ -111,6 +111,38 @@ body.culto .mpb,body.culto #stMini{display:none}
 .pmfb{margin-top:14px;font:800 22px Archivo;text-align:center}.pmfb.ok{color:#2e7d32}.pmfb.no{color:#c62828}.pmcmp{justify-content:center;margin-top:10px}
 .pmend{text-align:center;max-width:560px;margin:20px auto}.pmstars span{font-size:64px;color:var(--line)}.pmstars span.on{color:#f5a623}.pmend h2{font:800 34px Archivo;margin:4px 0}.pmgain{font:700 20px Archivo;color:var(--acc)}.pmunl{font:800 20px Archivo;color:#2e7d32}.pmach{font:600 17px Archivo}.pmend .acts{justify-content:center}
 @media (max-width:700px){.pmhud{grid-template-columns:1fr 1fr}.pmrk{grid-column:1/-1}}
+/* ---- layout enxuto ---- */
+header{transition:transform .22s ease}header.hide{transform:translateY(-105%)}
+.xtra{display:none;gap:6px;flex-wrap:wrap;align-items:center;flex-basis:100%;padding-top:6px}header.open .xtra{display:flex}.xl{font:600 13px Archivo;color:var(--mut);margin-left:4px}
+.lists button i{font-style:normal;margin-right:4px}.lists .sm{display:none}
+.sub .nc{display:none}.sub.open .nc{display:flex}#moreB{min-width:44px;font-size:20px;line-height:1}.sub.open #moreB{background:var(--ink);color:var(--bg)}
+.ajp,.stp{top:calc(var(--hh,0px) + 6px)}header.hide~main .ajp,header.hide~main .stp{top:6px}
+@media (min-width:1000px){.xtra{display:flex;flex-basis:auto;padding-top:0}#cfgB{display:none}.sub .nc{display:flex}#moreB{display:none}}
+@media (max-width:700px){
+ header{padding:8px 10px 6px}.top h1{display:none}.top{gap:6px}
+ .ctl{gap:5px;width:100%}.ctl button{min-height:40px;font-size:15px;padding:0 10px}.ctl #cfgB{margin-left:auto}
+ #tabs{position:fixed;left:0;right:0;bottom:0;z-index:7;display:grid;grid-template-columns:repeat(5,1fr);gap:0;background:var(--card);border-top:1px solid var(--line);padding:4px 2px calc(4px + env(safe-area-inset-bottom))}
+ #tabs button{display:flex;flex-direction:column;align-items:center;gap:1px;border:0;background:none;min-height:50px;padding:2px 0;font:600 11px Archivo;color:var(--mut);border-radius:10px}
+ #tabs button i{font-size:21px;margin:0}#tabs button.on{background:none;color:var(--acc)}#tabs button.on i{transform:scale(1.12)}#tabs .lg{display:none}#tabs .sm{display:inline}
+ body{padding-bottom:calc(70px + env(safe-area-inset-bottom))}
+ body nav.pg{bottom:calc(62px + env(safe-area-inset-bottom));padding:6px 10px;background:none}body nav.pg button{min-height:44px;font-size:15px;max-width:44%;box-shadow:0 2px 10px #0002}
+ .sub{gap:6px;margin-top:6px;flex-wrap:wrap}.sub .sel{flex:1 1 0;min-width:0;font-size:15px;min-height:42px}.sub>button{min-height:42px;padding:0 12px;font-size:15px}
+ .sub .nc{flex-basis:100%;gap:6px}.sub .nc button{flex:1 1 auto;min-height:40px;font-size:14px}
+ .set{flex-wrap:nowrap;margin-top:6px}.set button{flex:none;white-space:nowrap;min-height:38px;font-size:14px}
+ .head .fb{min-height:34px;font-size:13px;padding:0 10px}
+ .mpb{gap:6px;padding:6px 8px}.mpb label.ajb{font-size:13px}.mpnow{flex-basis:100%;margin-left:0}
+ #stMini{bottom:calc(122px + env(safe-area-inset-bottom))}
+ dialog{margin:auto 0 0;width:100vw;max-width:100vw;border-radius:18px 18px 0 0;max-height:88vh;padding:16px 14px calc(16px + env(safe-area-inset-bottom))}
+ body.culto{padding-bottom:0}body.culto nav.pg{bottom:0;padding-bottom:calc(6px + env(safe-area-inset-bottom))}
+}
+.mpo{display:none}.mpx{display:contents}
+body[data-v=treino] header .ctl{display:none}
+@media (max-width:700px){
+ .mpo{display:inline-flex;align-items:center;min-height:44px;font-size:15px}.mpx{display:none}.mpb.open .mpx{display:flex;flex-wrap:wrap;gap:6px;flex-basis:100%;align-items:center}
+ body[data-v=treino] header{display:none}
+ #tabs{transform:none}
+}
+ @media (max-width:700px){.pmlv button{min-width:46px;min-height:52px;padding:4px 6px}}
 
 .top h1 span{font-weight:400;color:var(--mut)}
 .ctl{display:flex;gap:6px;flex-wrap:wrap}
@@ -180,15 +212,12 @@ nav.pg button{pointer-events:auto;min-height:52px;font-size:17px;max-width:46%;o
 <header>
   <div class="top">
     <h1>Meu Repertório</h1>
-    <div class="lists" id="tabs"><button data-v="set">Repertórios</button><button data-v="bank">Banco</button><button data-v="studio">Estúdio</button><button data-v="treino">Percepção</button><button data-v="k">Qual o tom?</button></div>
+    <nav class="lists" id="tabs"><button data-v="set"><i>📋</i><span>Repertórios</span></button><button data-v="bank"><i>🎼</i><span>Banco</span></button><button data-v="studio"><i>🎧</i><span>Estúdio</span></button><button data-v="treino"><i>👂</i><span>Percepção</span></button><button data-v="k"><i>🎤</i><span class="lg">Qual o tom?</span><span class="sm">Tom</span></button></nav>
     <div class="ctl">
       <button id="mode" aria-label="Alternar acordes e graus">Acordes</button>
-      <button id="tDn" aria-label="Meio tom abaixo">−½</button>
-      <button id="tUp" aria-label="Meio tom acima">+½</button>
-      <button id="fDn" aria-label="Diminuir fonte">A−</button>
-      <button id="fUp" aria-label="Aumentar fonte">A+</button>
-      <button id="capoB" aria-label="Capotraste">Capo</button>
       <button id="culto" aria-label="Modo Culto">Modo Culto</button>
+      <button id="cfgB" aria-expanded="false" aria-label="Mais ajustes">Ajustes ▾</button>
+      <div class="xtra"><span class="xl">Tom</span><button id="tDn" aria-label="Meio tom abaixo">−½</button><button id="tUp" aria-label="Meio tom acima">+½</button><span class="xl">Letra</span><button id="fDn" aria-label="Diminuir fonte">A−</button><button id="fUp" aria-label="Aumentar fonte">A+</button><button id="capoB" aria-label="Capotraste">Capo</button></div>
     </div>
   </div>
   <div class="sub" id="sub"></div>
@@ -288,12 +317,12 @@ function after(s){
 function tabs(){document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.v==(view=="song"?"bank":view)))}
 function render(){
  document.documentElement.style.setProperty("--fs",fs*(culto?1.35:1));
- document.getElementById("mode").textContent=MODES[mode];tabs();updCtl();if(MP.on&&view!="set"&&view!="song")mpStop();if(aj){ajView();return}
+ document.getElementById("mode").textContent=MODES[mode];tabs();updCtl();document.body.dataset.v=view;if(MP.on&&view!="set"&&view!="song")mpStop();if(aj){ajView();return}
  const p=document.getElementById("prev"),n=document.getElementById("next");
  if(view=="set"){
   const L=SETS[li],S=L.S;if(cur>=S.length)cur=0;
   sub.innerHTML='<select id="pick" class="inp sel" aria-label="Escolher repertório">'+SETS.map((x,i)=>'<option value="'+i+'"'+(i==li?" selected":"")+'>'+esc(x.d+" · "+(GL[x.g]||x.g)+(x.loc?" · criado aqui":x.ov?" · editado":""))+'</option>').join("")+'</select>'+
-   '<button id="addB" title="Puxar uma música agora">+ Música</button><span class="nc"><button id="edB">Editar</button><button id="newB">Novo</button><button id="shB">Enviar</button><button id="cfB">Como foi?</button></span>';
+   '<button id="addB" title="Puxar uma música agora">+ Música</button><button id="moreB" aria-label="Mais opções do repertório">⋯</button><span class="nc"><button id="edB">Editar</button><button id="newB">Novo</button><button id="shB">Enviar</button><button id="cfB">Como foi?</button></span>';
   document.getElementById("pick").onchange=e=>{li=+e.target.value;cur=0;render();scrollTo(0,0)};
   bindSetBar();
   let lg="";set.innerHTML=S.map((x,i)=>{let h="";if(x.g&&x.g!=lg){h+='<span class="grp">'+esc(x.g)+'</span>';lg=x.g}
@@ -478,7 +507,7 @@ function editor(){const L=SETS[li],W=L.S.map(x=>({...x}));let delArm=false;
     SETS.splice(SETS.indexOf(L),1);try{localStorage.setItem("ss-sets",JSON.stringify(SETS.filter(x=>x.loc)))}catch(e){}reindex();li=0;cur=0;closeDlg();render()};
    d.querySelector("#eCp").onclick=async e=>{sync();const j=JSON.stringify(repJSON({...L,S:W}),null,2);try{await navigator.clipboard.writeText(j);e.target.textContent="Copiado ✓"}catch(_){e.target.textContent="Não deu para copiar"}}});
  draw()}
-function bindSetBar(){const $=i=>document.getElementById(i);$("addB").onclick=()=>picker(addToSet);$("edB").onclick=editor;$("newB").onclick=novo;$("shB").onclick=enviar;$("cfB").onclick=comoFoi}
+function bindSetBar(){const $=i=>document.getElementById(i);$("moreB").onclick=()=>sub.classList.toggle("open");$("addB").onclick=()=>picker(addToSet);$("edB").onclick=editor;$("newB").onclick=novo;$("shB").onclick=enviar;$("cfB").onclick=comoFoi}
 
 // Modo Culto e capo
 let culto=false;try{culto=localStorage.getItem("ss-culto")=="1"}catch(e){}
@@ -901,13 +930,14 @@ function mpStop(){MP.on=false;clearInterval(MP.tm);MP.line=null;m.querySelectorA
 function mpUI(){const b=document.getElementById("mpGo");if(b)b.textContent=MP.on?"■ Parar":"▶ Ouvir o mapa";const n=document.getElementById("mpNow");if(n&&!MP.on)n.innerHTML=""}
 function mpHTML(s){const id=idOf(s),bpm=mpBpm(id);if(MP.id!=id){MP.sec=-1}
  return '<div class="mpb"><button type="button" id="mpGo" class="go">'+(MP.on&&MP.id==id?"■ Parar":"▶ Ouvir o mapa")+'</button>'+
-  '<span class="mpt"><button type="button" id="mpDn">−</button><b id="mpBpm">'+bpm+'</b> BPM<button type="button" id="mpUp">+</button><button type="button" id="mpTap">Toque no tempo</button></span>'+
+  '<button type="button" id="mpOpt" class="mpo" aria-label="Opções do Ouvir o mapa">'+bpm+' BPM ▾</button><span class="mpx"><span class="mpt"><button type="button" id="mpDn">−</button><b id="mpBpm">'+bpm+'</b> BPM<button type="button" id="mpUp">+</button><button type="button" id="mpTap">Toque no tempo</button></span>'+
   '<select id="mpSec" class="inp"><option value="-1">Tudo</option>'+s.s.map((x,i)=>'<option value="'+i+'"'+(MP.sec==i?' selected':'')+'>'+esc(x[0])+'</option>').join("")+'</select>'+
-  '<label class="ajb"><input type="checkbox" id="mpLp"'+(MP.loop?' checked':'')+'> repetir</label><label class="ajb"><input type="checkbox" id="mpCk"'+(MP.click?' checked':'')+'> clique</label><label class="ajb"><input type="checkbox" id="mpPi"'+(MP.piano?' checked':'')+'> piano</label>'+
+  '<label class="ajb"><input type="checkbox" id="mpLp"'+(MP.loop?' checked':'')+'> repetir</label><label class="ajb"><input type="checkbox" id="mpCk"'+(MP.click?' checked':'')+'> clique</label><label class="ajb"><input type="checkbox" id="mpPi"'+(MP.piano?' checked':'')+'> piano</label></span>'+
   '<span class="mpnow" id="mpNow"></span></div>'}
 function mpBind(s,base){const id=idOf(s),$=i=>document.getElementById(i);if(!$("mpGo"))return;
  const setB=v=>{v=Math.max(30,Math.min(220,Math.round(v)));try{localStorage.setItem("ss-bpm-"+id,v)}catch(e){}
-  if(MP.on&&MP.id==id){const ctx=MP.ctx,pos=(ctx.currentTime-MP.t0)*MP.bpm/60;MP.t0=ctx.currentTime-pos*60/v}MP.bpm=v;$("mpBpm").textContent=v};
+  if(MP.on&&MP.id==id){const ctx=MP.ctx,pos=(ctx.currentTime-MP.t0)*MP.bpm/60;MP.t0=ctx.currentTime-pos*60/v}MP.bpm=v;$("mpBpm").textContent=v;$("mpOpt").textContent=v+" BPM ▾"};
+ $("mpOpt").onclick=()=>{const b=$("mpOpt").closest(".mpb");b.classList.toggle("open")};
  $("mpGo").onclick=()=>MP.on&&MP.id==id?mpStop():mpStart(s,base);
  $("mpDn").onclick=()=>setB(mpBpm(id)-2);$("mpUp").onclick=()=>setB(mpBpm(id)+2);
  $("mpTap").onclick=()=>{const t=performance.now();MP.taps=MP.taps.filter(x=>t-x<2500);MP.taps.push(t);if(MP.taps.length>=3){const d=(MP.taps[MP.taps.length-1]-MP.taps[0])/(MP.taps.length-1);setB(60000/d)}if(MP.taps.length>8)MP.taps.shift()};
@@ -1024,6 +1054,18 @@ function pmBindHome(){m.querySelectorAll(".pmlv button").forEach(b=>b.onclick=()
 function pmKey(e){if(!PR||PR.done)return;const k=e.key,q=PR.qs[PR.i];
  if(k==" "){e.preventDefault();pmPlay(q.snd(q.ans))}else if(k=="Enter"&&PR.pick!=null){e.preventDefault();pmNext()}
  else if(/^[1-9]$/.test(k)&&PR.pick==null){e.preventDefault();const b=m.querySelectorAll(".pmopts button[data-o],.pmopts button[data-d]")[+k-1];b&&b.click()}}
+
+// ---------- Layout: painel de ajustes que abre, topo que some ao rolar ----------
+{const hd=document.querySelector("header"),cb=document.getElementById("cfgB");
+ cb.onclick=()=>{const o=hd.classList.toggle("open");cb.setAttribute("aria-expanded",o);cb.textContent=o?"Ajustes ▴":"Ajustes ▾";hd.classList.remove("hide")};
+ let ly=scrollY,acc=0;addEventListener("scroll",()=>{const y=scrollY,d=y-ly;ly=y;if(hd.classList.contains("open")||dlg.open)return;
+  acc=(d>0)==(acc>0)?acc+d:d;if(y<80||acc<-24)hd.classList.remove("hide");else if(acc>36)hd.classList.add("hide")},{passive:true});
+ const ro=new (window.ResizeObserver||function(){this.observe=()=>{}})(()=>document.documentElement.style.setProperty("--hh",hd.offsetHeight+"px"));ro.observe(hd)}
+
+// no celular a barra de abas fica fora do topo (o topo some ao rolar; as abas ficam)
+{const tb=document.getElementById("tabs"),top=document.querySelector("header .top"),mq=window.matchMedia?matchMedia("(max-width:700px)"):{matches:false,addListener(){}};
+ const place=()=>{if(mq.matches){if(tb.parentNode!==document.body)document.body.appendChild(tb)}else if(tb.parentNode!==top)top.insertBefore(tb,top.querySelector(".ctl"))};
+ place();mq.addEventListener?mq.addEventListener("change",place):mq.addListener(place)}
 // ---------- Identificador de tom ----------
 const K=document.getElementById("k");let kOn=false,kCh=[],kMin=false;
 const KN=i=>NF[md(i)]=="Gb"?"F#":NF[md(i)];
