@@ -152,14 +152,18 @@ function shOf(s,key){if(!key||!s.o)return 0;const r=key.match(/^([A-G][#b]?)/);i
 const kn=(s,d)=>s.o?tn(s.o,d,sharpOf(s,d))+(s.mi?"m":""):"–";
 // música em foco (repertório ou banco)
 function CS(){if(view=="bank"||view=="song"){return{s:BANK[bid],sh:0,key:null}}const L=SETS[li],x=L.S[cur],s=BANK[x.b];return{s,sh:shOf(s,x.k),key:x.k,g:x.g}}
-function chip(w,s,d,sh){const c=fromDeg(w,s.o,d,sh),g=w;return '<span class="c">'+esc(mode==1?g:c)+(mode==2?'<small>'+esc(g)+'</small>':'')+'</span>'}
+// grau simples para o dia a dia: só o número (b7, #4 quando é emprestado), sem baixo nem qualidade
+const NUM={I:1,II:2,III:3,IV:4,V:5,VI:6,VII:7};
+const simple=w=>{const r=w.match(/^(b|#)?(VII|VI|V|IV|III|II|I)/);return r?(r[1]||"")+NUM[r[2]]:w};
+function chip(w,s,d,sh){const c=fromDeg(w,s.o,d,sh),g=simple(w);return '<span class="c">'+esc(mode==1?g:c)+(mode==2?'<small>'+esc(g)+'</small>':'')+'</span>'}
 // linha com tempo estimado ("IV~4 I~4"): vira dois compassos, cada acorde no compasso em que entra
 function bars(l){const it=l.trim().split(/\s+/).filter(t=>t!="_").map(t=>{const r=t.match(/^(.*)~(\d+)$/);return r?{c:r[1],w:+r[2]}:{c:t,w:0}});
  const U=it.reduce((a,x)=>a+x.w,0),B=[[],[]];let p=0;
  it.forEach(x=>{if(!x.w){(B[1].length?B[1]:B[0]).push(x.c);return}B[p<U/2?0:1].push(x.c);p+=x.w});
  return B.map(b=>b.length?b.join(" "):"%").join(" | ")}
+const dedup=ws=>mode==1?ws.filter((w,i)=>!(isCh(w)&&i>0&&isCh(ws[i-1])&&simple(w)===simple(ws[i-1]))):ws;
 function line(l,d,s,sh){if(/~\d/.test(l))l=bars(l);
- return '<div class="ln">'+l.split("|").map(b=>'<span class="bar">'+b.trim().split(/\s+/).map(w=>isCh(w)?chip(w,s,d,sh):w=="%"?'<span class="x rp" title="repete o acorde anterior">%</span>':'<span class="x">'+esc(w)+'</span>').join("")+'</span>').join("")+'</div>'}
+ return '<div class="ln">'+l.split("|").map(b=>'<span class="bar">'+dedup(b.trim().split(/\s+/)).map(w=>isCh(w)?chip(w,s,d,sh):w=="%"?'<span class="x rp" title="repete o acorde anterior">%</span>':'<span class="x">'+esc(w)+'</span>').join("")+'</span>').join("")+'</div>'}
 const pname=L=>L.g+" "+L.d.slice(0,5);
 function song(s,base){
  const d=base+off,sh=s.o?sharpOf(s,d):false,key=kn(s,d);
