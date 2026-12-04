@@ -44,7 +44,7 @@ Para mudar um repertório ou corrigir uma música, edite o JSON e faça o commit
   - `nota` numa seção: aviso curto que aparece embaixo do nome da seção (ex.: `"só voz e teclado"`).
   - `aConfirmar` e `obs`: versão ainda não confirmada.
   - `semCifra`: ainda não tem mapa de acordes.
-- `apelidos` serve para a busca. Escreva em minúsculas e sem acento.
+- `apelidos` serve para a busca. Escreva em minúsculas e sem acento. Pode ser um trecho que o grupo usa para lembrar a música (o botão **Já sei qual é** do app manda esses trechos no WhatsApp).
 - Só harmonia, sem letra.
 
 ## repertorios.json

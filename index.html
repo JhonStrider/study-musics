@@ -62,6 +62,8 @@ body.culto .grid{grid-template-columns:1fr}
 body.culto #tabs,body.culto .sub .nc,body.culto .riff,body.culto .foot,body.culto .played,body.culto .meta,body.culto .fb,body.culto .road,body.culto #tDn,body.culto #tUp,body.culto #fDn,body.culto #fUp,body.culto #capoB{display:none}
 body.culto .emenda .meta{display:block}
 body.culto .top h1::after{content:" · culto";color:var(--ch);font-weight:600}
+.ext{margin-top:16px;border:1px dashed var(--line);border-radius:12px;padding:10px 14px;background:var(--card)}.ext p{margin:0 0 8px}.ext .meta{margin:8px 0 0;font-size:14px}
+dialog .ext{margin-top:10px}
 
 .top h1 span{font-weight:400;color:var(--mut)}
 .ctl{display:flex;gap:6px;flex-wrap:wrap}
@@ -178,6 +180,7 @@ function load(M,Rp){
  SETS.forEach(L=>{L.S0=L.S.map(x=>({...x}));try{const ov=localStorage.getItem("ss-ov-"+L.id);if(ov){L.S=JSON.parse(ov).filter(x=>BANK[x.b]);L.ov=1}}catch(e){}});
  try{JSON.parse(localStorage.getItem("ss-sets")||"[]").forEach(L=>{L.S=L.S.filter(x=>BANK[x.b]);L.loc=1;SETS.push(L)})}catch(e){}
  reindex();
+ try{const al=JSON.parse(localStorage.getItem("ss-al")||"{}");for(const k in al)if(BANK[k])BANK[k].al=[...new Set([...(BANK[k].al||[]),...al[k]])]}catch(e){}
  ORDER=Object.keys(BANK).sort((a,b)=>BANK[a].t.localeCompare(BANK[b].t,"pt"))}
 function reindex(){SETS.sort((a,b)=>b.iso.localeCompare(a.iso)||(b.loc?1:0)-(a.loc?1:0));PLAYED={};SETS.forEach((L,li)=>L.S.forEach((x,i)=>(PLAYED[x.b]=PLAYED[x.b]||[]).push({li,i,k:x.k})))}
 let view="set",li=0,cur=0,secI=-1,capo=0,bid=null,q="",bl=[],off=0,fs=1,mode=0;
@@ -256,8 +259,8 @@ function render(){
  }else if(view=="bank"){
   sub.innerHTML='<input id="q" class="inp" type="search" placeholder="Buscar música, cantor ou trecho do nome…" value="'+esc(q)+'" autocomplete="off" autocorrect="off" spellcheck="false">';
   set.hidden=true;document.querySelector("nav.pg").hidden=true;
-  const qi=document.getElementById("q");qi.oninput=()=>{q=qi.value;list();hs(q?"#banco?q="+encodeURIComponent(q):"#banco")};
-  list();hs(q?"#banco?q="+encodeURIComponent(q):"#banco");
+  const qi=document.getElementById("q");qi.oninput=()=>{q=qi.value;list();if(view=="bank")hs(q?"#banco?q="+encodeURIComponent(q):"#banco")};
+  list();if(view=="bank")hs(q?"#banco?q="+encodeURIComponent(q):"#banco");
  }else if(view=="song"){
   const s=BANK[bid],i=bl.indexOf(bid);
   sub.innerHTML='<button id="bk">‹ Banco'+(q?' · “'+esc(q)+'”':'')+'</button>';document.getElementById("bk").onclick=()=>{view="bank";render();scrollTo(0,0)};
@@ -268,14 +271,15 @@ function render(){
   hs("#m/"+bid);
  }}
 function list(){
+ const cu=ccHit(q);if(cu){q="";bid=cu;view="song";render();scrollTo(0,0);return}
  const t=nrm(q).trim().split(/\s+/).filter(Boolean);
  bl=ORDER.filter(k=>{if(!t.length)return true;const s=BANK[k],hay=nrm([s.t,s.n,s.a,(s.al||[]).join(" ")].join(" "));return t.every(w=>hay.includes(w))});
  if(t.length){const ph=t.join(" "),sc=k=>{const s=BANK[k],tt=nrm(s.t+" "+(s.n||""));return tt.startsWith(ph)?0:tt.includes(ph)?1:nrm((s.al||[]).join("|")).includes(ph)?2:3};bl=bl.map(k=>[sc(k),k]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])}
  const np=Object.values(BANK).filter(s=>s.p).length;
  m.innerHTML='<div class="head"><div style="flex:1 1 300px"><h2>Banco de músicas</h2><div class="meta">'+bl.length+' de '+ORDER.length+' músicas · '+SETS.length+' repertórios · '+np+' a confirmar</div></div></div>'+
  '<div class="bank">'+bl.map(k=>{const s=BANK[k],n=(PLAYED[k]||[]).length;return '<button class="card" data-b="'+k+'"><b>'+esc(s.t)+'</b><span>'+esc([s.n?"“"+s.n+"”":"",s.a].filter(Boolean).join(" · ")||" ")+'</span><span class="row">'+(s.o?'<i class="k">'+s.o+(s.mi?"m":"")+'</i>':'')+(n?'<i>'+n+'× tocada</i>':'')+(s.p?'<i class="pill warn">a confirmar</i>':'')+(s.nc?'<i class="pill">sem cifra</i>':'')+'</span></button>'}).join("")+'</div>'+
- (bl.length?'':'<p class="note">Nada encontrado. Tente outra palavra.</p>');
- m.querySelectorAll(".card").forEach(b=>b.onclick=()=>{bid=b.dataset.b;view="song";render();scrollTo(0,0)})}
+ (bl.length?'':'<p class="note">Nada no banco com “'+esc(q)+'”.</p>')+(q.trim()?extHTML(q,true):'');
+ m.querySelectorAll(".card").forEach(b=>b.onclick=()=>{bid=b.dataset.b;view="song";render();scrollTo(0,0)});bindExt(m,q)}
 const hs=h=>{if(location.hash!==h)history.replaceState(null,"",h)};
 function save(){try{localStorage.setItem("ss-off",off);localStorage.setItem("ss-fs",fs);localStorage.setItem("ss-mode",mode)}catch(e){}}
 function go(i){if(view=="song"){const j=bl.indexOf(bid)+(i-cur);if(j>=0&&j<bl.length){bid=bl[j];render();scrollTo(0,0)}return}
@@ -348,12 +352,14 @@ function addToSet(b,k){const L=SETS[li],t=BANK[b],at=L.S.length?cur+1:0;if(k==ok
  L.S.splice(at,0,{b,k,g:L.S[cur]?.g||"",o:""});saveSet(L);reindex();li=SETS.indexOf(L);cur=at;closeDlg();render();scrollTo(0,0)}
 
 // puxar música: busca por texto ou voz, depois escolhe o tom
-function picker(cb){openDlg('<h3>Puxar música</h3><div class="srch"><input id="pq" class="inp" type="search" placeholder="Nome, trecho ou cantor…" autocomplete="off" autocorrect="off" spellcheck="false">'+(SR?'<button type="button" id="mic" title="Falar o nome da música">🎤</button>':'')+'</div><div id="pl" class="plist"></div>',d=>{
+function picker(cb,noKey,ttl){openDlg('<h3>'+(ttl||'Puxar música')+'</h3><div class="srch"><input id="pq" class="inp" type="search" placeholder="Nome, trecho ou cantor…" autocomplete="off" autocorrect="off" spellcheck="false">'+(SR?'<button type="button" id="mic" title="Falar o nome da música">🎤</button>':'')+'</div><div id="pl" class="plist"></div>',d=>{
  const pq=d.querySelector("#pq"),pl=d.querySelector("#pl");
  const draw=()=>{const t=nrm(pq.value).trim().split(/\s+/).filter(Boolean);
   const r=ORDER.filter(k=>{const s=BANK[k],h=nrm([s.t,s.n,s.a,(s.al||[]).join(" ")].join(" "));return t.every(w=>h.includes(w))}).slice(0,40);
+  const c0=ccHit(pq.value);if(c0&&!r.includes(c0))r.unshift(c0);
   pl.innerHTML=r.map(k=>{const s=BANK[k];return '<button type="button" data-b="'+k+'"><b>'+esc(s.t)+'</b><small>'+esc([s.a,okey(s)].filter(Boolean).join(" · "))+'</small></button>'}).join("")||'<p class="meta">Nada encontrado.</p>';
-  pl.querySelectorAll("button").forEach(b=>b.onclick=()=>keyPick(b.dataset.b,cb))};
+  if(!noKey&&pq.value.trim())pl.innerHTML+=extHTML(pq.value,false);
+  pl.querySelectorAll("button[data-b]").forEach(b=>b.onclick=()=>noKey?(closeDlg(),cb(b.dataset.b)):keyPick(b.dataset.b,cb));bindExt(pl,pq.value)};
  pq.oninput=draw;draw();setTimeout(()=>pq.focus(),60);
  const mic=d.querySelector("#mic");if(mic)mic.onclick=()=>{try{const r=new SR();r.lang="pt-BR";r.interimResults=false;mic.classList.add("on");
   r.onresult=e=>{pq.value=e.results[0][0].transcript;draw()};r.onend=()=>mic.classList.remove("on");r.onerror=()=>mic.classList.remove("on");r.start()}catch(e){mic.classList.remove("on")}}})}
@@ -430,6 +436,24 @@ document.getElementById("culto").onclick=()=>{culto=!culto;try{localStorage.setI
 
 // funciona sem internet depois da primeira visita (GitHub Pages)
 if("serviceWorker" in navigator&&location.protocol=="https:"&&/github\.io$/.test(location.hostname))addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
+
+// ---------- Achar música por um trecho ----------
+// A letra não fica no banco: o app manda o trecho para a busca do Cifra Club ou do Google.
+// Quem achar a música pode ligar o trecho a ela (vira apelido neste aparelho).
+function ccHit(v){const r=String(v||"").match(/cifraclub\.com\.br\/([^\/?#\s]+\/[^\/?#\s]+)/i);if(!r)return null;const u=r[1].toLowerCase();return Object.keys(BANK).find(k=>(BANK[k].u||"").toLowerCase()==u)||null}
+function extHTML(v,link){return '<div class="ext"><p>'+(link?'Lembra só de um trecho? ':'Não achou? ')+'Procure “'+esc(v.trim())+'”:</p><div class="chips2"><button type="button" data-x="cc">No Cifra Club ↗</button><button type="button" data-x="gg">No Google ↗</button>'+(link?'<button type="button" data-x="ln">Já sei qual é</button>':'')+'</div>'+
+ '<p class="meta">Achou a música lá? Copie o endereço da página do Cifra Club e cole aqui na busca: se ela estiver no banco, abre direto.</p></div>'}
+function bindExt(root,v){const t=String(v||"").trim();if(!t)return;const $=x=>root.querySelector('.ext [data-x="'+x+'"]');
+ const cc=$("cc"),gg=$("gg"),ln=$("ln");
+ if(cc)cc.onclick=()=>window.open("https://www.cifraclub.com.br/?q="+encodeURIComponent(t),"_blank","noopener");
+ if(gg)gg.onclick=()=>window.open("https://www.google.com/search?q="+encodeURIComponent('"'+t+'" cifra'),"_blank","noopener");
+ if(ln)ln.onclick=()=>picker(id=>ligar(t,id),true,"Qual música tem “"+esc(t)+"”?")}
+function ligar(t,id){const ap=nrm(t).replace(/\s+/g," ").trim(),s=BANK[id];
+ try{const al=JSON.parse(localStorage.getItem("ss-al")||"{}");al[id]=[...new Set([...(al[id]||[]),ap])];localStorage.setItem("ss-al",JSON.stringify(al))}catch(e){}
+ s.al=[...new Set([...(s.al||[]),ap])];
+ openDlg('<h3>Pronto</h3><p>Agora “'+esc(t)+'” acha <b>'+esc(s.t)+'</b> neste aparelho.</p><p class="meta">Para valer para todo mundo, mande para quem cuida do banco: entra em <code>apelidos</code> da música no musicas.json.</p><div class="acts"><button type="button" class="go" id="lnW">Enviar no WhatsApp</button><button type="button" id="lnO">Abrir a música</button></div>',d=>{
+  d.querySelector("#lnW").onclick=()=>{wa("🔎 Apelido novo para "+s.t+" ("+id+"): \""+ap+"\"\n"+SITE+"#m/"+id);closeDlg()};
+  d.querySelector("#lnO").onclick=()=>{closeDlg();q=t;bid=id;view="song";render();scrollTo(0,0)}})}
 // ---------- Identificador de tom ----------
 const K=document.getElementById("k");let kOn=false,kCh=[],kMin=false;
 const KN=i=>NF[md(i)]=="Gb"?"F#":NF[md(i)];
