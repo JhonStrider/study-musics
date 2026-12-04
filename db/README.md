@@ -1,4 +1,4 @@
-# Banco de dados do Repertório Mananciais
+# Banco de dados do Meu Repertório
 
 A aplicação (`index.html`) não tem dados dentro dela: ao abrir, ela lê estes dois arquivos.
 
@@ -21,7 +21,6 @@ Para mudar um repertório ou corrigir uma música, edite o JSON e faça o commit
       "tom": "E",
       "sustenidos": true,
       "cifraclub": "bruna-olly/vem-espirito-de-deus",
-      "roteiro": "Verso → Refrão → …",
       "secoes": [
         { "nome": "Verso", "deixa": "Aqui eu vim…", "graus": "IV V/VII | I ; IV V/VII | VIm7" },
         { "nome": "Interlúdio", "graus": "I IIIm7 | IV9", "repete": "2x" }
@@ -32,6 +31,7 @@ Para mudar um repertório ou corrigir uma música, edite o JSON e faça o commit
 }
 ```
 
+- `secoes` traz cada parte da música **uma vez só** (Verso, Refrão, Ponte…), sem a ordem da gravação: no culto a ordem é livre. Partes repetidas ou que são um pedaço de outra ficam numa só.
 - A chave (`vem-espirito-de-deus`) é o **id** da música. É ele que os repertórios usam.
 - `tom` é o tom original da cifra. Em música menor, termina com `m` (ex.: `"Em"`), e o grau `I` é a tônica menor.
 - `graus` pode trazer o **tempo estimado** de cada acorde: `IV7M/I~4 I~4` quer dizer que cada acorde ocupa metade da linha (cada linha soma 8). O app mostra cada linha como dois compassos e coloca cada acorde no compasso em que ele entra (`%` = repete o acorde anterior). `_` no começo marca anacruse e é ignorado na tela. O tempo é calculado pela posição dos acordes sobre as sílabas na cifra do Cifra Club, então é uma aproximação. Para corrigir, basta mudar os números.

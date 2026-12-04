@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Repertório Mananciais</title>
+<title>Meu Repertório</title>
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Mananciais">
+<meta name="apple-mobile-web-app-title" content="Repertório">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Archivo+Narrow:wght@600;700&display=swap" rel="stylesheet">
 <style>
@@ -142,7 +142,7 @@ nav.pg button{pointer-events:auto;min-height:52px;font-size:17px;max-width:46%;o
 <body>
 <header>
   <div class="top">
-    <h1>Mananciais</h1>
+    <h1>Meu Repertório</h1>
     <div class="lists" id="tabs"><button data-v="set">Repertórios</button><button data-v="bank">Banco</button><button data-v="k">Qual o tom?</button></div>
     <div class="ctl">
       <button id="mode" aria-label="Alternar acordes e graus">Acordes</button>
@@ -181,7 +181,7 @@ const nrm=s=>(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
 const GL={Quarta:"Sala de Quarta",Sexta:"Sala de Sexta",Geral:"Sala de Oração (Geral)"};
 function load(M,Rp){
  for(const [id,x] of Object.entries(M.musicas)){const tom=x.tom||"",mi=/m$/.test(tom);
-  BANK[id]={t:x.titulo,n:x.nomeOficial,a:x.artista,o:tom?tom.replace(/m$/,""):null,mi:mi?1:0,od:x.tomPelosAcordes,sp:x.sustenidos,u:x.cifraclub,road:x.roteiro,
+  BANK[id]={t:x.titulo,n:x.nomeOficial,a:x.artista,o:tom?tom.replace(/m$/,""):null,mi:mi?1:0,od:x.tomPelosAcordes,sp:x.sustenidos,u:x.cifraclub,
    s:x.secoes?x.secoes.map(c=>[c.nome,c.deixa||"",c.graus.replace(/\s*;\s*/g,";").replace(/\s*\|\s*/g,"|"),c.repete,c.nota||""]):null,
    tb:(x.secoes||[]).filter(c=>c.tab).map(c=>c.nome),raw:x.secoes||null,nc:x.semCifra,p:x.aConfirmar,pn:x.obs,al:x.apelidos||[]}}
  SETS=Rp.repertorios.slice().sort((a,b)=>b.data.localeCompare(a.data)).map(r=>{const[y,mo,da]=r.data.split("-");
@@ -190,7 +190,7 @@ function load(M,Rp){
  SETS.forEach(L=>{L.S0=L.S.map(x=>({...x}));try{const ov=localStorage.getItem("ss-ov-"+L.id);if(ov){L.S=JSON.parse(ov).filter(x=>BANK[x.b]);L.ov=1}}catch(e){}});
  try{JSON.parse(localStorage.getItem("ss-sets")||"[]").forEach(L=>{L.S=L.S.filter(x=>BANK[x.b]);L.loc=1;SETS.push(L)})}catch(e){}
  reindex();
- for(const id in BANK){const B=BANK[id];if(!B.s)continue;B.s0=B.s.map(c=>c.slice());try{const f=JSON.parse(localStorage.getItem("ss-fix-"+id)||"null");if(f){B.s=B.s.map((c,i)=>f[i]!=null?[c[0],c[1],f[i].replace(/\s*;\s*/g,";").replace(/\s*\|\s*/g,"|"),c[3],c[4]]:c);B.fx=1}}catch(e){}}
+ for(const id in BANK){const B=BANK[id];if(!B.s)continue;B.s0=B.s.map(c=>c.slice());try{const f=JSON.parse(localStorage.getItem("ss-fix-"+id)||"null");if(f&&f.length==B.s.length){B.s=B.s.map((c,i)=>f[i]!=null?[c[0],c[1],f[i].replace(/\s*;\s*/g,";").replace(/\s*\|\s*/g,"|"),c[3],c[4]]:c);B.fx=1}}catch(e){}}
  try{const al=JSON.parse(localStorage.getItem("ss-al")||"{}");for(const k in al)if(BANK[k])BANK[k].al=[...new Set([...(BANK[k].al||[]),...al[k]])]}catch(e){}
  ORDER=Object.keys(BANK).sort((a,b)=>BANK[a].t.localeCompare(BANK[b].t,"pt"))}
 function reindex(){SETS.sort((a,b)=>b.iso.localeCompare(a.iso)||(b.loc?1:0)-(a.loc?1:0));PLAYED={};SETS.forEach((L,li)=>L.S.forEach((x,i)=>(PLAYED[x.b]=PLAYED[x.b]||[]).push({li,i,k:x.k})))}
@@ -225,7 +225,7 @@ function song(s,base,it){
  if(s.pn)h+='<p class="note warnt">'+esc(s.pn)+'</p>';
  if(!s.s){h+='<p class="note">Ainda não tenho o mapa de acordes desta música.</p><div class="foot">'+(s.u?'<a href="https://www.cifraclub.com.br/'+s.u+'/" target="_blank" rel="noopener">Abrir no Cifra Club ↗</a>':'<a href="https://www.cifraclub.com.br/?q='+encodeURIComponent(s.n||s.t)+'" target="_blank" rel="noopener">Procurar no Cifra Club ↗</a>')+'<a href="https://www.youtube.com/results?search_query='+encodeURIComponent((s.n||s.t)+" "+(s.a||""))+'" target="_blank" rel="noopener">Procurar no YouTube ↗</a></div>'}
  else{
- h+=(s.road?'<p class="road"><strong>Roteiro:</strong> '+esc(s.road)+'</p>':'')+'<div class="grid">'+
+ h+='<div class="grid">'+
  s.s.map(([lb,cue,ls,x,nt])=>'<section class="sec"><h3>'+esc(lb)+(cue?' <i>'+esc(cue)+'</i>':'')+(x?'<em>'+x+'</em>':'')+((s.tb||[]).includes(lb)?'<a class="tb" href="https://www.cifraclub.com.br/'+s.u+'/" target="_blank" rel="noopener" title="Tab no tom original ('+s.o+')">TAB ↗</a>':'')+'</h3>'+(nt?'<div class="nota">'+esc(nt)+'</div>':'')+
    (/→/.test(ls)?'<div class="note" style="margin:0">'+esc(ls.replace(/(\S+)$/,w=>isCh(w)&&mode!=1?fromDeg(w,s.o,d,sh):w))+'</div>':ls.split(";").map(l=>line(l,d,s,sh)).join(""))+'</section>').join("")+'</div>'+
  '<div class="riff"><h3>Meus riffs e anotações <span>Escreva ou cole a sua tab aqui; fica salvo neste aparelho.'+(s.tb&&s.tb.length?' A tab do Cifra Club está no tom original ('+s.o+(s.mi?'m':'')+').':'')+'</span><button id="cp">Copiar</button></h3><textarea id="nt" spellcheck="false" autocapitalize="off" autocorrect="off" placeholder="e|----------------|&#10;B|----------------|&#10;G|----------------|&#10;D|----------------|&#10;A|----------------|&#10;E|----------------|"></textarea></div>'+

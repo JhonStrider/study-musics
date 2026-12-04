@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2026-11-26",
+ "atualizado": "2026-12-04",
  "sobre": "Banco de músicas. Acordes em graus relativos ao 'tom' (I = tônica; em música menor, I = tônica menor). Compassos separados por ' | ', linhas por ' ; '. Nada de letra, só harmonia.",
  "musicas": {
   "a-fe": {
@@ -9,7 +9,6 @@
    "tom": "E",
    "tomPelosAcordes": true,
    "cifraclub": "na-graca/a-fe",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 3 → Parte 4 → Parte 5 → Interlúdio → Parte 1 → Parte 2 → Parte 3 → Parte 4 → Parte 6 → Parte 7 → Parte 8 → Ponte → Parte 9 ×2 → Parte 10 → Parte 11 → Parte 12 → Parte 13",
    "secoes": [
     {
      "nome": "Intro",
@@ -27,35 +26,30 @@
     },
     {
      "nome": "Parte 3",
-     "deixa": "Sim eu…",
-     "graus": "V/VII~2 VIm~2 IV~1 I~3"
+     "deixa": "A fé…",
+     "graus": "V/VII~2 VIm~1 IV~2 I~3 ; V/VII~2 VIm~3 IV~3 ; _ I~8"
     },
     {
      "nome": "Parte 4",
      "deixa": "A fé…",
-     "graus": "V~2 VIm~1 IV~2 I~3 ; V/VII~3 VIm~2 IV~3 ; _ I~8"
-    },
-    {
-     "nome": "Parte 5",
-     "deixa": "A fé…",
-     "graus": "V/VII~2 VIm~1 IV~2 I~3 ; V/VII~2 VIm~3 IV~3 ; _ I~8"
+     "graus": "V~2 VIm~1 IV~2 I~3 ; V/VII~2 VIm~3 IV~3 ; _ I~8 ; V~2 VIm~1 IV~2 I~3 ; V/VII~3 VIm~2 IV~3 ; _ I~8"
     },
     {
      "nome": "Interlúdio",
      "graus": "VIm IV I ; VIm IV I V/VII"
     },
     {
-     "nome": "Parte 6",
+     "nome": "Parte 5",
      "deixa": "A fé…",
      "graus": "V/VII~2 VIm~1 IV~2 I~3 ; V~2 VIm~3 IV~3 ; _ I~8"
     },
     {
-     "nome": "Parte 7",
+     "nome": "Parte 6",
      "deixa": "Se o…",
      "graus": "IV~4 VIm~1 V~3 ; _ VIm~3 V~2 IV~3 ; _ IV~2 VIm~1 V~1 IIIm~1 VIm~3 ; _ V~2 IV~6"
     },
     {
-     "nome": "Parte 8",
+     "nome": "Parte 7",
      "deixa": "Se o…",
      "graus": "IV~4 VIm~1 V~3 ; _ VIm~3 V~2 IV~3 ; IIIm~1 IV~2 VIm~1 V~2 VIm~2 ; _ V~2 IV~6 ; VIm~1 V~1 IIIm~2 IV~4"
     },
@@ -64,28 +58,14 @@
      "graus": "IV I V I IV I V/VII VIm ; IV I V I IV I V VIm V"
     },
     {
-     "nome": "Parte 9",
+     "nome": "Parte 8",
      "deixa": "Porque te…",
      "graus": "IV~2 V~2 VIm~2 V/VII~2 ; _ I~5 IV~3 ; _ V~2 VIm~3 V/VII~3 ; _ I~8"
     },
     {
-     "nome": "Parte 10",
-     "deixa": "Se o…",
-     "graus": "IV~5 V~3 ; _ VIm~3 V~2 IV~3 ; IIIm~1 IV~2 VIm~1 V~2 VIm~2 ; _ V~2 IV~6 ; VIm~2 V~1 IIIm~1 IV~4"
-    },
-    {
-     "nome": "Parte 11",
-     "deixa": "A fé…",
-     "graus": "V~2 VIm~1 IV~2 I~3 ; V/VII~2 VIm~3 IV~3 ; _ I~8 ; V~2 VIm~1 IV~2 I~3 ; V/VII~3 VIm~2 IV~3 ; _ I~8"
-    },
-    {
-     "nome": "Parte 12",
+     "nome": "Parte 9",
      "deixa": "É nela…",
      "graus": "_ VIm~3 IV~1 I~1 V~3"
-    },
-    {
-     "nome": "Parte 13",
-     "graus": "VIm IV I V"
     }
    ],
    "apelidos": [
@@ -99,7 +79,6 @@
    "tom": "Am",
    "tomPelosAcordes": true,
    "cifraclub": "felipe-rodrigues/alem-do-impossivel",
-   "roteiro": "Primeira Parte → Refrão",
    "secoes": [
     {
      "nome": "Primeira Parte",
@@ -122,7 +101,6 @@
    "tom": "C",
    "tomPelosAcordes": true,
    "cifraclub": "fernandinho/todas-as-coisas",
-   "roteiro": "Intro → Primeira Parte → Refrão → Primeira Parte → Refrão → Interlúdio → Refrão → Parte 1 → Refrão Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -150,11 +128,6 @@
      "nome": "Refrão Final",
      "deixa": "Tudo entregarei…",
      "graus": "I~5 IV~3 ; V/VII~4 VIm7~4 ; I~3 IV9~5 ; IIm7~3 V/VII~2 I~3"
-    },
-    {
-     "nome": "Refrão Final",
-     "deixa": "Tudo entregarei…",
-     "graus": "I~5 IV~3 ; V/VII~4 VIm7~4 ; I~3 IV~5 ; IIm7~3 V/VII~2 I~3"
     }
    ],
    "apelidos": [
@@ -166,7 +139,6 @@
    "artista": "Nair Nany",
    "tom": "G#m",
    "cifraclub": "nair-nany/o-que-seria-de-mim-jesus-ta-la",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 3 → Parte 4 → Parte 5 → Parte 6 → Parte 7 → Parte 8 → Parte 9 → Parte 10 → Parte 11 → Parte 12",
    "secoes": [
     {
      "nome": "Intro",
@@ -184,51 +156,21 @@
     },
     {
      "nome": "Parte 3",
-     "deixa": "Não é…",
-     "graus": "Im~2 bIII~2 Vm~2 IV~2 ; Im~2 bIII~2 Vm~2 IV~2"
-    },
-    {
-     "nome": "Parte 4",
-     "deixa": "O nome…",
-     "graus": "Im~2 bIII~2 Vm~2 IV~2 ; Im~2 bIII~2 Vm~4"
-    },
-    {
-     "nome": "Parte 5",
-     "deixa": "Jesus…",
-     "graus": "IV~8 ; _ Im~2 bIII~2 Vm~4"
-    },
-    {
-     "nome": "Parte 6",
-     "deixa": "Jesus…",
-     "graus": "IV~8"
-    },
-    {
-     "nome": "Parte 7",
      "deixa": "Nas horas…",
      "graus": "Im~1 bIII~1 Vm~1 IV~5 ; Im~2 bIII~3 Vm~3 ; _ IV~8 ; Im~1 bIII~1 Vm~2 IV~4 ; Im~1 bIII~2 Vm~2 IV~3"
     },
     {
-     "nome": "Parte 8",
+     "nome": "Parte 4",
+     "deixa": "Jesus…",
+     "graus": "IV~8 ; _ Im~2 bIII~2 Vm~4"
+    },
+    {
+     "nome": "Parte 5",
      "deixa": "Jesus…",
      "graus": "Im~8 ; bIII~2 Vm~6 ; IV~2 Im~6 ; bIII~2 Vm~3 IV~3"
     },
     {
-     "nome": "Parte 9",
-     "deixa": "Nas horas…",
-     "graus": "Im~1 bIII~1 Vm~2 IV~4 ; Im~2 bIII~3 Vm~3 ; _ IV~8 ; Im~1 bIII~1 Vm~2 IV~4 ; Im~1 bIII~2 Vm~2 IV~3"
-    },
-    {
-     "nome": "Parte 10",
-     "deixa": "Jesus…",
-     "graus": "Im~8 ; bIII~2 Vm~6 ; IV~3 Im~5 ; bIII~2 Vm~3 IV~3"
-    },
-    {
-     "nome": "Parte 11",
-     "deixa": "O nome…",
-     "graus": "_ Im~2 bIII~1 Vm~2 IV~3 ; _ Im~2 bIII~1 Vm~2 IV~3 ; _ Im~2 bIII~1 Vm~2 IV~3 ; _ Im~2 bIII~1 Vm~2 IV~3"
-    },
-    {
-     "nome": "Parte 12",
+     "nome": "Parte 6",
      "deixa": "O que…",
      "graus": "_ Im~8 ; _ bIII~2 bVII~2 IV~4 ; _ Im~8 ; _ bIII~2 bVII~2 IV~4 ; _ Im~8 ; _ bIII~2 bVII~2 IV~4 ; _ Im~8 ; _ bIII~2 bVII~2 IV~4"
     }
@@ -242,7 +184,6 @@
    "artista": "Gabriela Gomes",
    "tom": "Dm",
    "cifraclub": "gabriela-gomes/deus-provera",
-   "roteiro": "Intro → Primeira Parte → Segunda Parte → Refrão → Intro → Segunda Parte → Refrão ×2 → Parte 1 → Ponte ×3 → Refrão → Intro",
    "secoes": [
     {
      "nome": "Intro",
@@ -265,7 +206,7 @@
      "graus": "Im7~8 ; bVI2~8 ; bIII~8 ; bVII~8 ; Im7~8 ; bVI2~8 ; bIII~8 ; bVII~8"
     },
     {
-     "nome": "Segunda Parte",
+     "nome": "Segunda Parte 2",
      "deixa": "Eu posso…",
      "graus": "Im7~5 bVI2~3 ; _ bIII~8 ; _ bVII~5 Im7~3 ; _ bVI2~8 ; _ bIII~4 bVII~4 ; _ bVI2~8"
     },
@@ -279,7 +220,7 @@
      "graus": "_ IVm~8 ; _ Im7~8 ; _ bIII~8 ; _ bVII~8 ; _ IVm~8 ; _ Im7~8 ; _ bIII~8 ; _ bVII~8"
     },
     {
-     "nome": "Intro",
+     "nome": "Intro 2",
      "deixa": "Oh, oh…",
      "graus": "Im7~2 bVI2~3 Im7~3"
     }
@@ -293,7 +234,6 @@
    "artista": "Dunamis",
    "tom": "E",
    "cifraclub": "dunamis-movement/sobre-as-aguas",
-   "roteiro": "Intro → Primeira Parte → Refrão → Solo 1 → Primeira Parte → Refrão ×2 → Interlúdio → Solo 2 ×2 → Solo 2 → Refrão → Refrão Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -305,12 +245,12 @@
      "graus": "_ IV~2 V~1 VIm~5 ; IV~2 V~3 VIm~3 ; _ IV~2 V~1 VIm~5 ; _ IV~2 V~2 VIm~4 ; _ IV~2 V~3 IIm~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão / Refrão Final",
      "deixa": "Não tenho…",
      "graus": "_ I~2 IV~6 ; VIm~3 IV~5 ; _ I~2 IV~6 ; VIm~3 IV~5"
     },
     {
-     "nome": "Solo 1",
+     "nome": "Solo",
      "graus": "IV V VIm ; IV V I7M IIm"
     },
     {
@@ -323,19 +263,9 @@
      "graus": "V~3 VIm~5 ; IV~3 I~5 ; V~3 VIm~5 ; IV~4 I~4"
     },
     {
-     "nome": "Solo 2",
-     "deixa": "Nada vai…",
-     "graus": "V~3 VIm~5 ; IV~3 I~5 ; V~3 VIm~5 ; IV~3 I~2 V~3"
-    },
-    {
      "nome": "Refrão",
      "deixa": "Não tenho…",
      "graus": "_ I~2 IV~6 ; VIm~3 IV~5 ; _ I/III~2 IV~3 V~3 ; VIm~3 IV~5"
-    },
-    {
-     "nome": "Refrão Final",
-     "deixa": "Não tenho…",
-     "graus": "I~2 IV~6 ; VIm~3 IV~5 ; _ I~2 IV~6 ; VIm~3 IV~5"
     }
    ],
    "apelidos": [
@@ -347,7 +277,6 @@
    "artista": "Aline Barros",
    "tom": "G",
    "cifraclub": "aline-barros/jeova-jireh",
-   "roteiro": "Intro → Primeira Parte ×2 → Refrão → Parte 1 → Parte 2 → Primeira Parte → Parte 3 → Refrão → Parte 1 → Parte 4 → Parte 5 → Parte 6 ×3 → Parte 7 → Refrão → Parte 1 → Parte 8",
    "secoes": [
     {
      "nome": "Intro",
@@ -355,52 +284,8 @@
     },
     {
      "nome": "Primeira Parte",
-     "deixa": "O fogo…",
-     "graus": "_ I~8 ; _ IV9~8"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Se eu…",
-     "graus": "V9(11)~3 VIm7~5 ; _ IIIm7~8 ; IV9~8 ; V9(11)~8 ; _ I~8"
-    },
-    {
-     "nome": "Parte 1",
-     "deixa": "Haja o…",
-     "graus": "IV9~8 ; V9(11)~8 ; _ I4~4 I~4 ; _ I4~5 I~3"
-    },
-    {
-     "nome": "Parte 2",
-     "deixa": "Eu não…",
-     "graus": "_ IV9~8 ; V9(11)~8 ; _ I4~4 I~4 ; _ I4~5 I~3"
-    },
-    {
-     "nome": "Parte 3",
      "deixa": "Não estou…",
      "graus": "_ VIm7~8 ; _ I~8 ; _ IV9~8 ; _ IIm7~8"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Temer por…",
-     "graus": "IV9~8 ; V9(11)~3 VIm7~5 ; _ IIIm7~8 ; IV9~8 ; V9(11)~8 ; _ I4~4 I~4 ; _ I4~5 I~3"
-    },
-    {
-     "nome": "Parte 4",
-     "deixa": "Eu não…",
-     "graus": "_ IV9~8 ; _ V9(11)~8 ; _ I4~4 I~4 ; _ I4~5 I~3"
-    },
-    {
-     "nome": "Parte 5",
-     "graus": "IV9 V2 VIm7 I ; IV9 V2 VIm7 I"
-    },
-    {
-     "nome": "Parte 6",
-     "deixa": "A tempestade…",
-     "graus": "IV9~8 ; V2~8 ; VIm7~5 IIIm7~3"
-    },
-    {
-     "nome": "Parte 7",
-     "deixa": "A tempestade…",
-     "graus": "IV9~8 ; V2~8 ; VIm7~5 IIIm7~3 ; _ IV9~8 ; _ V2~8 ; _ VIm7~3 IIIm7~5"
     },
     {
      "nome": "Refrão",
@@ -408,7 +293,21 @@
      "graus": "IV9~8 ; V9(11)~3 VIm7~5 ; _ IIIm7~8 ; IV9~8 ; V9(11)~8 ; _ I~8"
     },
     {
-     "nome": "Parte 8",
+     "nome": "Refrão 2",
+     "deixa": "Temer por…",
+     "graus": "IV9~8 ; V9(11)~3 VIm7~5 ; _ IIIm7~8 ; IV9~8 ; V9(11)~8 ; _ I4~4 I~4 ; _ I4~5 I~3"
+    },
+    {
+     "nome": "Parte 1",
+     "graus": "IV9 V2 VIm7 I ; IV9 V2 VIm7 I"
+    },
+    {
+     "nome": "Parte 2",
+     "deixa": "A tempestade…",
+     "graus": "IV9~8 ; V2~8 ; VIm7~5 IIIm7~3 ; _ IV9~8 ; _ V2~8 ; _ VIm7~3 IIIm7~5"
+    },
+    {
+     "nome": "Parte 3",
      "deixa": "Eu não…",
      "graus": "_ IV9~8 ; V9(11)~8 ; _ I4~4 I~4 ; _ I4~5 I~3 ; IV9~4 V9(11)~4 ; _ VIm7~8 ; _ I~5 IV9~3"
     }
@@ -423,7 +322,6 @@
    "artista": "Lukas Agustinho",
    "tom": "D",
    "cifraclub": "lukas-agustinho/escudo-sou-um-milagre",
-   "roteiro": "Primeira Parte → Parte 1 → Parte 2 → Parte 3 → Refrão → Parte 4 → Refrão 2 → Pós-Refrão → Refrão Final → Parte 5",
    "secoes": [
     {
      "nome": "Primeira Parte",
@@ -469,11 +367,6 @@
      "nome": "Refrão Final",
      "deixa": "Não há…",
      "graus": "_ VIIm~4 #IVm7~4 ; _ V~2 VI~3 II~3 ; _ #IVm7~8 ; _ V~2 VI~3 II~3"
-    },
-    {
-     "nome": "Parte 5",
-     "deixa": "E a…",
-     "graus": "_ VIIm~4 #IVm7~4 ; _ V~3 VI~2 II~3 ; _ #IVm7~8 ; V~2 VI~3 II~3"
     }
    ],
    "apelidos": [
@@ -485,7 +378,6 @@
    "artista": "Eli Soares",
    "tom": "D",
    "cifraclub": "eli-soares/sou-um-milagre",
-   "roteiro": "Intro → Parte 1 ×2 → Pré-Refrão → Refrão → Parte 2 → Pré-Refrão → Refrão → Ponte → Refrão Final → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -511,12 +403,12 @@
      "graus": "I ; I9 I VIm7(11) ; VIm7(13-) VIm7 I ; I9 I VIm7(11) ; IV/V III/bVI"
     },
     {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão 2",
      "deixa": "Haverá milagre…",
      "graus": "_ VIm7~4 VIm7/V~4 ; _ III7/bVI~5 VIm7~3 ; _ IV9~4 I/III~4 ; _ V~2 I7M/V~1 I/VI~1 II/VII~1 IV/II~3 ; _ VIm7~4 VIm7/V~4 ; _ III7/bVI~5 VIm7~3 ; _ I/IV~4 I/III~4 ; _ V~2 I7M/V~1 I/VI~1 II/VII~1 IV/V~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Aquilo que…",
      "graus": "I~2 V/VII~2 VIm7~1 VIm7/V~3 ; IV9~3 V7~2 I~3 ; III4~2 bVIº~2 VIm7~4 ; _ IV9~5 I~3 ; _ IV/V~2 V7~3 I~3"
     },
@@ -545,27 +437,16 @@
    "tom": "E",
    "tomPelosAcordes": true,
    "cifraclub": "gabriel-guedes/vitorioso-es",
-   "roteiro": "Primeira Parte → Parte 1 → Refrão → Segunda Parte → Refrão → Passagem → Ponte → Refrão → Ponte → Solo → Refrão",
    "secoes": [
     {
-     "nome": "Primeira Parte",
-     "deixa": "Lutamos com…",
-     "graus": "I~8 ; VIm7~8 ; _ IV2~8"
+     "nome": "Primeira Parte / Segunda Parte",
+     "deixa": "O inferno…",
+     "graus": "_ I~8 ; VIm7~8 ; _ IV2~8 ; VIm7~8 ; V/VII~2 I5~6 ; _ IV2~2 IIm7(11)~6"
     },
     {
      "nome": "Parte 1",
      "deixa": "Em meio…",
      "graus": "_ VIm7~8 ; V/VII~2 I~6 ; _ IV2~2 IIm7(11)~6"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Vitorioso és…",
-     "graus": "VIm7~5 IV2~3 ; _ I~8 ; _ V4~4 VIm7~4 ; _ IV2~8 ; _ I~8 ; _ V4~5 IV2~3"
-    },
-    {
-     "nome": "Segunda Parte",
-     "deixa": "O inferno…",
-     "graus": "_ I~8 ; VIm7~8 ; _ IV2~8 ; VIm7~8 ; V/VII~2 I5~6 ; _ IV2~2 IIm7(11)~6"
     },
     {
      "nome": "Refrão",
@@ -582,12 +463,12 @@
      "graus": "IV2~8 ; V4~8 ; _ VIm7~8 ; _ IIIm7~8 ; IV2~8 ; V4~8 ; _ VIm7~8 ; _ IIIm7~8"
     },
     {
-     "nome": "Ponte",
+     "nome": "Ponte 2",
      "deixa": "Como um…",
      "graus": "IV2~8 ; V4~8 ; _ VIm7~8 ; _ IIIm7~8 ; IV2~8 ; V4~8 ; _ VIm7~8 ; _ V4~8"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Vitorioso és…",
      "graus": "VIm7~5 IV2~3 ; _ I~8 ; _ V4~4 VIm7~4 ; _ IV2~8 ; _ I~8 ; _ V4~8"
     },
@@ -605,7 +486,6 @@
    "artista": "Adhemar de Campos",
    "tom": "A",
    "cifraclub": "adhemar-de-campos/grande-o-senhor",
-   "roteiro": "Primeira Parte → Refrão ×4",
    "secoes": [
     {
      "nome": "Primeira Parte",
@@ -613,7 +493,7 @@
      "graus": "I9~5 IV9~3 ; _ I9~8 ; _ IV9~4 V/VII~4 ; _ VIm7(11)/III~8 ; V~2 IIm11~1 IIIm~1 IV6(9)~1 V5~3"
     },
     {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte 2",
      "deixa": "Grande é…",
      "graus": "I9~5 IV9~3 ; _ I9~8 ; _ IV9~8 ; V/VII~3 VIm7(11)/III~5 ; _ V~8 ; _ IIm11~2 IIIm~1 IV6(9)~2 V5~3"
     },
@@ -632,36 +512,20 @@
    "artista": "Laura Souguellis",
    "tom": "C",
    "cifraclub": "laura-souguellis/em-teus-bracos",
-   "roteiro": "Intro → Primeira Parte → Pré-Refrão → Refrão → Primeira Parte → Pré-Refrão → Refrão ×2 → Segunda Parte ×2 → Pré-Refrão → Refrão ×2 → Final",
    "secoes": [
     {
      "nome": "Intro",
      "graus": "IV7M I7M IV7M ; I7M IV7M I7M"
     },
     {
-     "nome": "Primeira Parte",
-     "deixa": "Segura estou…",
-     "graus": "IV7M~8 ; _ I7M~8 ; IV7M~8 ; _ I7M~8"
+     "nome": "Primeira Parte / Refrão",
+     "deixa": "O toque…",
+     "graus": "IV7M~8 ; I7M~8 ; _ IV7M~8 ; I7M~8 ; _ IV7M~8"
     },
     {
      "nome": "Pré-Refrão",
      "deixa": "E se…",
      "graus": "_ V/VII~2 VIm~6 ; _ IV7M~5 V~3 ; _ IIIm7~8 ; _ IV7M~4 V~4"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Em Teus…",
-     "graus": "_ IV7M~8 ; _ I7M~8 ; _ IV7M~8 ; _ I7M~8"
-    },
-    {
-     "nome": "Segunda Parte",
-     "deixa": "Recaio em…",
-     "graus": "IV7M~8 ; I7M~8 ; IV7M~8 ; I7M~8"
-    },
-    {
-     "nome": "Final",
-     "deixa": "O toque…",
-     "graus": "IV7M~8 ; I7M~8 ; _ IV7M~8 ; I7M~8 ; _ IV7M~8"
     }
    ],
    "apelidos": [
@@ -673,7 +537,6 @@
    "artista": "Dunamis",
    "tom": "E",
    "cifraclub": "dunamis-movement/o-nome-dele-e-jesus",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 3 → Parte 4 → Parte 5 → Parte 6 → Parte 7 → Parte 8 → Parte 4 → Parte 9 → Parte 10 ×2 → Parte 7 → Parte 8 → Parte 4 → Parte 9",
    "secoes": [
     {
      "nome": "Intro",
@@ -696,37 +559,22 @@
     },
     {
      "nome": "Parte 4",
-     "deixa": "Toda guerra…",
-     "graus": "IV~8 ; _ I~8 ; _ IV~8 ; _ I~4 V~4"
-    },
-    {
-     "nome": "Parte 5",
      "graus": "IV I IV I"
     },
     {
-     "nome": "Parte 6",
+     "nome": "Parte 5",
      "deixa": "O nome…",
      "graus": "_ IV~8 ; _ I~4 V~4 ; _ IV~8 ; V~4 I/III~4"
     },
     {
-     "nome": "Parte 7",
+     "nome": "Parte 6",
      "deixa": "O nome…",
      "graus": "IV~8 ; _ V~4 I~4 ; _ IV~8 ; V~4 I/III~4"
     },
     {
-     "nome": "Parte 8",
+     "nome": "Parte 7",
      "deixa": "O nome…",
      "graus": "IV~8 ; _ V~4 I~4 ; _ VIm~8 ; I~8"
-    },
-    {
-     "nome": "Parte 9",
-     "deixa": "Toda guerra…",
-     "graus": "IV~8 ; _ I~8 ; _ IV~8 ; _ I~8"
-    },
-    {
-     "nome": "Parte 10",
-     "deixa": "O nome…",
-     "graus": "IV~8 ; _ I~4 V~4 ; _ IV~8 ; V~4 I/III~4"
     }
    ],
    "apelidos": [
@@ -738,7 +586,6 @@
    "artista": "Get Worship",
    "tom": "D",
    "cifraclub": "get-worship/sou-grato-por-seu-amor",
-   "roteiro": "Intro → Primeira Parte → Parte 1 → Refrão → Parte 2 → Segunda Parte → Refrão → Parte 2 → Refrão → Parte 2 → Interlúdio → Parte 3 ×4 → Refrão → Parte 2 → Refrão → Parte 2 → Parte 4 → Parte 5 → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -755,7 +602,7 @@
      "graus": "_ VIm~8 ; IV6~4 IIIm~1 V~3 ; _ VIm~5 IV6~3 ; _ V~8"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão / Final",
      "deixa": "Quem sou…",
      "graus": "I~8 ; _ I7M~8 ; _ V~2 IV~6 ; V~3 IV~5"
     },
@@ -782,15 +629,6 @@
      "nome": "Parte 4",
      "deixa": "Vivo estou…",
      "graus": "I~8 ; _ I7M~8 ; _ V~2 IV~6 ; IIIm~3 IIm~5"
-    },
-    {
-     "nome": "Parte 5",
-     "deixa": "Não me…",
-     "graus": "I~8 ; _ I7M~8"
-    },
-    {
-     "nome": "Final",
-     "graus": "I"
     }
    ],
    "apelidos": [
@@ -802,26 +640,10 @@
    "artista": "Renascer Praise",
    "tom": "C",
    "cifraclub": "renascer/mil-graus",
-   "roteiro": "Intro → Parte 1 → SOBRE TODA TERRA → Parte 2 → Refrão → SOBRE TODA TERRA → Parte 2 → Refrão",
    "secoes": [
     {
      "nome": "Intro",
      "graus": "IV I IIIm VIm ; IV I V ; IV I IIIm VIm ; IV I V I"
-    },
-    {
-     "nome": "Parte 1",
-     "deixa": "Na presença…",
-     "graus": "I~8 ; _ IV~2 IIIm~2 VIm~4 ; _ IIm7~3 IIIm~2 IV~3 ; I~8 ; _ IV~2 IIIm~2 VIm~4 ; _ IIm7~3 IIIm~2 IV~3"
-    },
-    {
-     "nome": "SOBRE TODA TERRA",
-     "deixa": "Sobre toda…",
-     "graus": "_ V~3 I~5 ; _ IV~3 V~2 I~3 ; _ V~4 I~4 ; _ IV~3 V~2 I~3 ; _ V~2 I~6 ; _ VI7~3 IIm7~5 ; _ bVII~4 IIm7~4 ; _ III~3 VIm~5"
-    },
-    {
-     "nome": "Parte 2",
-     "deixa": "Eu entro…",
-     "graus": "_ IIm7~4 VIm~4 ; _ IIIm~5 VIm~3 ; _ IIm7~4 VIm~4 ; _ IIIm~3 VIm~5 ; _ IIm7~4 VIm~4 ; _ IIIm~5 VIm~3 ; _ IIm7~4 VIm~4 ; _ IIIm~3 VIm~5 ; _ IIIm~3 VIm~5"
     },
     {
      "nome": "Refrão",
@@ -829,9 +651,14 @@
      "graus": "_ IV~5 I~3 ; _ IIIm~5 VIm~3 ; _ IV~5 I~3 ; _ V~8 ; _ IV~5 I~3 ; _ IIIm~5 VIm~3 ; _ IV~5 I~3 ; _ V~5 I~3 ; I~8 ; _ IV~2 IIIm~2 VIm~4 ; _ IIm7~3 IIIm~2 IV~3 ; I~8 ; _ IV~2 IIIm~2 VIm~4 ; _ IIm7~3 IIIm~2 IV~3"
     },
     {
-     "nome": "Refrão",
-     "deixa": "O som…",
-     "graus": "_ IV~5 I~3 ; _ IIIm~5 VIm~3 ; _ IV~5 I~3 ; _ V~8 ; _ IV~5 I~3 ; _ IIIm~5 VIm~3 ; _ IV~5 I~3 ; _ V~5 I~3"
+     "nome": "SOBRE TODA TERRA",
+     "deixa": "Sobre toda…",
+     "graus": "_ V~3 I~5 ; _ IV~3 V~2 I~3 ; _ V~4 I~4 ; _ IV~3 V~2 I~3 ; _ V~2 I~6 ; _ VI7~3 IIm7~5 ; _ bVII~4 IIm7~4 ; _ III~3 VIm~5"
+    },
+    {
+     "nome": "Parte 1",
+     "deixa": "Eu entro…",
+     "graus": "_ IIm7~4 VIm~4 ; _ IIIm~5 VIm~3 ; _ IIm7~4 VIm~4 ; _ IIIm~3 VIm~5 ; _ IIm7~4 VIm~4 ; _ IIIm~5 VIm~3 ; _ IIm7~4 VIm~4 ; _ IIIm~3 VIm~5 ; _ IIIm~3 VIm~5"
     }
    ],
    "apelidos": [
@@ -843,10 +670,9 @@
    "artista": "Thalles Roberto",
    "tom": "D",
    "cifraclub": "thalles-roberto/meu-irmaozinho",
-   "roteiro": "Parte 1",
    "secoes": [
     {
-     "nome": "Parte 1",
+     "nome": "Música",
      "graus": "_ IIm7~2 IIIm7~2 VIm7~4 ; _ IIm7~3 IIIm7~5 ; _ VIm7~8 ; _ IIm7~2 IIIm7~3 VIm7~3 ; _ IIm7~3 IIIm7~5 ; _ VIm7~8 ; _ IIm7~4 IIIm7~1 VIm7~3 ; _ IIm7~3 IIIm7~5 ; _ VIm7~8 ; _ IIm7~3 IIIm7~5 ; _ VIm7~8"
     }
    ],
@@ -859,7 +685,6 @@
    "artista": "Fernandinho",
    "tom": "Em",
    "cifraclub": "fernandinho/e-proibido",
-   "roteiro": "Intro → Primeira Parte → Pré-Refrão → Refrão → Parte 1 → Primeira Parte → Pré-Refrão → Refrão → Solo → Pré-Refrão → Refrão → Ponte → Rei Davi → Refrão ×4 → Refrão Final ×2 → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -881,7 +706,7 @@
      "graus": "Im~8 ; _ bIII~8 ; IV~8 ; Im~8 ; _ bIII~8 ; IV~8"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão / Refrão Final",
      "deixa": "É proibido…",
      "graus": "I~1 bIII~1 IV~1 bIII~1 I~1 bIII~1 IV~1 ; _ bIII~1 I~2 bIII~1 IV~1 bIII~3 ; I~3 bIII~1 IV~1 bIII~3 ; I~1 bIII~1 IV~1 bIII~1 I~1 bIII~1 IV~1 ; _ bIII~1 I~2 bIII~1 IV~1 bIII~3 ; I~3 bIII~1 IV~1 bIII~3"
     },
@@ -894,14 +719,9 @@
      "graus": "Im bIII/bVII VI° bVI ; Im bIII/bVII VI° bVI"
     },
     {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão 2",
      "deixa": "Eu ouço…",
      "graus": "_ Im~8 ; _ Im~1 bIII~1 IV~1 bIII~1 Im~1 bIII~3 ; IV~1 bIII~1 Im~1 bIII~1 IV~1 bIII~1 Im~1 bIII~1 IV~1 bIII~1"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "É proibido…",
-     "graus": "I~1 bIII~1 IV~1 bIII~1 I~1 bIII~1 IV~1 ; _ bIII~1 I~2 bIII~1 IV~1 bIII~3 ; I~3 bIII~1 IV~1 bIII~3 ; I~1 bIII~1 IV~1 bIII~1 I~1 bIII~1 IV~1 ; _ bIII~1 I~2 bIII~1 IV~1 bIII~3 ; I~2 bIII~1 IV~1 bIII~1 Im7~3"
     },
     {
      "nome": "Ponte",
@@ -913,14 +733,9 @@
      "graus": "_ Im~8 ; _ V/VII~5 Im~3 ; _ Im~8 ; _ V/VII~5 Im~3 ; _ Im~8 ; _ V/VII~5 Im~3 ; _ Im~8 ; _ V/VII~5 Im~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "É proibido…",
      "graus": "I~1 bIII~1 I~1 #IV~1 #IV~1 IV~1 bIII~1 IV~1 ; bIII~2 I~1 bIII~1 I~4 ; #IV~2 #IV~1 IV~1 bIII~1 IV~1 bIII~2"
-    },
-    {
-     "nome": "Refrão Final",
-     "deixa": "É proibido…",
-     "graus": "I~1 bIII~1 IV~1 bIII~1 I~1 bIII~1 IV~1 ; _ bIII~1 I~2 bIII~1 IV~1 bIII~3 ; I~3 bIII~1 IV~1 bIII~3"
     },
     {
      "nome": "Final",
@@ -936,11 +751,10 @@
    "artista": "Quatro Por Um",
    "tom": "E",
    "cifraclub": "quatro-por-um/diante-de-ti",
-   "roteiro": "Intro → Primeira Parte → Parte 1 → Parte 2 → Parte 1 → Pré-Refrão → Parte 3 → Refrão → Solo → Parte 2 → Parte 1 → Pré-Refrão → Parte 3 → Refrão → Parte 4 → Refrão → Final",
    "secoes": [
     {
-     "nome": "Intro",
-     "graus": "I IV2 I IV2"
+     "nome": "Intro / Solo",
+     "graus": "I IV2 I IV2 ; I IV2 I IV2 ; I"
     },
     {
      "nome": "Primeira Parte",
@@ -970,54 +784,31 @@
     {
      "nome": "Refrão",
      "deixa": "Dá vontade…",
-     "graus": "_ I~2 V11~6 ; _ VIm7~4 IV2~4"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Dá vontade…",
      "graus": "_ I~2 V11~6 ; _ VIm7~4 IV2~4 ; _ I~8"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Dá vontade…",
-     "graus": "_ V11~8 ; _ VIm7~8"
+     "graus": "_ I~8 ; _ V11~8 ; _ VIm7~8 ; _ IV2~8"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 3",
      "deixa": "Dá vontade…",
      "graus": "_ IV2~8 ; _ I~8"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 4",
      "deixa": "Dá vontade…",
      "graus": "_ V11~8 ; _ VIm7~4 IV2~4"
-    },
-    {
-     "nome": "Solo",
-     "graus": "I IV2 I IV2 ; I IV2 I IV2"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Dá vontade…",
-     "graus": "_ V11~8 ; _ VIm7~8 ; _ IV2~8"
     },
     {
      "nome": "Parte 4",
      "graus": "I V11 VIm7 IV2 ; I V11 VIm7 IV2"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 5",
      "deixa": "Dá vontade…",
      "graus": "I~5 V11~3 ; _ VIm7~8 ; _ IV2~8"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Dá vontade…",
-     "graus": "_ I~8 ; _ V11~8 ; _ VIm7~8 ; _ IV2~8"
-    },
-    {
-     "nome": "Final",
-     "graus": "I IV2 I IV2 ; I IV2 I IV2 ; I"
     }
    ],
    "apelidos": [
@@ -1029,7 +820,6 @@
    "artista": "Trazendo a Arca",
    "tom": "D",
    "cifraclub": "trazendo-arca/leva-me-alem",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 3 → Parte 4 → Parte 5 → Ponte → Parte 1 → Parte 6 → Parte 3 → Parte 4 → Parte 7 → Parte 3 → Parte 4 → Parte 8",
    "secoes": [
     {
      "nome": "Intro",
@@ -1065,18 +855,8 @@
     },
     {
      "nome": "Parte 6",
-     "deixa": "Te imaginar…",
-     "graus": "IV/VI~1 V/VII~2 I~2 V/VII~3 ; _ IV~8 ; IV~2 V/IV~2 IIIm7~4 ; _ VIm~2 VI/V~6 ; _ IIm~4 I/III~4 ; _ IV~4 V~4"
-    },
-    {
-     "nome": "Parte 7",
      "deixa": "Leva-me além…",
      "graus": "IV/VI~1 V/VII~1 I~1 I~1 V/I~1 I~1 I~1 IV/I~1 I~1 ; _ I/III~1 IV~1 IV/I~1 IV~1 I/III~4 ; _ IIm~2 I/III~2 IV~1 I/IV~3 ; _ IV/V~2 IV/VI~2 V/VII~4"
-    },
-    {
-     "nome": "Parte 8",
-     "deixa": "Leva-me além…",
-     "graus": "IV/VI~1 V/VII~1 I~1 I~1 V/I~1 I~1 I~1 IV/I~1 I~1 ; _ I/III~1 IV~1 IV/I~1 IV~1 I/III~4 ; _ IIm~2 I/III~2 IV~1 IV/V~3 ; _ I~3 IV/I~2 I~3"
     }
    ],
    "apelidos": [
@@ -1088,7 +868,6 @@
    "artista": "Marcelo Markes part. Casa Worship",
    "tom": "A",
    "cifraclub": "marcelo-markes/sinto-fluir",
-   "roteiro": "Intro → Primeira Parte → Pré-Refrão → Refrão → Primeira Parte → Pré-Refrão → Refrão → Ponte ×4 → Refrão → Ponte ×2 → Refrão → Ponte ×4 → Refrão ×2",
    "secoes": [
     {
      "nome": "Intro",
@@ -1111,7 +890,7 @@
      "graus": "_ IV7M~4 I9~4 ; _ IV7M~5 I9~3"
     },
     {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte 2",
      "deixa": "Eu procurei…",
      "graus": "_ VIm7~5 IIm7~3 ; _ I9~8 ; _ V4~8 ; _ IV7M~5 IIm7~3 ; _ VIm7~8 ; _ V4~8"
     },
@@ -1119,11 +898,6 @@
      "nome": "Ponte",
      "deixa": "Eu quero…",
      "graus": "_ IV7M~8 ; _ IIm7(9)~8 ; _ I9~8 ; _ V4~8"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Sinto fluir…",
-     "graus": "_ IV7M~5 I9~3 ; _ IV7M~5 I9~3"
     }
    ],
    "apelidos": [
@@ -1135,24 +909,14 @@
    "artista": "Gabriela Rocha",
    "tom": "Am",
    "cifraclub": "gabriela-rocha/lugar-secreto",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Refrão → Solo → Parte 2 → Refrão ×2 → Segunda Parte ×3 → Segunda Parte → Refrão → Solo",
    "secoes": [
     {
      "nome": "Intro",
-     "graus": "bVI7M(9) Im bVII4(6) ; bVI7M(9) Im bVII4(6)"
-    },
-    {
-     "nome": "Parte 1",
      "deixa": "Tu és…",
      "graus": "bVI7M(9)~2 Im~3 bVII4(6)~3 ; bVI7M(9)~3 Im~2 bVII4(6)~3 ; bVI7M(9)~3 Im~2 bVII4(6)~3 ; _ bVI7M(9)~2 Im~2 bVII4(6)~4"
     },
     {
-     "nome": "Parte 2",
-     "deixa": "Pai, eu…",
-     "graus": "bVI7M(9)~3 Im~2 bVII4(6)~3 ; bVI7M(9)~2 Im~2 bVII4(6)~4 ; bVI7M(9)~2 Im~2 bVII4(6)~4 ; _ bVI7M(9)~2 Im~2 bVII4(6)~4"
-    },
-    {
-     "nome": "Refrão",
+     "nome": "Refrão / Segunda Parte",
      "deixa": "Quero ir…",
      "graus": "_ bVI7M(9)~8 ; _ IVm7(9)~8 ; _ Im~8 ; _ Vm7~8 ; _ bVI7M(9)~8 ; _ IVm7(9)~3 Im~1 bVII4(6)~4"
     },
@@ -1163,15 +927,10 @@
     {
      "nome": "Segunda Parte",
      "deixa": "Tudo o…",
-     "graus": "_ bVI7M(9)~8 ; _ IVm7(9)~8 ; _ Im~8 ; _ Vm7~8"
-    },
-    {
-     "nome": "Segunda Parte",
-     "deixa": "Tudo o…",
      "graus": "_ bVI7M(9)~8 ; _ IVm7(9)~8 ; _ Im~8 ; _ bVII4(6)~8"
     },
     {
-     "nome": "Solo",
+     "nome": "Solo 2",
      "graus": "bVI7M(9) IVm7(9) Im Vm7 ; bVI7M(9) IVm7(9) Im bVII4(6) bVI7M(9)"
     }
    ],
@@ -1184,14 +943,9 @@
    "artista": "Deigma Marques",
    "tom": "D",
    "cifraclub": "deigma-marques/que-ele-cresca",
-   "roteiro": "Intro → Primeira Parte ×2 → Refrão → Primeira Parte → Refrão ×3 → Final",
    "secoes": [
     {
-     "nome": "Intro",
-     "graus": "I I9 I4 ; I I9 I4"
-    },
-    {
-     "nome": "Primeira Parte",
+     "nome": "Intro / Primeira Parte",
      "deixa": "Mais de…",
      "graus": "I~2 I9~3 I4~3 ; I~2 I9~3 I4~3 ; _ VIm~4 V~4 ; _ IV~8 ; _ VIm~4 V~4 ; _ IV~8"
     },
@@ -1214,14 +968,13 @@
    "artista": "Ana Nóbrega",
    "tom": "Bm",
    "cifraclub": "ana-nobrega/oceanos",
-   "roteiro": "Intro → Primeira Parte → Refrão → Parte 1 → Segunda Parte → Refrão → Parte 2 → Ponte ×3 → Ponte → Ponte ×2 → Parte 3 → Refrão → Final",
    "secoes": [
     {
      "nome": "Intro",
      "graus": "Im bVII/II bIII bVII bVI ; Im bVII/II bIII bVII bVI"
     },
     {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte / Segunda Parte",
      "deixa": "Tua voz…",
      "graus": "Im~3 bVII/II~1 bIII~4 ; _ bVII~4 bVI~4 ; Im~4 bVII/II~1 bIII~3 ; _ bVII~4 bVI~4"
     },
@@ -1232,15 +985,6 @@
     },
     {
      "nome": "Parte 1",
-     "graus": "bVII/II bIII bVII bVI"
-    },
-    {
-     "nome": "Segunda Parte",
-     "deixa": "Tua graça…",
-     "graus": "Im~4 bVII/II~1 bIII~3 ; _ bVII~4 bVI~4 ; Im~4 bVII/II~1 bIII~3 ; _ bVII~4 bVI~4"
-    },
-    {
-     "nome": "Parte 2",
      "graus": "bVII/II bIII bVII bVI ; Im bVII/II bIII bVII bVI ; Im bVI bIII bVII ; Im bVI bIII bVII"
     },
     {
@@ -1249,23 +993,18 @@
      "graus": "Im~3 bVI~5 ; _ bIII~8 ; _ bVII~8 ; Im~3 bVI~5 ; _ bIII~8 ; _ bVII~8"
     },
     {
-     "nome": "Ponte",
+     "nome": "Ponte 2",
      "deixa": "Guia-me para…",
      "graus": "bVI~3 bIII~5 ; _ bVII~8 ; _ IVm~8 ; bVI~3 bIII~5 ; _ bVII~8 ; _ IVm~8"
     },
     {
-     "nome": "Ponte",
+     "nome": "Ponte 3",
      "deixa": "Guia-me para…",
      "graus": "Im7~2 bVII/II~2 bIII~4 ; _ bVII~8 ; _ IVm~8 ; Im7~3 bVII/II~1 bIII~4 ; _ bVII~8 ; _ IVm~8"
     },
     {
-     "nome": "Parte 3",
+     "nome": "Parte 2",
      "graus": "Im bVII bIII bVII IVm ; Im bVII bIII bVII IVm"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Ao Teu…",
-     "graus": "bVI~3 bIII~2 bVII~3 ; bVI~3 bIII~2 bVII~3 ; bVI~3 bIII~2 bVII~3 ; _ bVI~2 bVII~1 Im~5"
     },
     {
      "nome": "Final",
@@ -1282,7 +1021,6 @@
    "artista": "Antônio Cirilo",
    "tom": "D",
    "cifraclub": "antonio-cirilo/poderoso-deus",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 3 → Parte 4 → Parte 5 → Parte 6",
    "secoes": [
     {
      "nome": "Intro",
@@ -1305,15 +1043,11 @@
     },
     {
      "nome": "Parte 4",
-     "graus": "I V/VII VIm V ; IV I/III IIm V"
-    },
-    {
-     "nome": "Parte 5",
      "deixa": "Minh'alma anseia…",
      "graus": "_ IIm7~3 I9~2 IV9~3 ; _ V9~5 V9~3"
     },
     {
-     "nome": "Parte 6",
+     "nome": "Parte 5",
      "deixa": "Como a…",
      "graus": "_ IIm7~3 I9~2 IV9~3 ; _ V9/VII~8 ; _ IIm7~3 I9~2 IV9~3 ; _ V9/VII~8"
     }
@@ -1327,7 +1061,6 @@
    "artista": "Fernandinho",
    "tom": "D",
    "cifraclub": "fernandinho/faz-chover",
-   "roteiro": "Intro → Primeira Parte ×2 → Refrão ×2 → Parte 1 → Solo → Refrão",
    "secoes": [
     {
      "nome": "Intro",
@@ -1344,20 +1077,11 @@
      "graus": "_ VIm~1 IV~2 I~2 V9~3 ; _ VIm~1 IV~4 V9~3 ; _ VIm~1 IV~2 I~2 V9~3 ; _ VIm~1 IV~4 V9~3"
     },
     {
-     "nome": "Parte 1",
-     "graus": "VIm IV I V9 ; VIm IV I V9"
-    },
-    {
      "nome": "Solo",
      "graus": "VIm IV I V9 ; VIm IV I V9 ; IV V9 VIm"
     },
     {
-     "nome": "Refrão",
-     "deixa": "Faz chover…",
-     "graus": "_ VIIm~1 V~2 II~2 VI9~3 ; _ VIIm~2 V~3 VI9~3 ; _ VIIm~1 V~2 II~2 VI9~3 ; _ VIIm~2 V~3 VI9~3"
-    },
-    {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Faz chover…",
      "graus": "_ VIIm~1 V~2 II~2 VI9~3 ; _ VIIm~2 V~3 VI9~3 ; _ VIIm~1 V~2 II~2 VI9~3 ; _ VIIm~2 V~3 VI9~3 ; _ VIIm~8"
     }
@@ -1380,17 +1104,11 @@
    "artista": "Nívea Soares",
    "tom": "A",
    "cifraclub": "nivea-soares/que-se-abra-os-ceus",
-   "roteiro": "Primeira Parte → Parte 1 → Ponte → Solo → Parte 2 → Parte 3 → Parte 4 → Ponte ×3 → Solo → Parte 5 ×2 → Terceira Parte ×2 → Solo",
    "secoes": [
     {
      "nome": "Primeira Parte",
      "deixa": "Tu és…",
      "graus": "I~8 ; _ VIm7~8 ; IV9~3 I~1 I7M(9)~4"
-    },
-    {
-     "nome": "Parte 1",
-     "deixa": "Deus fogo…",
-     "graus": "I~8 ; _ VIm7~8 ; _ IV9~3 I~1 I7M(9)~4"
     },
     {
      "nome": "Ponte",
@@ -1399,34 +1117,15 @@
     },
     {
      "nome": "Solo",
-     "graus": "VIm7 I VIm7 V"
+     "graus": "VIm7 I VIm7 V ; VIm7 I VIm7 V ; VIm7 I VIm7 V ; VIm7 I VIm7 V I"
     },
     {
-     "nome": "Parte 2",
-     "deixa": "Estou de…",
-     "graus": "_ I~8 ; _ VIm7~8 ; _ IV9~3 I~1 I7M(9)~4"
-    },
-    {
-     "nome": "Parte 3",
-     "deixa": "Estás aqui…",
-     "graus": "_ I~8"
-    },
-    {
-     "nome": "Parte 4",
+     "nome": "Parte 1",
      "deixa": "No trono…",
      "graus": "_ VIm7~8 ; _ IV9~3 I~1 V/VII~4"
     },
     {
-     "nome": "Ponte",
-     "deixa": "Sopra em…",
-     "graus": "IV~1 V~3 VIm7~4 ; IV~2 V~2 VIm7~4 ; IV~1 V~1 VIm7~2 V~4"
-    },
-    {
-     "nome": "Solo",
-     "graus": "VIm7 I VIm7 V ; VIm7 I VIm7 V"
-    },
-    {
-     "nome": "Parte 5",
+     "nome": "Parte 2",
      "deixa": "Que se…",
      "graus": "_ VIm7~8 ; _ IV9~8 ; _ VIm7~8 ; _ V~8"
     },
@@ -1434,10 +1133,6 @@
      "nome": "Terceira Parte",
      "deixa": "Que os…",
      "graus": "_ VIm7~8 ; _ IV9~8 ; I~8 ; _ V~8"
-    },
-    {
-     "nome": "Solo",
-     "graus": "VIm7 I VIm7 V ; VIm7 I VIm7 V ; VIm7 I VIm7 V ; VIm7 I VIm7 V I"
     }
    ],
    "apelidos": [
@@ -1449,7 +1144,6 @@
    "artista": "Vineyard",
    "tom": "A",
    "cifraclub": "vineyard/meu-respirar",
-   "roteiro": "Intro → Primeira Parte → Parte 1 → Refrão → Parte 2 → Primeira Parte → Parte 3 → Refrão ×2 → Parte 4 → Refrão → Primeira Parte → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -1461,45 +1155,35 @@
      "graus": "I2~4 IV2~4 ; I2~4 IV2~4 ; I2~2 V/VII~2 VIm~1 V~3 ; IV2~2 VIm~3 V4~3"
     },
     {
-     "nome": "Parte 1",
-     "deixa": "E este…",
-     "graus": "I2~3 IV2~5 ; I2~3 IV2~5 ; I2~2 V/VII~2 VIm~2 V~2 ; IV2~2 VIm~2 V4~1 V~3"
-    },
-    {
      "nome": "Refrão",
      "deixa": "E eu…",
      "graus": "I2~1 V/VII~2 VIm~2 V~3 ; _ IV2~3 VIm~2 V~3 ; I2~1 V/VII~2 VIm~2 V~3 ; _ IV2~3 VIm~2 V~3"
     },
     {
-     "nome": "Parte 2",
+     "nome": "Parte 1",
      "graus": "IV I V ; IV I V"
     },
     {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte 2",
      "deixa": "Este é…",
      "graus": "I~4 IV2~4 ; I~4 IV2~4 ; I~2 V/VII~2 VIm~2 V~2 ; IV2~2 VIm~3 V~3"
     },
     {
-     "nome": "Parte 3",
-     "deixa": "E este…",
-     "graus": "I~2 IV2~6 ; I~2 IV2~6 ; I~1 V/VII~2 VIm~2 V~3 ; IV2~2 VIm~2 V4~1 V~3"
-    },
-    {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "E eu…",
      "graus": "I~1 V/VII~2 VIm~2 V~3 ; _ IV2~3 VIm~2 V~3 ; I~1 V/VII~2 VIm~2 V~3 ; _ IV2~3 VIm~2 V~3"
     },
     {
-     "nome": "Parte 4",
+     "nome": "Parte 2",
      "graus": "IV2 I V ; IV2 I V4 V ; IV2 I V ; IV2 I V"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 3",
      "deixa": "E eu…",
      "graus": "I~1 V/VII~2 VIm~2 V~3 ; _ IV2~3 VIm~1 V4~1 V~3 ; I~1 V/VII~2 VIm~2 V~3 ; _ IV2~3 VIm~2 V~3 ; _ IV2~3 VIm~2 V4~3 ; _ IV2~3 VIm~2 V4~3 ; _ IV2~3 VIm~2 V~3 ; _ IV2~1 VIm~2 V~5"
     },
     {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte 3",
      "deixa": "Este é…",
      "graus": "I~4 IV2~4 ; I~4 IV2~1 I~3"
     },
@@ -1517,7 +1201,6 @@
    "artista": "David Quinlan",
    "tom": "G",
    "cifraclub": "david-quinlan/quero-ser-como-crianca",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 3 → Parte 4 → Parte 1 → Parte 2 → Parte 3 → Parte 4",
    "secoes": [
     {
      "nome": "Intro",
@@ -1553,7 +1236,6 @@
    "artista": "Fernandinho",
    "tom": "D",
    "cifraclub": "fernandinho/como-eu-te-amo",
-   "roteiro": "Intro → Primeira Parte → Refrão",
    "secoes": [
     {
      "nome": "Intro",
@@ -1563,11 +1245,6 @@
      "nome": "Primeira Parte",
      "deixa": "És meu…",
      "graus": "_ I~8 ; _ I9~8 ; _ VIm7~5 V9~3 ; _ I~8 ; _ I9~8 ; _ VIm7~5 V9~3 ; _ IIm7~5 V9~3 ; _ IIm7~5 V9~3 ; _ IIm7~4 V9~4 ; _ IIm7~2 IV~2 V9~4"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Como eu…",
-     "graus": "_ IV~4 I/III~4 ; _ IIm7~2 IV~3 V9~3 ; _ IV~4 I/III~4 ; _ IIm7~3 IV~2 V9~3"
     },
     {
      "nome": "Refrão",
@@ -1584,10 +1261,9 @@
    "artista": "Fernandinho",
    "tom": "D",
    "cifraclub": "fernandinho/rendido-estou",
-   "roteiro": "Primeira Parte → Refrão → Segunda Parte → Refrão → Ponte → Refrão → Ponte → Ponte ×3",
    "secoes": [
     {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte / Segunda Parte",
      "deixa": "Toma-me rendido…",
      "graus": "I~8 ; VIm~8 ; V~2 IV~3 I~3 ; I~8 ; VIm~8 ; V~3 IV~2 I~3"
     },
@@ -1597,17 +1273,12 @@
      "graus": "_ IV~2 I~2 V9~1 VIm~3 ; _ IV~2 VIm~2 V4~1 I~3"
     },
     {
-     "nome": "Segunda Parte",
-     "deixa": "Meus momentos…",
-     "graus": "I~8 ; VIm~8 ; V~3 IV~2 I~3"
-    },
-    {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Ô ô…",
      "graus": "_ IV~2 I~2 V9~1 VIm~3 ; _ IV~2 VIm~2 V9~1 V~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 3",
      "deixa": "Ô ô…",
      "graus": "_ IV~2 I~2 V4~1 V9~1 VIm~2 ; _ IV~2 VIm~3 V4~3"
     },
@@ -1617,19 +1288,9 @@
      "graus": "_ IV~2 I~2 V~2 IIm7~2 ; _ IV~2 VIm~2 V4~4"
     },
     {
-     "nome": "Ponte",
+     "nome": "Ponte 2",
      "deixa": "Minha vida…",
      "graus": "_ I~3 V~5 ; VIm~8 ; IV~1 I/III~1 IV~2 V~4 ; _ IV~5 V9~3"
-    },
-    {
-     "nome": "Ponte",
-     "deixa": "Minha vida…",
-     "graus": "_ I~3 V~5 ; VIm~8 ; IV~1 I/III~1 IV~2 V~4 ; _ IV~4 V9~1 I~3"
-    },
-    {
-     "nome": "Ponte",
-     "deixa": "Minha vida…",
-     "graus": "_ I~3 V~5 ; VIm~8 ; IV~1 I/III~1 IV~3 V~3 ; _ IV~4 V9~1 I~3"
     }
    ],
    "apelidos": [
@@ -1641,7 +1302,6 @@
    "artista": "Discopraise",
    "tom": "C#m",
    "cifraclub": "discopraise/se-eu-me-humilhar",
-   "roteiro": "Intro → Primeira Parte → Refrão → Parte 1 → Primeira Parte → Refrão → Parte 1 → Parte 2 → Ponte ×3 → Solo → Refrão → Parte 3 → Refrão → Parte 3 → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -1663,11 +1323,6 @@
      "graus": "_ bVI~4 bVII~4 ; _ bVI/I~4 bVII/II~4 ; _ IVm7(11)~1 bIII/V~2 bVII4~1 bVII~1 bVII9~1 bVII~2"
     },
     {
-     "nome": "Primeira Parte",
-     "deixa": "Neste lugar…",
-     "graus": "bIII9~2 bVII/II~2 Im7~1 IVm7~3 ; bIII9~2 bVII/II~1 Im7~1 IVm7(11)~4 ; bVI~2 bVII/II~6 ; Vm7~3 Im7~2 bVII~3 ; _ bVI~1 IVm7(11)~2 bIII9~1 bIII4~1 bIII~3"
-    },
-    {
      "nome": "Parte 2",
      "graus": "IVm7(11) bIII/V Im7 bVII"
     },
@@ -1681,7 +1336,7 @@
      "graus": "IVm bIII/V Im bVII ; IVm bIII/V Im bVII"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Se eu…",
      "graus": "_ bVI~8 ; _ bVII~8 ; _ bVI/I~4 bVII/II~4 ; _ IVm~1 bIII/V~2 bVII4~1 bVII~1 bVII9~1 bVII~2"
     },
@@ -1704,7 +1359,6 @@
    "artista": "Juliano Son",
    "tom": "A",
    "cifraclub": "juliano-son/eu-vou-construir",
-   "roteiro": "Intro → Primeira Parte → Parte 1 → Refrão → Parte 2 → Interlúdio → Parte 3 → Parte 4 → Refrão → Parte 2 → Parte 5 → Parte 6",
    "secoes": [
     {
      "nome": "Intro",
@@ -1744,7 +1398,7 @@
      "graus": "IV7M(9)~2 V4~3 VIm7~3 ; _ IIIm7~8 ; IV7M~2 V4~2 VIm7~4 ; _ IIIm7~8"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Santo…",
      "graus": "IV~8 ; _ IIm7~8 ; _ I/V~8 ; _ VIm7~8"
     },
@@ -1767,7 +1421,6 @@
    "artista": "Nívea Soares",
    "tom": "D",
    "cifraclub": "nivea-soares/nao-seremos-abalados-we-will-not-be-shaken",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 3 → Parte 4 → Parte 5 → Parte 6 → Parte 7 → Parte 8 → Parte 6",
    "secoes": [
     {
      "nome": "Intro",
@@ -1784,33 +1437,18 @@
     },
     {
      "nome": "Parte 3",
-     "deixa": "Na batalha…",
-     "graus": "_ I~3 IV~5 ; _ VIm7~4 I7M~4 ; _ IV~8"
-    },
-    {
-     "nome": "Parte 4",
      "deixa": "Quando vier…",
      "graus": "IIm7~2 IV~1 VIm7~2 I7M~3 ; IIm7~2 IV~1 I~2 V~3"
     },
     {
-     "nome": "Parte 5",
+     "nome": "Parte 4",
      "deixa": "Confiando em…",
      "graus": "_ I~1 I9~1 I4~1 I~1 IV~1 IV7M~1 IV~1 ; _ VIm7~5 I7M~3 ; _ IV~8"
     },
     {
-     "nome": "Parte 6",
-     "deixa": "Confiando em…",
-     "graus": "_ I~1 I9~1 I4~1 I~1 IV~1 IV7M~1 IV~1 ; _ VIm7~5 I7M~3 ; _ IV~2 IV7M~2 IV~1 I~3"
-    },
-    {
-     "nome": "Parte 7",
+     "nome": "Parte 5",
      "deixa": "Seus inimigos…",
      "graus": "VIm7~2 IV~3 I~3 ; _ V4~8 ; VIm7~3 IV~2 I~3 ; _ V4~8 ; VIm7~2 IV~3 I~3 ; _ V4~8 ; VIm7~3 IV~2 I~3 ; _ V4~8"
-    },
-    {
-     "nome": "Parte 8",
-     "deixa": "Confiando em…",
-     "graus": "_ I~1 I9~1 I4~1 I~1 IV~1 IV7M~1 IV~1 ; _ VIm7~4 I7M~4 ; _ IV~2 IV7M~2 IV~1 I~3"
     }
    ],
    "apelidos": [
@@ -1824,7 +1462,6 @@
    "artista": "Fernandinho",
    "tom": "F#",
    "cifraclub": "fernandinho/jeova",
-   "roteiro": "Intro → Parte 1 ×2 → Parte 2 ×2 → Parte 1 ×2 → Parte 2 ×2 → Refrão → Parte 3 ×4 → Refrão → Refrão ×2 → Parte 4",
    "secoes": [
     {
      "nome": "Intro",
@@ -1844,11 +1481,6 @@
      "nome": "Refrão",
      "deixa": "Jeová…",
      "graus": "VIm~2 V/VII~3 I~3 ; VIm~2 V/VII~3 I~3 ; _ V~8 ; _ IIm~8 ; _ V~8 ; _ IV7M~8"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Jeová…",
-     "graus": "VIm~2 V/VII~2 I~4 ; VIm~2 V/VII~3 I~3 ; _ V~8 ; _ IIm~8 ; _ V~8 ; _ IV7M~8"
     },
     {
      "nome": "Parte 3",
@@ -1871,29 +1503,24 @@
    "artista": "Kaleb & Josh",
    "tom": "E",
    "cifraclub": "kaleb-e-josh/te-seguirei-ate-o-fim",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 3 → Parte 4",
    "secoes": [
     {
      "nome": "Intro",
-     "graus": "IV V VIm I/III"
-    },
-    {
-     "nome": "Parte 1",
      "deixa": "Na minha…",
      "graus": "IV~2 V~2 I/III~4 ; IV~3 V~1 VIm~1 I/III~3 ; IV~2 V~2 I/III~4 ; IV~3 V~1 VIm~1 I/III~3"
     },
     {
-     "nome": "Parte 2",
+     "nome": "Parte 1",
      "deixa": "Com todo…",
      "graus": "IV~3 V~5 ; I/III~8 ; IV~4 V~4 ; _ IV/VI~8 ; V/VII~3 I~2 I/III~3 ; IV~5 V~3"
     },
     {
-     "nome": "Parte 3",
+     "nome": "Parte 2",
      "deixa": "Na minha…",
      "graus": "IV~2 V~2 I/III~4 ; IV~4 V/VII~1 I~3 ; IV~2 V~3 I/III~3 ; IV~4 V/VII~1 I~3"
     },
     {
-     "nome": "Parte 4",
+     "nome": "Parte 3",
      "deixa": "Te seguirei…",
      "graus": "IV~8 ; V~1 I/III~7 ; IV~8 ; V~8"
     }
@@ -1909,7 +1536,6 @@
    "tom": "C",
    "tomPelosAcordes": true,
    "cifraclub": "gabriel-guedes/minhas-guerras",
-   "roteiro": "Intro → Refrão → Parte 1 → Refrão → Parte 1 → Refrão",
    "secoes": [
     {
      "nome": "Intro",
@@ -1935,7 +1561,6 @@
    "artista": "Nívea Soares",
    "tom": "D",
    "cifraclub": "nivea-soares/quero-me-esvaziar",
-   "roteiro": "Intro → Primeira Parte ×2 → Pré-Refrão → Refrão → Parte 1 → Primeira Parte ×2 → Pré-Refrão → Refrão → Parte 2",
    "secoes": [
     {
      "nome": "Intro",
@@ -1961,11 +1586,6 @@
      "graus": "VIm V9 IV IIm V9"
     },
     {
-     "nome": "Refrão",
-     "deixa": "Inunda-me com…",
-     "graus": "I~4 I9~1 I~3 ; VIm~8 ; IV~2 I~1 IIm7~2 V9~3 ; I~3 I9~1 I~4 ; VIm~8 ; IV~1 I~1 IIm~3 V9~3"
-    },
-    {
      "nome": "Parte 2",
      "graus": "VIm V9 IV V ; VIm V9 IV V9 VIm"
     }
@@ -1980,7 +1600,6 @@
    "tom": "C",
    "tomPelosAcordes": true,
    "cifraclub": "felipe-rodrigues/tudo-e-perda",
-   "roteiro": "Intro → Primeira Parte → Pré-Refrão → Refrão → Pré-Refrão → Refrão ×2 → Parte 1 → Ponte ×4 → Refrão ×2 → Parte 1 → Ponte ×4 → Refrão",
    "secoes": [
     {
      "nome": "Intro",
@@ -1997,7 +1616,7 @@
      "graus": "_ IV7M(2)/I~8 ; _ V~8 ; _ I/III~8 ; _ IV7M(2)/I~8"
     },
     {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão 2",
      "deixa": "Do que…",
      "graus": "_ IV7M(2)/I~8 ; _ V~8 ; I/III~4 IV7M(2)/I~4"
     },
@@ -2014,11 +1633,6 @@
      "nome": "Ponte",
      "deixa": "Tua presença…",
      "graus": "_ IIm~4 V~4 ; I/III~4 IV7M(2)/I~4"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Se eu…",
-     "graus": "_ IIm~3 I~2 V~3 ; _ I/III~4 IV7M(2)/I~4 ; _ IIm~3 VIm7~2 V~3 ; _ I/III~4 IV7M(2)/I~4"
     }
    ],
    "apelidos": [
@@ -2030,7 +1644,6 @@
    "artista": "Alexsander Lúcio",
    "tom": "C",
    "cifraclub": "alexsander-lucio/o-fogo-ardera",
-   "roteiro": "Intro → Parte 1 ×2 → Pré-Refrão → Refrão → Parte 2 → Parte 3 → Pré-Refrão → Segundo Refrão → Parte 4 ×2 → Parte 5 → Segunda Parte ×4 → Pré-Refrão → Refrão → Parte 2 → Parte 6 → Parte 7",
    "secoes": [
     {
      "nome": "Intro",
@@ -2061,7 +1674,7 @@
      "graus": "IV V I/III VIm7"
     },
     {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão 2",
      "deixa": "Que o…",
      "graus": "_ IV~8 ; _ V~8 ; _ I/III~4 VIm7~4 ; _ IV~5 V~3 ; _ I/III~8 ; _ VIm7~8"
     },
@@ -2085,17 +1698,12 @@
      "graus": "_ VIm7~8 ; _ V~3 IIIm~5"
     },
     {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão 3",
      "deixa": "Que o…",
      "graus": "_ IV9~5 V4~3 ; _ I/III~4 VIm7~4 ; _ IV9~5 V4~3 ; _ I/III~8 ; _ VIm7~8"
     },
     {
      "nome": "Parte 6",
-     "deixa": "Não vale…",
-     "graus": "_ IV9~8 ; _ V4~8 ; _ I~8 ; _ I/III~8"
-    },
-    {
-     "nome": "Parte 7",
      "deixa": "Não vale…",
      "graus": "_ IV9~8 ; _ V4~8 ; _ I~8 ; _ I/III~5 IV9~3"
     }
@@ -2109,7 +1717,6 @@
    "artista": "Abdiel Arsenio",
    "tom": "B",
    "cifraclub": "abdiel-arsenio/vou-te-alegrar",
-   "roteiro": "Intro → Parte 1 → Ponte → Refrão → Parte 2 → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -2121,7 +1728,7 @@
      "graus": "I~4 V~4 ; VIm~4 IV~4 ; I~3 V~5 ; VIm~5 IV~3"
     },
     {
-     "nome": "Ponte",
+     "nome": "Ponte / Final",
      "deixa": "Senhor, és…",
      "graus": "VIm~2 V~2 IV~1 V~3 ; VIm~2 V~3 IV~3"
     },
@@ -2129,15 +1736,6 @@
      "nome": "Refrão",
      "deixa": "Vou Te…",
      "graus": "I~4 IIm~4 ; _ I/III~5 IV~3 ; VIm~4 V~4 ; _ IV~8"
-    },
-    {
-     "nome": "Parte 2",
-     "deixa": "Poder Te…",
-     "graus": "VIm~4 V~4 ; _ IV~8"
-    },
-    {
-     "nome": "Final",
-     "graus": "VIm V IV"
     }
    ],
    "apelidos": [
@@ -2149,7 +1747,6 @@
    "artista": "Theo Rubia",
    "tom": "G",
    "cifraclub": "theo-rubia/um-milhao-de-anos",
-   "roteiro": "Primeira Parte → Pré-Refrão → Refrão → Primeira Parte → Pré-Refrão → Refrão → Ponte 1 → Ponte 1 ×3 → Ponte 1 → Ponte 2 ×3 → Ponte 1 → Final",
    "secoes": [
     {
      "nome": "Primeira Parte",
@@ -2167,37 +1764,37 @@
      "graus": "_ IV9~8 ; V~1 VIm7~3 VIm7(9)~4 ; _ IIm7~8 ; _ V4~5 V~3 ; _ IV9~8 ; V~1 VIm7~3 VIm7(9)~4 ; _ IIm7~8 ; _ V4~5 V~3 ; _ I~8"
     },
     {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte 2",
      "deixa": "A canção…",
      "graus": "_ I~8 ; _ V~8 ; _ IV9~8 ; _ I~8 ; _ V~8 ; _ I/III~3 IV9~5"
     },
     {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão 2",
      "deixa": "Ainda o…",
      "graus": "IV9~8 ; _ V~8 ; IIIm7~5 VIm7~3 ; VIm7(9)~4 IV9~1 I/III~3 ; IV9~8 ; _ VIm7~3 V~5 ; IIIm7~5 VIm7~3 ; VIm7(9)~4 IV9~1 V~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Estou pegando…",
      "graus": "_ IV9~8 ; _ VIm7~3 VIm7(9)~5 ; _ IIm7~8 ; _ V4~5 V~3 ; _ IV9~8 ; _ VIm7~3 VIm7(9)~5 ; _ IIm7~8 ; _ V4~5 V~3"
     },
     {
-     "nome": "Ponte 1",
+     "nome": "Ponte",
      "deixa": "E daqui…",
      "graus": "IV9~2 V~3 VIm7~3 ; _ IIIm7~5 IV9~3 ; _ V~5 VIm7~3 ; _ IIIm7~5 IV9~3"
     },
     {
-     "nome": "Ponte 1",
+     "nome": "Ponte 2",
      "deixa": "E daqui…",
      "graus": "_ V~5 VIm7~3 ; _ IIIm7~5 IV9~3 ; _ V~5 VIm7~3 ; _ IIIm7~5 IV9~3"
     },
     {
-     "nome": "Ponte 1",
+     "nome": "Ponte 3",
      "deixa": "E daqui…",
      "graus": "_ V~5 VIm7~3 ; _ IIIm7~5 IV9~3 ; _ V~8 ; bVIm7(5-)~5 VIm7~3 ; _ IIIm7~5 IV9~3"
     },
     {
-     "nome": "Ponte 2",
+     "nome": "Ponte 4",
      "deixa": "Eu te…",
      "graus": "IIm7~8 ; I/III~8 ; VIm7~4 IIIm7~4"
     },
@@ -2215,7 +1812,6 @@
    "artista": "Gabriela Rocha",
    "tom": "E",
    "cifraclub": "gabriela-rocha/correrei",
-   "roteiro": "Intro → Primeira Parte → Pré-Refrão → Refrão → Parte 1 → Primeira Parte → Pré-Refrão → Refrão → Segunda Parte → Parte 2 → Segunda Parte → Parte 2 → Refrão → Segunda Parte → Parte 2 → Refrão",
    "secoes": [
     {
      "nome": "Intro",
@@ -2241,12 +1837,12 @@
      "graus": "I VIm7 IV"
     },
     {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão 2",
      "deixa": "Eu correrei…",
      "graus": "_ I~4 IIm~4 ; _ I/III~4 IV9~4 ; _ I~5 IIm~3 ; _ I/III~3 IV9~2 V9~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Te amo…",
      "graus": "_ I~2 IIm~2 IIIm~2 IV~2 ; _ I~2 IIm~2 IIIm~2 IV~2"
     },
@@ -2270,14 +1866,9 @@
    "artista": "Gabriela Rocha",
    "tom": "E",
    "cifraclub": "gabriela-rocha/toda-terra-ao-vivo",
-   "roteiro": "Intro → Primeira Parte ×2 → Refrão → Primeira Parte ×2 → Refrão → Parte 1 → Segunda Parte ×4 → Terceira Parte ×2 → Refrão → Parte 2 → Segunda Parte ×2 → Terceira Parte → Terceira Parte ×3 → Solo → Final",
    "secoes": [
     {
-     "nome": "Intro",
-     "graus": "I"
-    },
-    {
-     "nome": "Primeira Parte",
+     "nome": "Intro / Primeira Parte",
      "deixa": "Eu ouvi…",
      "graus": "I~8 ; I7M~8 ; IV~8 ; IV7M~8"
     },
@@ -2287,12 +1878,7 @@
      "graus": "IV~3 V~2 VIm~3 ; _ IIIm~5 IV~3 ; _ V~4 VIm~4 ; _ IIIm~5 I~3"
     },
     {
-     "nome": "Refrão",
-     "deixa": "Toda a…",
-     "graus": "IV~3 V~2 VIm~3 ; _ IIIm~5 IV~3 ; _ V~4 VIm~4 ; _ IIIm~5 IV~3"
-    },
-    {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Toda a…",
      "graus": "_ V~4 VIm~4 ; _ IIIm~5 IV~3 ; _ V~4 VIm~4 ; _ IIIm~5 IV~3"
     },
@@ -2311,7 +1897,7 @@
      "graus": "IIm7~3 IIIm~5 ; IV~2 VIm~3 V~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 3",
      "deixa": "Toda a…",
      "graus": "IV~3 V~2 VIm~3 ; IIm~3 IIIm~2 VIm~3 ; _ IIIm~5 IV~3"
     },
@@ -2320,16 +1906,12 @@
      "graus": "V VIm IIIm ; IV V VIm IIIm ; IV V IIIm IV"
     },
     {
-     "nome": "Terceira Parte",
+     "nome": "Terceira Parte 2",
      "deixa": "Aleluia…",
      "graus": "IV~3 IIIm~5 ; IV~2 VIm~3 V~3"
     },
     {
-     "nome": "Solo",
-     "graus": "IIm IIIm IV VIm V ; IIm IIIm IV VIm V"
-    },
-    {
-     "nome": "Final",
+     "nome": "Solo / Final",
      "graus": "IIm IIIm IV VIm V ; IIm IIIm IV VIm V ; IIm IIIm IV VIm V ; IIm IIIm IV VIm V"
     }
    ],
@@ -2342,7 +1924,6 @@
    "artista": "fhop music",
    "tom": "D",
    "cifraclub": "florianopolis-house-of-prayer/sublime",
-   "roteiro": "Intro → Primeira Parte → Refrão → Segunda Parte → Refrão ×2 → Solo → Ponte ×2 → Refrão → Ponte → Refrão Final → Refrão",
    "secoes": [
     {
      "nome": "Intro",
@@ -2364,11 +1945,6 @@
      "graus": "I~3 VIm7~2 V~3 ; _ IV~5 I~3 ; _ VIm7~5 V~3 ; _ IV~8 ; V~4 I/III~4 ; _ VIm~4 V~4"
     },
     {
-     "nome": "Refrão",
-     "deixa": "Maravilhoso, admirável…",
-     "graus": "_ IV7M~4 V~4 ; _ I/III~4 VIm~1 V~3 ; _ IV7M~4 V~4 ; _ I/III~8 ; _ VIm~3 V~5"
-    },
-    {
      "nome": "Solo",
      "graus": "IV V I/III VIm V ; IV V I/III VIm V"
     },
@@ -2378,24 +1954,14 @@
      "graus": "IIm~3 I~2 V~3 ; _ IIm~2 I~3 V~3 ; IIm~3 I~2 V~3 ; _ IIm~2 I~3 V~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Maravilhoso, admirável…",
      "graus": "_ IV~4 V~4 ; _ I/III~4 VIm~1 V~3 ; _ IV~4 V~4 ; _ I/III~8 ; _ VIm~3 V~5"
     },
     {
-     "nome": "Ponte",
-     "deixa": "Ah, como…",
-     "graus": "IIm~3 I~2 V~3 ; _ IIm~2 I~3 V~3 ; IIm~3 I~2 V~3 ; _ IIm~2 I/III~3 V~3"
-    },
-    {
-     "nome": "Refrão Final",
+     "nome": "Refrão Final / Refrão",
      "deixa": "Maravilhoso, admirável…",
      "graus": "_ IV~4 V/IV~4 ; _ I/III~4 VIm~1 V~3 ; _ IV~4 V/IV~4 ; _ I/III~8 ; _ VIm~3 V~5"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Maravilhoso, admirável…",
-     "graus": "_ IV~4 V/IV~4 ; _ I/III~4 VIm~1 V~3 ; _ IV~4 V/IV~4 ; _ I/III~8 ; _ VIm~3 V~2 IV~3"
     }
    ],
    "apelidos": [
@@ -2407,7 +1973,6 @@
    "artista": "Laura Souguellis",
    "tom": "C",
    "cifraclub": "laura-souguellis/so-quero-ver-voce",
-   "roteiro": "Intro → Primeira Parte ×3 → Parte 1 → Pré-Refrão → Riff → Pré-Refrão → Riff → Refrão ×4 → Parte 2 → Pós-Refrão ×4 → Parte 3 → Ponte ×4 → Refrão ×4",
    "secoes": [
     {
      "nome": "Intro",
@@ -2424,42 +1989,23 @@
      "graus": "I~5 IIm~3 ; VIm~5 IV~3 ; I~4 IIm~1 VIm~3 ; _ IV~3 I~1 IIm~1 VIm~3 ; _ IV~3 I~1 IIm~1 VIm~3 ; _ IV~3 I~1 IIm~1 VIm~3 ; _ IV~3 I~1 IIm~1 VIm~3"
     },
     {
-     "nome": "Pré-Refrão",
-     "deixa": "Quando eu…",
-     "graus": "IV~8"
-    },
-    {
-     "nome": "Riff",
+     "nome": "Pré-Refrão / Riff",
      "deixa": "Eu percebo…",
      "graus": "_ I~8 ; IV~8"
     },
     {
-     "nome": "Riff",
-     "deixa": "Mais semelhante…",
-     "graus": "_ I~8"
-    },
-    {
-     "nome": "Riff",
-     "deixa": "Mais semelhante…",
-     "graus": "_ I~8 ; V~8"
-    },
-    {
-     "nome": "Refrão",
+     "nome": "Riff / Refrão",
      "deixa": "Só quero…",
      "graus": "VIm~5 IV~3 ; _ I~8 ; _ V~8"
     },
     {
      "nome": "Parte 2",
-     "graus": "VIm IV I V ; VIm IV I V"
+     "graus": "VIm IV I V ; VIm IV I V ; VIm IV I V ; VIm IV I V"
     },
     {
      "nome": "Pós-Refrão",
      "deixa": "O que…",
      "graus": "_ VIm~8 ; _ IV~8 ; _ I~8 ; _ V~8"
-    },
-    {
-     "nome": "Parte 3",
-     "graus": "VIm IV I V ; VIm IV I V ; VIm IV I V ; VIm IV I V"
     },
     {
      "nome": "Ponte",
@@ -2477,11 +2023,11 @@
    "tom": "G",
    "tomPelosAcordes": true,
    "cifraclub": "ministerio-morada/so-tu-s-santo",
-   "roteiro": "Intro → Parte 1 → Pré-Refrão → Parte 2 → Parte 3 → Refrão Final ×2",
    "secoes": [
     {
-     "nome": "Intro",
-     "graus": "I9 IV6(9)"
+     "nome": "Intro / Refrão Final",
+     "deixa": "Só tu…",
+     "graus": "_ I9~4 IV6(9)~4 ; _ I9/III~8 ; _ IIm7(11)~8 ; _ I9/III~8 ; _ IV6(9)~8"
     },
     {
      "nome": "Parte 1",
@@ -2501,11 +2047,6 @@
     {
      "nome": "Parte 3",
      "graus": "I9 IV6(9) I9/III ; IIm7(11) I9/III IV6(9) ; I9 IV6(9) I9/III ; IIm7(11) I9/III IV6(9)"
-    },
-    {
-     "nome": "Refrão Final",
-     "deixa": "Só tu…",
-     "graus": "_ I9~4 IV6(9)~4 ; _ I9/III~8 ; _ IIm7(11)~8 ; _ I9/III~8 ; _ IV6(9)~8"
     }
    ],
    "apelidos": [
@@ -2517,44 +2058,39 @@
    "artista": "Canção & Louvor",
    "tom": "F",
    "cifraclub": "cancao-louvor/dependente",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 3 → Parte 4 → Parte 5 → Parte 6 → Parte 7 → Final",
    "secoes": [
     {
      "nome": "Intro",
-     "graus": "VIm11"
-    },
-    {
-     "nome": "Parte 1",
      "deixa": "Pai, hoje…",
      "graus": "VIm11~8 ; IIm11~8 ; V9~3 V6/VII~1 I7M(9)~1 VII°~3 ; VIm11~8 ; _ IIm11~8 ; V9~2 V/VII~1 I7M(9)~1 IIm11~1 I/III~3"
     },
     {
-     "nome": "Parte 2",
+     "nome": "Parte 1",
      "deixa": "Qualquer coisa…",
      "graus": "IV7(13)~8 ; _ VIm11~5 V4~3 ; _ IV7(13)~2 IIm11~2 III7~4"
     },
     {
-     "nome": "Parte 3",
+     "nome": "Parte 2",
      "deixa": "Estou aqui…",
      "graus": "_ IV7(13)~5 V9~3 ; _ I7M(9)~2 V6/VII~2 VIm11~4 ; _ IV7(13)~3 V9~5 ; I7M(9)~2 V/VII~1 VIm11~5 ; _ IV7(13)~3 V9~5 ; _ I7M(9)~3 V/VII~1 VIm11~4 ; _ IV7(13)~4 III7~4 ; _ VIm11~2 V4~1 IV7(13)~2 III7~3"
     },
     {
-     "nome": "Parte 4",
+     "nome": "Parte 3",
      "deixa": "Sou dependente…",
      "graus": "VIm11~2 V4~2 IV7(13)~4 ; _ III7~8 ; VIm11 ; IIm11~8 ; V9~3 V6/VII~1 I7M(9)~1 VII°~3 ; VIm11~8 ; _ IIm11~8 ; V9~2 V6/VII~1 I7M(9)~1 IIm11~1 I/III~3 ; IV7(13)~8 ; _ V7(9/13)/IV~3 VIm11~2 V4~3 ; _ IV7(13)~2 IIm11~2 III7~4"
     },
     {
-     "nome": "Parte 5",
+     "nome": "Parte 4",
      "deixa": "Estou aqui…",
      "graus": "_ IV7(13)~5 V9~3 ; _ I7M(9)~2 V6/VII~2 VIm11~1 V4~3 ; _ IV7(13)~3 V9~5 ; I7M(9)~4 VIm11~1 V4~3 ; _ IV7(13)~3 VI7~5 ; _ I7M(9)~4 VIm11~1 V4~3 ; _ IV7(13)~4 III7~4 ; _ VIm11~2 V4~1 IV7(13)~2 III7~3"
     },
     {
-     "nome": "Parte 6",
+     "nome": "Parte 5",
      "deixa": "Meu Guarda…",
      "graus": "_ VIm11~4 V~4 ; IV7(13)~8 ; _ IIm11~8 ; _ III7~3 IV7(13)~1 IIIm11~1 III7~3"
     },
     {
-     "nome": "Parte 7",
+     "nome": "Parte 6",
      "deixa": "Estou aqui…",
      "graus": "_ IV7(13)~5 V9~3 ; _ I7M(9)~3 V~1 VIm11~1 V4~3 ; _ IV7(13)~5 V9~3 ; I7M(9)~4 VIm11~1 V4~3 ; _ IV7(13)~3 V9~5 ; _ I7M(9)~3 V6/VII~1 VIm11~1 V4~3 ; _ IV7(13)~5 III7~3"
     },
@@ -2575,14 +2111,13 @@
    "artista": "Community Music",
    "tom": "G",
    "cifraclub": "community-music/make-room",
-   "roteiro": "Parte 1 → Verse 1 → Chorus → Instrumental → Verse 1 → Chorus → Instrumental → Bridge → Chorus → Instrumental → Verse 2",
    "secoes": [
     {
      "nome": "Parte 1",
      "graus": "I V IIm IV I V IIm IV"
     },
     {
-     "nome": "Verse 1",
+     "nome": "Verse",
      "deixa": "Here is…",
      "graus": "I~5 V~3 ; _ IIm~8 ; IV~8 ; I~5 V~3 ; _ IIm~8 ; _ IV~8"
     },
@@ -2596,17 +2131,17 @@
      "graus": "I V IIm IV"
     },
     {
-     "nome": "Verse 1",
+     "nome": "Verse 2",
      "deixa": "Here is…",
      "graus": "I~5 V~3 ; _ IIm~8 ; IV~8 ; I~5 V~3 ; _ IIm~8 ; _ IVmaj7~4 IV~4"
     },
     {
-     "nome": "Chorus",
+     "nome": "Chorus 2",
      "deixa": "And I…",
      "graus": "_ I~8 ; V~4 IIm~4 ; _ IV~8 ; _ I~8 ; V~4 IIm~4 ; _ IVmaj7~8 ; _ I~8 ; V~4 IIm~4 ; _ IV~8 ; _ I~8 ; V~4 IIm~4 ; _ IVmaj7~8"
     },
     {
-     "nome": "Instrumental",
+     "nome": "Instrumental 2",
      "graus": "I V IIm IV I V IIm IV I V IIm IV"
     },
     {
@@ -2615,18 +2150,13 @@
      "graus": "I~8 ; V~8 ; _ IIm~8 ; _ IV~8 ; _ I~8 ; _ V~8 ; _ IIm~8 ; _ IV~8 ; I~8 ; V~8 ; _ IIm~8 ; _ IV~8 ; I~8 ; V~8 ; _ IIm~8 ; _ IV~8"
     },
     {
-     "nome": "Chorus",
+     "nome": "Chorus 3",
      "deixa": "And I…",
      "graus": "_ I~8 ; _ IIm~8 ; _ IV~8 ; _ I~8 ; V~4 IIm~4 ; _ IV~8 ; _ I~8 ; V~4 IIm~4 ; _ IV~8"
     },
     {
-     "nome": "Instrumental",
+     "nome": "Instrumental 3",
      "graus": "I V IIm7 IV"
-    },
-    {
-     "nome": "Verse 2",
-     "deixa": "Here is…",
-     "graus": "I~5 V~3 ; _ IIm~8 ; IV~8 ; I~5 V~3 ; _ IIm~8 ; IV~8"
     }
    ],
    "apelidos": [
@@ -2638,7 +2168,6 @@
    "artista": "Gabi Sampaio (Nívea Soares)",
    "tom": "Bb",
    "cifraclub": "gabi-sampaio/teu-toque",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Refrão → Parte 3 → Parte 2 → Refrão → Parte 4 ×2 → Parte 5 → Refrão → Parte 4 ×2 → Parte 6 ×2",
    "secoes": [
     {
      "nome": "Intro",
@@ -2665,27 +2194,17 @@
      "graus": "IV~5 VIm7~3 ; _ I~8 ; _ V~5 IV~3 ; _ VIm7~5 I~3 ; _ V~8"
     },
     {
-     "nome": "Refrão",
-     "deixa": "Meu prazer…",
-     "graus": "IV~3 V~2 VIm7~3 ; _ I/III~8 ; IV~3 V~2 VIm7~3 ; _ I/III~8"
-    },
-    {
      "nome": "Parte 4",
-     "deixa": "Ô, ô…",
-     "graus": "IV~8 ; V~8 ; VIm7~8 ; I/III~8"
-    },
-    {
-     "nome": "Parte 5",
      "deixa": "Eu abro…",
      "graus": "_ IV~4 V4~4 ; _ VIm7~4 I/III~4 ; _ IV~4 V4~4 ; _ VIm7~2 I/III~6"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Meu prazer…",
      "graus": "I~1 I/III~1 IV~2 V~2 VIm7~2 ; _ I/III~8 ; IV~3 V~2 VIm7~3 ; _ I/III~8"
     },
     {
-     "nome": "Parte 6",
+     "nome": "Parte 5",
      "deixa": "Eu abro…",
      "graus": "VIm~1 VIIm~1 I~1 VI~1 IV~1 VIm~1 V4~1 ; _ VIm7~4 I/III~4 ; VIm~1 VIIm~1 I~1 VI~1 IV~1 VIm~1 V4~1 ; _ VIm7~4 I/III~4"
     }
@@ -2699,7 +2218,6 @@
    "artista": "David Quinlan",
    "tom": "E",
    "cifraclub": "david-quinlan/essencia-da-adoracao",
-   "roteiro": "Intro → Parte 1 ×2 → Pré-Refrão → Refrão → Solo 1 → Parte 2 → Pré-Refrão → Refrão → Parte 3 → Solo 2 → Solo 3 → Refrão → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -2721,7 +2239,7 @@
      "graus": "I~3 I7M~5 ; _ IIm~8 ; _ IV2~3 V2~5 ; I~4 I7M~4 ; _ IIm~8 ; _ IV2~3 V2~5"
     },
     {
-     "nome": "Solo 1",
+     "nome": "Solo",
      "graus": "IIm7 IV2 I V2 ; IIm7 IV2 I V2 IV2"
     },
     {
@@ -2730,12 +2248,12 @@
      "graus": "I~5 I7M~3 ; _ IIm~4 V4~1 V~3 ; I~5 I7M~3 ; _ IIm~8 ; _ V4~4 V~4"
     },
     {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão 2",
      "deixa": "Mais que…",
      "graus": "IV2~2 I/III~2 V~1 V4~1 V~2 ; _ IIm~8 ; _ VIm7~5 V2~3 ; IV2~3 VIm7~2 V/VII~3 ; _ IIm~8 ; _ I/III~3 V4~2 V~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Estou voltando…",
      "graus": "I5~3 I7M~5 ; _ IIm~8 ; _ IV2~3 V2~5 ; I5~4 I7M~4 ; _ IIm~8 ; _ IV2~3 V2~5"
     },
@@ -2752,11 +2270,6 @@
      "graus": "IIm IV2 I V/VII ; IIm IV2 I V/VII ; IIm IV2 I V/VII ; IIm IV2 I V/VII"
     },
     {
-     "nome": "Refrão",
-     "deixa": "Estou voltando…",
-     "graus": "I~3 I7M~5 ; _ IIm~8 ; _ IV2~3 V2~5 ; I~4 I7M~4 ; _ IIm~8 ; _ IV2~2 V2~1 I~1 IV2~1 I~1 IV2~2"
-    },
-    {
      "nome": "Final",
      "graus": "Vm IIm I ; Vm IIm I ; Vm IIm I ; Vm IIm I"
     }
@@ -2770,7 +2283,6 @@
    "artista": "Toque no Altar",
    "tom": "G",
    "cifraclub": "toque-no-altar/te-conhecer",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Refrão → Parte 1 → Parte 3 → Refrão → Parte 4 → Refrão",
    "secoes": [
     {
      "nome": "Intro",
@@ -2793,23 +2305,8 @@
     },
     {
      "nome": "Parte 3",
-     "deixa": "Dias vem…",
-     "graus": "_ IIm~8 ; _ I/III~8 ; _ IV~2 I/III~1 IIm~2 V~3 ; _ IIm7~8 ; _ I/III~8 ; _ IV~4 I/III~4 ; IIm~3 V~1 V4~1 I/III~3"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Te conhecer…",
-     "graus": "_ IV~3 I/III~5 ; _ IIm~8 ; _ VIm~4 V~4 ; _ IV~2 I/III~6 ; _ IIm~8 ; _ VIm~3 V/VII~5"
-    },
-    {
-     "nome": "Parte 4",
      "deixa": "Eu quero…",
      "graus": "IIm7~8 ; _ V/VII~3 VIm~1 I/III~4 ; IIm7~8 ; _ V~5 I~3 ; _ IIm7~8 ; _ I/III~8 ; _ IV~2 IIm~2 V4~1 V~3"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Te conhecer…",
-     "graus": "_ IV~3 I/III~5 ; _ IIm~8 ; _ VIm~4 V~4 ; _ IV~3 I/III~5 ; _ IIm~8 ; _ VIm~3 V/VII~5"
     }
    ],
    "apelidos": [
@@ -2821,7 +2318,6 @@
    "artista": "Juliano Son",
    "tom": "C",
    "cifraclub": "juliano-son/vai-valer-a-pena",
-   "roteiro": "Intro → Primeira Parte → Pré-Refrão → Refrão → Primeira Parte → Pré-Refrão → Refrão → Ponte → Refrão → Ponte → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -2843,12 +2339,12 @@
      "graus": "I9~5 V~3 ; _ VIm~8 ; _ IV~8 ; I9~5 V~3 ; _ VIm~8 ; _ IV~8"
     },
     {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão 2",
      "deixa": "E ao…",
      "graus": "_ VIm~8 ; _ V~8 ; _ I9~5 V~3 ; _ IV~8 ; _ VIm~8 ; _ V~8 ; _ I9~5 V~3 ; _ IV~8"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Que vai…",
      "graus": "I9~8 ; V~4 VIm~4 ; _ IV~8 ; I9~5 V~3 ; _ VIm~8 ; _ IV~8"
     },
@@ -2858,14 +2354,9 @@
      "graus": "I9~5 V~3 ; VIm~5 IV~3 ; I9~5 V~3 ; _ VIm~5 IV~3 ; I9~2 V~2 VIm~2 IV~2"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 3",
      "deixa": "Senhor, valeu…",
      "graus": "I9~5 V~3 ; _ VIm~8 ; _ IV~8 ; I9~5 V~3 ; _ VIm~8 ; _ VIm~4 IV~4"
-    },
-    {
-     "nome": "Ponte",
-     "deixa": "Quando o…",
-     "graus": "I9~5 V~3 ; VIm~5 IV~3 ; I9~5 V~3 ; _ VIm~5 IV~3 ; I9~8"
     },
     {
      "nome": "Final",
@@ -2881,7 +2372,6 @@
    "artista": "Arianne",
    "tom": "Bm",
    "cifraclub": "arianne/jesus",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Refrão → Parte 1 → Parte 2 → Refrão → Parte 3 ×2 → Refrão",
    "secoes": [
     {
      "nome": "Intro",
@@ -2900,17 +2390,12 @@
     {
      "nome": "Refrão",
      "deixa": "Jesus jesus…",
-     "graus": "bVI9~2 bVII9~1 Vm~2 bVI9~3 ; bVI9~2 bVII9~1 Vm~2 bVI9~3"
+     "graus": "bVI9~2 bVII9~1 Vm~2 bVI9~3 ; bVI9~2 bVII9~1 Vm~2 bVI9~3 ; bVI9~2 bVII9~1 Vm~2 bVI9~3 ; bVI9~2 bVII9~1 Vm~2 bVI9~3"
     },
     {
      "nome": "Parte 3",
      "deixa": "Quero ser…",
      "graus": "_ bVI9~4 bVII/bVI~4 ; Vm7~4 Im7~4 ; bVI9~2 bVII/II~2 Vm7~1 Im~3"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Jesus jesus…",
-     "graus": "bVI9~2 bVII9~1 Vm~2 bVI9~3 ; bVI9~2 bVII9~1 Vm~2 bVI9~3 ; bVI9~2 bVII9~1 Vm~2 bVI9~3 ; bVI9~2 bVII9~1 Vm~2 bVI9~3"
     }
    ],
    "apelidos": [
@@ -2924,7 +2409,6 @@
    "artista": "Toque no Altar",
    "tom": "E",
    "cifraclub": "toque-no-altar/tua-graca-me-basta",
-   "roteiro": "Intro → Primeira Parte → Parte 1 → Refrão → Parte 2 → Primeira Parte → Parte 1 → Refrão ×2 → Solo → Refrão → Parte 3 → Ponte → Refrão → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -2936,7 +2420,7 @@
      "graus": "I~4 IV/I~4 ; I~4 IV/I~4 ; VIm~4 V9~1 IV9~3 ; _ I/III~2 IIm7~3 V4~3"
     },
     {
-     "nome": "Parte 1",
+     "nome": "Primeira Parte 2",
      "deixa": "E como…",
      "graus": "I~5 IV9~3 ; I~4 IV9~4 ; VIm~4 V9~1 IV9~3 ; _ I/III~2 IIm7~3 V4~3"
     },
@@ -2946,30 +2430,20 @@
      "graus": "_ I/III~1 IV9~3 I/III~1 IIm7~3 ; _ VIm~8 ; V9~2 IV9~2 I/III~1 IIm~3 ; _ VIm~8 ; _ V9~4 IV9~4 ; _ V9~5 I~3"
     },
     {
-     "nome": "Parte 2",
+     "nome": "Parte 1",
      "graus": "IV9 V9 I ; IV9 V9"
-    },
-    {
-     "nome": "Primeira Parte",
-     "deixa": "Eu não…",
-     "graus": "I~4 IV9~4 ; I~4 IV9~4 ; VIm~4 V9~1 IV9~3 ; _ I/III~2 IIm7~3 V4~3"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "No santo…",
-     "graus": "_ I/III~1 IV9~3 I/III~1 IIm7~3 ; _ VIm~8 ; V9~2 IV9~2 I/III~1 IIm7~3 ; _ VIm~8 ; _ V9~4 IV9~4 ; _ V9~5 I~3"
     },
     {
      "nome": "Solo",
      "graus": "IV I/III IIm7 ; VIm V9 IV I/III IIm7 ; V VIm IIIm IV I IIm ; V VIm IIIm IV I IIm V9"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "No santo…",
      "graus": "_ IV9~3 I/III~1 IIm7~4 ; _ VIm~8 ; V9~2 IV9~2 I/III~1 IIm7~3 ; _ VIm~8 ; _ V9~4 IV9~4 ; _ V9~5 IV~3"
     },
     {
-     "nome": "Parte 3",
+     "nome": "Parte 2",
      "graus": "IIm7(11) I V/VII"
     },
     {
@@ -2978,12 +2452,7 @@
      "graus": "_ IV/VI~2 IIm7~6 ; _ I~2 V/VII~6 ; _ IV/VI~2 IIm7~6 ; _ I~2 V/VII~6"
     },
     {
-     "nome": "Ponte",
-     "deixa": "Tua presença…",
-     "graus": "_ IV/VI~2 IIm7~6 ; _ I~2 V/VII~6 ; _ IV/VI~2 IIm7~6 ; I~3 V/VII~5"
-    },
-    {
-     "nome": "Refrão",
+     "nome": "Refrão 3",
      "deixa": "No santo…",
      "graus": "_ IV9~3 I/III~1 IIm7~4 ; _ VIm~8 ; V9~2 IV9~2 I/III~1 IIm7~3 ; _ VIm~8 ; _ V9~4 IV9~4 ; _ V9~5 VIm~3 ; _ IIIm~4 IV9~4 ; _ V9~8"
     },
@@ -3003,10 +2472,9 @@
    "artista": "Emaús",
    "tom": "F",
    "cifraclub": "emaus-music/meu-prazer",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Ponte → Parte 3 → Parte 4 → Parte 2",
    "secoes": [
     {
-     "nome": "Intro",
+     "nome": "Intro / Ponte",
      "graus": "I IV I IV ; I IV I IV"
     },
     {
@@ -3016,20 +2484,6 @@
     },
     {
      "nome": "Parte 2",
-     "deixa": "Meu prazer…",
-     "graus": "_ VIm~8 ; _ V~5 IV~3 ; _ V~5 I~3 ; _ V/VII~5 VIm~3 ; V~3 IV~5 ; _ V~5 I~3"
-    },
-    {
-     "nome": "Ponte",
-     "graus": "I IV I IV"
-    },
-    {
-     "nome": "Parte 3",
-     "deixa": "Em espírito…",
-     "graus": "_ I~4 V/VII~4 ; _ IV~4 I4~1 I~3 ; _ I~4 V/VII~4 ; _ IV~3 I4~1 I~4 ; _ VIm~5 V~3 ; _ IV~5 I~3 ; _ VIm~4 V~4 ; _ IV~5 V~3 ; _ IV~4 V~4 ; _ IV/VI~5 V/VII~3"
-    },
-    {
-     "nome": "Parte 4",
      "deixa": "Meu prazer…",
      "graus": "_ VIm~8 ; _ V~5 IV~3 ; _ V~5 I~3 ; _ V/VII~5 VIm~3 ; V~3 IV~5 ; _ V~5 I~3 ; _ IV~4 V~4 ; _ IV/VI~5 V/VII~3"
     }
@@ -3044,7 +2498,6 @@
    "artista": "Toque no Altar",
    "tom": "A",
    "cifraclub": "toque-no-altar/senhor-rei",
-   "roteiro": "Intro → Parte 1 → Refrão → Parte 2 → Parte 3 → Parte 1 → Refrão → Parte 4 → Parte 3 → Parte 5 → Refrão → Intro",
    "secoes": [
     {
      "nome": "Intro",
@@ -3071,22 +2524,12 @@
      "graus": "V4~3 IIm7~1 VIm~1 V~3"
     },
     {
-     "nome": "Refrão",
-     "deixa": "Tu és…",
-     "graus": "I~1 I/III~2 IV~1 IV/V~1 V~3 ; I~1 I/III~1 IV~2 I/III~1 IIm7~3 ; IIm/I~1 V/VII~1 V~1 #IV~1 I/III~1 V/IV~1 IV~1 I/III~1 IIm7~1 ; IIm7/I~3 V4~2 V~3"
-    },
-    {
      "nome": "Parte 4",
-     "deixa": "Pra sem-pre…",
-     "graus": "_ IV~1 I~1 I/III~2 IV~1 VI~1 VII~2 ; _ I~1 I/III~2 IV~1 IV/V~1 V~3 ; I~1 I/III~1 IV~2 I/III~1 IIm7~3 ; IIm7/I~1 V/VII~1 I/III~1 V/IV~1 IV~1 I/III~1 IIm7~1 ; IIm/I~1 V4~1 V~1 IV~1 I~1 I/III~1 IV~1"
-    },
-    {
-     "nome": "Parte 5",
      "deixa": "Oh santo…",
      "graus": "V4~2 IIm~1 VIm7~1 V~4 ; _ IIm~2 VIm7~3 V~3 ; _ IIm~2 VIm7~3 V~3 ; _ IIm~2 VIm7~3 V~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Tu és…",
      "graus": "_ IIm~2 VIm~3 V~3 ; _ IIm~2 VIm~3 V~3 ; _ IIm~2 VIm~3 V~3 ; _ IIm~2 VIm~3 V~3"
     }
@@ -3101,7 +2544,6 @@
    "artista": "Aline Barros",
    "tom": "A",
    "cifraclub": "aline-barros/consagracao",
-   "roteiro": "Intro → Parte 1 → Pré-Refrão → Refrão 1 → Pré-Refrão → Refrão 2 → Parte 2 → Final ×3 → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -3118,7 +2560,7 @@
      "graus": "_ IV~2 V~6 ; _ VIm~3 V~1 VIm~4 ; _ IV~2 V~2 I~1 IV9/II~3 ; I9/III~2 IV~2 V7/IV~4 ; III7~3 VIm~1 V~1 IV~3 ; V~5 VI~3"
     },
     {
-     "nome": "Refrão 1",
+     "nome": "Refrão",
      "deixa": "Toda Terra…",
      "graus": "_ IIm~5 V~3 ; _ I~1 V/VII~2 VIm~2 V~3 ; _ IV~2 V~2 VI~4 ; _ IIm~5 V~3 ; _ I~1 V/VII~2 VIm~2 V~3 ; _ IV~1 V~2 I~1 I4~1 I2~1 I~2"
     },
@@ -3135,11 +2577,6 @@
      "nome": "Final",
      "deixa": "A honra…",
      "graus": "I~2 V/VII~2 VIm~1 IIIm~3 ; _ IV~2 I9/III~6 ; _ IIm~1 I~1 bVII~1 IV/VI~2 V~3"
-    },
-    {
-     "nome": "Final",
-     "deixa": "A honra…",
-     "graus": "I~2 V/VII~2 VIm~1 IIIm~3 ; _ IV~2 I9/III~6 ; _ IIm~1 I~1 bVII~1 IV/VI~2 V~1 I~2"
     }
    ],
    "apelidos": [
@@ -3151,7 +2588,6 @@
    "artista": "Harpa Cristã",
    "tom": "A",
    "cifraclub": "harpa-crista/porque-ele-vive",
-   "roteiro": "Intro → Refrão → Parte 1 → Primeira Parte → Refrão → Parte 2 → Segunda Parte → Refrão → Parte 3 → Solo → Refrão → Parte 4",
    "secoes": [
     {
      "nome": "Intro",
@@ -3171,11 +2607,6 @@
      "nome": "Primeira Parte",
      "deixa": "Deus enviou…",
      "graus": "_ IV~8 ; _ I9~4 IIm~1 V~3 ; _ I9~5 IV~3 ; IIm~1 I9/III~1 VIm~2 V/VII~4 ; _ IV~8"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Porque Ele…",
-     "graus": "_ I9~8 ; _ IV~8 ; _ I9~8 ; _ V~8"
     },
     {
      "nome": "Parte 2",
@@ -3212,7 +2643,6 @@
    "artista": "Ronaldo Bezerra",
    "tom": "G",
    "cifraclub": "ronaldo-bezerra/tu-sondas",
-   "roteiro": "Intro → Primeira Parte → Pré-Refrão → Parte 1 → Primeira Parte → Pré-Refrão → Refrão → Parte 2 → Refrão → Refrão Final → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -3229,27 +2659,13 @@
      "graus": "I/III~2 IV~2 I/III~1 IV~3 ; _ I/III~2 IV~1 IIm7~2 V~3"
     },
     {
-     "nome": "Parte 1",
-     "graus": "V/VII IV/VI V I/III IV"
-    },
-    {
-     "nome": "Primeira Parte",
-     "deixa": "Teus olhos…",
-     "graus": "_ I~3 VIm7~5 ; _ IV7M~5 V~3 ; I~8 ; _ VIm7~8 ; _ IV7M~2 IIm7~2 V4~1 V~3"
-    },
-    {
      "nome": "Refrão",
      "deixa": "Sei que…",
      "graus": "I~1 V/VII~1 VIm7~2 IIIm/V~1 IV~3 ; _ IIm7~4 V4~1 V~3 ; V/VII~1 I~1 V/VII~1 VIm7~1 IIIm/V~1 I/III~1 IIm7~1 ; V~3 IV2~1 IIm7~1 VIm~3"
     },
     {
-     "nome": "Parte 2",
+     "nome": "Parte 1",
      "graus": "IV IIm7 VIm V"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Sei que…",
-     "graus": "I~1 V/VII~1 VIm7~2 IIIm/V~1 IV~3 ; _ IIm7~4 V4~1 V~3 ; V/VII~1 I~1 V/VII~1 VIm7~1 IIIm/V~1 I/III~1 IIm7~1 ; V~3 IV2~1 VI4~1 VI/bII~3"
     },
     {
      "nome": "Refrão Final",
@@ -3270,7 +2686,6 @@
    "artista": "Heloísa Rosa",
    "tom": "G",
    "cifraclub": "heloisa-rosa/ha-um-lugar",
-   "roteiro": "Intro → Segunda Parte → Refrão → Segunda Parte → Refrão ×2 → Intro → Parte 1 → Refrão",
    "secoes": [
     {
      "nome": "Intro",
@@ -3282,7 +2697,7 @@
      "graus": "_ IV9~8 ; _ I~8 ; _ IV9~4 V/VII~4 ; VIm~2 IV9~3 I~3"
     },
     {
-     "nome": "Segunda Parte",
+     "nome": "Segunda Parte 2",
      "deixa": "Há um…",
      "graus": "_ IV9~8 ; _ I~8 ; _ IV9~4 V~4 ; _ VIm~8 ; _ IV9~5 I~3"
     },
@@ -3292,24 +2707,14 @@
      "graus": "_ IV9~8 ; _ I~8 ; _ IV9~8 ; _ IV9~4 I~4"
     },
     {
-     "nome": "Segunda Parte",
-     "deixa": "Há um…",
-     "graus": "_ IV9~8 ; _ I~8 ; _ IV9~5 V~3 ; _ VIm~8 ; _ IV9~5 I~3"
-    },
-    {
-     "nome": "Segunda Parte",
+     "nome": "Segunda Parte 3",
      "deixa": "Há um…",
      "graus": "_ IV9~8 ; _ I~8 ; _ IV9~8 ; _ V~4 VIm~4 ; _ IV9~4 I~4"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Esse lugar…",
      "graus": "_ IV9~8 ; _ I~8 ; _ IV9~8 ; _ I~8"
-    },
-    {
-     "nome": "Parte 1",
-     "deixa": "És tudo…",
-     "graus": "_ IV9~8 ; _ I~8 ; _ IV9~8 ; I~8"
     }
    ],
    "apelidos": [
@@ -3322,14 +2727,13 @@
    "tom": "C",
    "tomPelosAcordes": true,
    "cifraclub": "isaias-saad/bondade-de-deus",
-   "roteiro": "Intro → Primeira Parte → Refrão → Segunda Parte → Refrão ×2 → Parte 1 → Ponte → Parte 2 → Ponte → Parte 2 → Refrão ×2",
    "secoes": [
     {
      "nome": "Intro",
      "graus": "I I4 I I4"
     },
     {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte / Segunda Parte",
      "deixa": "Te amo…",
      "graus": "_ I~8 ; _ IV7M/I~4 I~4 ; V/VII~4 VIm7~4 ; _ IV7M/I~4 V6~4 ; _ VIm7~3 IV7M/I~5 ; _ I~2 V/VII~2 VIm7~4 ; _ IV7M/I~3 V6~2 I~3"
     },
@@ -3339,11 +2743,6 @@
      "graus": "IV7M/I~5 I~3 ; IV7M/I~4 I~1 V6~3 ; IV7M/I~5 VIm7~3 ; _ IV7M/I~3 V6~2 I~3"
     },
     {
-     "nome": "Segunda Parte",
-     "deixa": "Tua doce…",
-     "graus": "_ I~8 ; _ IV7M/I~5 I~3 ; _ V/VII~3 VIm7~5 ; _ IV7M/I~4 V6~4 ; _ VIm7~3 IV7M/I~5 ; _ I~2 V/VII~2 VIm7~4 ; _ IV7M/I~2 V~2 I~4"
-    },
-    {
      "nome": "Parte 1",
      "graus": "I9 I I4 ; I I9 I I4"
     },
@@ -3351,11 +2750,6 @@
      "nome": "Ponte",
      "deixa": "Tua bondade…",
      "graus": "I/III~4 IV7M/I~4 ; _ V6~5 I~3 ; I/III~4 IV7M/I~4 ; _ V6~5 I~3"
-    },
-    {
-     "nome": "Parte 2",
-     "deixa": "Eu me…",
-     "graus": "_ I/III~3 IV7M/I~5 ; _ V6~4 VIm7~4 ; I/III~4 IV7M/I~4 ; _ V6~5 I~3"
     }
    ],
    "apelidos": [
@@ -3378,7 +2772,6 @@
    "artista": "Gabriel Guedes",
    "tom": "D",
    "cifraclub": "gabriel-guedes/outro-igual-nao-ha-ao-rei-nos-coroamos",
-   "roteiro": "Intro → Parte 1 → Refrão → Parte 2 → Refrão → Parte 3 → Parte 4 → Refrão → Ponte → Refrão → Parte 5 → Parte 6",
    "secoes": [
     {
      "nome": "Intro",
@@ -3396,26 +2789,16 @@
     },
     {
      "nome": "Parte 2",
-     "deixa": "Sobre o…",
-     "graus": "VIm~5 IV~3 ; _ I~4 IIIm~4 ; VIm~5 IIm~3 ; I~5 V~3"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Digno é…",
-     "graus": "VIm~2 V/VII~2 I~4 ; _ IIm~5 IV~3 ; _ V~5 VIm~3 ; VIm~3 V/VII~2 I~3 ; _ IIm~5 IV~3 ; _ V~5 VIm~3"
-    },
-    {
-     "nome": "Parte 3",
      "deixa": "Ao Rei…",
      "graus": "_ VIm~8 ; _ VIm~8 ; _ IV~8 ; _ V~5 VIm~3 ; _ VIm~8 ; _ VIm~8 ; _ IV~8 ; _ V~4 VIm~4"
     },
     {
-     "nome": "Parte 4",
+     "nome": "Parte 3",
      "deixa": "Ao Rei…",
      "graus": "_ VIm~8 ; _ VIm~8 ; _ IV~8 ; _ V~5 VIm~3 ; _ IIm~8 ; _ I~8 ; _ IV~8 ; _ V~4 VIm~4"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Digno é…",
      "graus": "IV~2 IV/V~3 IV~3 ; I4~1 I~4 IV~3 ; _ V~5 VIm~3 ; IV~3 V~2 VIm~3 ; I4~1 I~4 IV~3 ; _ V~5 II~3"
     },
@@ -3424,18 +2807,13 @@
      "graus": "IV II IV II ; IV II IV II"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 3",
      "deixa": "Digno é…",
      "graus": "IV~2 V~2 VIm~4 ; _ I~5 IV~3 ; _ V~5 VIm~3 ; IV~3 V~1 VIm~4 ; _ I~5 IV~3 ; _ V~5 VIm~3"
     },
     {
-     "nome": "Parte 5",
+     "nome": "Parte 4",
      "graus": "VIm V/VII I IIm IV"
-    },
-    {
-     "nome": "Parte 6",
-     "deixa": "Outro igual…",
-     "graus": "V~4 VIm~4"
     }
    ],
    "apelidos": [
@@ -3456,7 +2834,6 @@
    "artista": "Koinonya",
    "tom": "G",
    "cifraclub": "ministerio-koinonya-de-louvor/maravilhoso-s",
-   "roteiro": "Intro → Primeira Parte → Parte 1 → Primeira Parte → Refrão ×2 → Refrão Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -3472,7 +2849,7 @@
      "graus": "IV/VI V/VII"
     },
     {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte 2",
      "deixa": "Quão formoso…",
      "graus": "I~2 I9/III~1 V~1 V/VII~1 I~1 I/III~2 ; _ IV~1 I/III~1 IIm7~1 IV/I~1 IV/V~1 V~3 ; _ IV~2 V/IV~1 III~2 VIm7~3 ; _ IIm7~2 IV/V~1 V~1 I~1 IIm7~3"
     },
@@ -3497,14 +2874,9 @@
    "artista": "Gabriel Guedes",
    "tom": "C",
    "cifraclub": "gabriel-guedes/nada-mais",
-   "roteiro": "Intro → Primeira Parte → Ponte → Primeira Parte → Refrão ×5 → Primeira Parte → Refrão ×2",
    "secoes": [
     {
-     "nome": "Intro",
-     "graus": "I"
-    },
-    {
-     "nome": "Primeira Parte",
+     "nome": "Intro / Primeira Parte",
      "deixa": "Envolto em…",
      "graus": "_ IIm7~8 ; IV~4 I9~4 ; _ IIm7~4 IV~4 ; _ I~8"
     },
@@ -3519,12 +2891,12 @@
      "graus": "IV~1 IV9~2 IV~2 IV9~3 ; I/III~8 ; _ IV~5 IV9~3 ; _ I~8"
     },
     {
-     "nome": "Ponte",
+     "nome": "Ponte 2",
      "deixa": "Lamento por…",
      "graus": "IV~1 IV9~2 IV~5 ; I/III~1 I9/III~2 I/III~5 ; _ IV~8 ; _ IV9~2 IV~1 I~1 I9~1 I~3"
     },
     {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte 2",
      "deixa": "Não vim…",
      "graus": "_ IIm7~8 ; IV~3 I~1 I9~1 I~3 ; _ IIm7~5 IV~3 ; _ I~2 I4~3 I~3"
     },
@@ -3532,11 +2904,6 @@
      "nome": "Refrão",
      "deixa": "Só quero…",
      "graus": "_ IIm7~8 ; _ IV~8 ; _ VIm7~8 ; _ V~8"
-    },
-    {
-     "nome": "Primeira Parte",
-     "deixa": "Não vim…",
-     "graus": "_ IIm7~8 ; IV~3 I~5 ; _ IIm7~5 IV~3 ; _ I~2 I4~3 I~3"
     }
    ],
    "apelidos": [
@@ -3548,7 +2915,6 @@
    "artista": "Theo Rubia",
    "tom": "G",
    "cifraclub": "theo-rubia/eu-so-quero-tua-presenca",
-   "roteiro": "Primeira Parte → Parte 1 → Refrão ×2 → Parte 2 → Primeira Parte → Parte 3 → Refrão ×3 → Solo → Ponte ×2 → Refrão ×2 → Ponte ×3 → Refrão → Final",
    "secoes": [
     {
      "nome": "Primeira Parte",
@@ -3556,42 +2922,23 @@
      "graus": "I7M~8 ; _ VIm7(9)~8 ; IV9(11+)~8 ; _ I7M~8"
     },
     {
-     "nome": "Parte 1",
-     "deixa": "Meu coração…",
-     "graus": "_ I7M~8 ; _ VIm7(9)~8 ; _ IV9(11+)~8 ; _ I7M~8"
-    },
-    {
      "nome": "Refrão",
      "deixa": "Eu só…",
      "graus": "IV9~5 IIm7~3 ; I~5 VIm7~3 ; IV9~4 IIm7~4 ; _ I~5 VIm~3"
     },
     {
-     "nome": "Parte 2",
-     "graus": "I"
-    },
-    {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte 2",
      "deixa": "Estou te…",
      "graus": "I~8 ; _ VIm7~8 ; IV9~8 ; _ I~8"
-    },
-    {
-     "nome": "Parte 3",
-     "deixa": "Meu coração…",
-     "graus": "_ I~8 ; _ VIm7~8 ; _ IV9~8 ; _ I~8"
     },
     {
      "nome": "Solo",
      "graus": "IV9 I/III IV9 I/III ; IV9 I/III IIm7 ; VIm V/VII I I/III"
     },
     {
-     "nome": "Ponte",
+     "nome": "Ponte / Final",
      "deixa": "Eu não…",
      "graus": "IV9~3 I/III~5 ; IV9~3 I/III~5 ; IV9~3 I/III~5 ; IIm7~2 VIm~2 V/VII~1 I~1 I/III~2"
-    },
-    {
-     "nome": "Final",
-     "deixa": "Eu não…",
-     "graus": "IV9~3 I/III~5 ; IV9~3 I/III~5 ; IV9~3 I/III~5 ; IIm7~2 VIm~2 V/VII~4"
     }
    ],
    "apelidos": [
@@ -3603,21 +2950,15 @@
    "artista": "Gabriela Rocha",
    "tom": "G",
    "cifraclub": "gabriela-rocha/me-atraiu",
-   "roteiro": "Intro → Ponte 2 → Refrão → Solo 1 → Ponte 2 → Refrão → Solo 1 → Parte 1 → Parte 2 ×2 → Refrão → Parte 3 → Ponte 2 → Solo 1",
    "secoes": [
     {
      "nome": "Intro",
-     "graus": "IV7M V9(11) IIIm7(11) IV7M"
+     "graus": "V9(11) IIIm7(11) IV7M ; IV7M V9(11) IIIm7(11) IV7M"
     },
     {
-     "nome": "Ponte 2",
+     "nome": "Ponte",
      "deixa": "Em qualquer…",
      "graus": "_ V9(11)~8 ; _ IIIm7(11)~8 ; _ IV7M~8 ; _ V9(11)~8 ; _ IIIm7(11)~8 ; _ IV7M~8"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "É que…",
-     "graus": "_ IV9~8 ; _ V~8 ; _ IIIm7(11)~8 ; _ VIm~8 ; _ V~8"
     },
     {
      "nome": "Refrão",
@@ -3625,7 +2966,7 @@
      "graus": "_ IV9~8 ; _ V~8 ; _ IIIm7(11)~8 ; _ VIm~8 ; _ V~8 ; _ IV7M~2 IV7M(5-)~3 IV7M~3"
     },
     {
-     "nome": "Solo 1",
+     "nome": "Solo",
      "graus": "V9(11) IIIm7(11) IV7M"
     },
     {
@@ -3636,15 +2977,6 @@
      "nome": "Parte 2",
      "deixa": "Atraído pela…",
      "graus": "IV7M~3 V9(11)~5 ; VIm~3 I7M~5 ; IV7M~3 V9(11)~5 ; VIm~3 I7M~5"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "E a…",
-     "graus": "_ V~8 ; _ IIIm7(11)~8 ; _ VIm~8 ; _ V~8"
-    },
-    {
-     "nome": "Parte 3",
-     "graus": "V9(11) IIIm7(11) IV7M ; IV7M V9(11) IIIm7(11) IV7M"
     }
    ],
    "apelidos": [
@@ -3656,7 +2988,6 @@
    "artista": "Felipe Rodrigues",
    "tom": "C",
    "cifraclub": "felipe-rodrigues/tudo-e-perda-quem-e-esse",
-   "roteiro": "Parte 1 → Parte 2 → Parte 3 → Parte 2 → Parte 3 ×2 → Parte 4 → Parte 5 ×4 → Parte 6 → Parte 3 → Parte 7 → Parte 5 ×4 → Parte 8 ×2 → Parte 9 → Parte 10 → Parte 11 → Parte 12 → Parte 13 → Parte 14 → Parte 15 → Parte 16 → Parte 15 → Refrão 1 → Parte 17 → Parte 15 → Parte 18 → Refrão 1 → Parte 17 → Parte 15 → Parte 18 → Refrão 1 → Parte 15 → Parte 19 → Refrão 1 → Parte 15 → Parte 19 → Parte 20",
    "secoes": [
     {
      "nome": "Parte 1",
@@ -3684,79 +3015,54 @@
     },
     {
      "nome": "Parte 6",
-     "deixa": "Nada eu…",
-     "graus": "_ I/III~4 IV~4 ; _ IIm~3 I~2 V~3 ; _ I/III~4 IV~4"
-    },
-    {
-     "nome": "Parte 7",
      "graus": "IIm I V I/III IV ; IIm I V I/III IV"
     },
     {
-     "nome": "Parte 8",
+     "nome": "Refrão",
      "deixa": "Eu só…",
      "graus": "IV~8 ; V~8 ; _ IIIm~8 ; _ VIm~8"
     },
     {
-     "nome": "Parte 9",
+     "nome": "Parte 7",
      "deixa": "Sua irresistível…",
      "graus": "IIm7~2 I/III~2 IV~1 V~3"
     },
     {
-     "nome": "Parte 10",
+     "nome": "Parte 8",
      "deixa": "Quem é…",
      "graus": "_ I~8 ; _ VIm~8 ; _ IV~8 ; _ IIm~5 I/V~3 ; _ V2~8"
     },
     {
-     "nome": "Parte 11",
+     "nome": "Parte 9",
      "graus": "IV V VIm IIIm"
     },
     {
-     "nome": "Parte 12",
+     "nome": "Parte 10",
      "deixa": "Eu não…",
      "graus": "IV~5 V~3 ; _ VIm~8 ; _ IIIm~8 ; _ IV~8"
     },
     {
-     "nome": "Parte 13",
+     "nome": "Parte 11",
      "deixa": "A minha…",
      "graus": "_ V~8 ; _ VIm~8 ; _ IIIm~8 ; _ IV~8"
     },
     {
-     "nome": "Parte 14",
+     "nome": "Parte 12",
      "deixa": "Não adianta…",
      "graus": "IV~1 V~1 VIm~6"
     },
     {
-     "nome": "Parte 15",
+     "nome": "Parte 13",
      "deixa": "Se de…",
      "graus": "IIIm7~8"
     },
     {
-     "nome": "Parte 16",
-     "deixa": "A outra…",
-     "graus": "IV~1 V~7 ; VIm~8"
-    },
-    {
-     "nome": "Refrão 1",
-     "deixa": "Na minha…",
-     "graus": "IV~8"
-    },
-    {
-     "nome": "Parte 17",
-     "deixa": "Me achei…",
-     "graus": "V~8"
-    },
-    {
-     "nome": "Parte 18",
-     "deixa": "Que estava…",
-     "graus": "VIm~8"
-    },
-    {
-     "nome": "Parte 19",
+     "nome": "Parte 14",
      "deixa": "Tira a…",
      "graus": "IIm~8"
     },
     {
-     "nome": "Parte 20",
+     "nome": "Parte 15",
      "deixa": "Do beber…",
      "graus": "I~5 IV~3"
     }
@@ -3770,7 +3076,6 @@
    "artista": "Koinonya",
    "tom": "E",
    "cifraclub": "ministerio-koinonya-de-louvor/tu-es-soberano",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 3 → Parte 1 → Parte 2 → Parte 4",
    "secoes": [
     {
      "nome": "Intro",
@@ -3806,7 +3111,6 @@
    "artista": "Aline Barros",
    "tom": "C",
    "cifraclub": "aline-barros/ao-unico",
-   "roteiro": "Intro → Primeira Parte → Segunda Parte → Primeira Parte → Segunda Parte → Refrão → Terceira Parte → Interlúdio → Segunda Parte → Refrão → Terceira Parte → Refrão → Terceira Parte",
    "secoes": [
     {
      "nome": "Intro",
@@ -3837,17 +3141,12 @@
      "graus": "V/VII VIm7 VIm7/V IV I/III ; bIII bII/IV II/#IV V4 V"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Coroamos a…",
      "graus": "VIm7~1 IIIm7~1 IV~1 V~1 I~1 V/VII~3 ; VIm7~1 IIIm7~1 IV~1 V~1 I~4"
     },
     {
-     "nome": "Terceira Parte",
-     "deixa": "Adoramos o…",
-     "graus": "_ IV~4 V~4 ; _ III/bVI~5 VIm~3 ; _ IIm7~2 V~1 V7~1 I~1 V/VII~3"
-    },
-    {
-     "nome": "Terceira Parte",
+     "nome": "Terceira Parte 2",
      "deixa": "Adoramos o…",
      "graus": "_ IV~4 V~4 ; _ III/bVI~5 VIm~3 ; _ IIm7~1 I/III~1 IV~1 V~1 I~1 V/VII~1 VIm~1 ; _ IIm7~1 I/III~1 IV~1 V~1 I~4"
     }
@@ -3863,7 +3162,6 @@
    "tom": "C",
    "tomPelosAcordes": true,
    "cifraclub": "theo-rubia/pode-morar-aqui",
-   "roteiro": "Primeira Parte → Pré-Refrão → Primeira Parte → Pré-Refrão → Parte 1 → Refrão ×2 → Solo → Pré-Refrão → Refrão ×2 → Final",
    "secoes": [
     {
      "nome": "Primeira Parte",
@@ -3876,37 +3174,23 @@
      "graus": "_ IV~8 ; _ I~8 ; _ VIm7~8 ; V~3 I/III~2 IV~3 ; VIm7~2 V~1 I/III~2 IV~3 ; VIm7~3 V~5"
     },
     {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte 2",
      "deixa": "Minhas lamparinas…",
      "graus": "I~5 VIm7~3 ; I~8 ; _ VIm7~8 ; I/III~8 ; IV~3 I~2 V~3 ; I/III~8 ; IV~3 I/III~1 IV~1 V~3"
     },
     {
-     "nome": "Pré-Refrão",
-     "deixa": "Eu já…",
-     "graus": "_ IV~8 ; _ I~8 ; _ VIm7~8 ; V~2 I/III~2 IV~4 ; VIm7~3 V~2 IV~3 ; VIm7~3 V~5"
-    },
-    {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão 2",
      "deixa": "Eu já…",
      "graus": "_ I/III~4 IV~4 ; _ I~8 ; _ VIm7~8 ; V~2 I/III~2 IV~4 ; VIm7~3 V~2 IV~3 ; VIm7~3 V~5"
-    },
-    {
-     "nome": "Parte 1",
-     "graus": "IV V VIm7 IIIm"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Tem fogo…",
-     "graus": "IV~8 ; V~8 ; VIm7~8 ; IIIm~8 ; IV~8 ; V~8 ; VIm7~8 ; IIIm~8"
     },
     {
      "nome": "Solo",
      "graus": "IV V VIm7 IIIm ; IV V VIm7 IIIm ; IV V VIm7 IIIm ; IV V VIm7 IIIm"
     },
     {
-     "nome": "Pré-Refrão",
-     "deixa": "Eu já…",
-     "graus": "I/III~5 IV~3 ; _ I~8 ; _ VIm7~8 ; V~2 I/III~2 IV~4 ; VIm7~3 V~2 IV~3 ; VIm7~3 V~5"
+     "nome": "Refrão",
+     "deixa": "Tem fogo…",
+     "graus": "IV~8 ; V~8 ; VIm7~8 ; IIIm~8 ; IV~8 ; V~8 ; VIm7~8 ; IIIm~8"
     },
     {
      "nome": "Final",
@@ -3922,7 +3206,6 @@
    "artista": "Mananciais RJ",
    "tom": "D",
    "cifraclub": "mananciais-rj/soberano-tu-es",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 1",
    "secoes": [
     {
      "nome": "Intro",
@@ -3948,24 +3231,19 @@
    "artista": "Davi Fernandes",
    "tom": "C",
    "cifraclub": "davi-fernandes/cultura-do-ceu",
-   "roteiro": "Intro → Parte 1 ×2 → Intro → Parte 1 ×2 → Parte 2 → Parte 3 → Final",
    "secoes": [
     {
      "nome": "Intro",
-     "graus": "IV VIm V"
-    },
-    {
-     "nome": "Parte 1",
      "deixa": "Aqui na…",
      "graus": "IV~3 VIm~2 V~3 ; _ IV~8 ; _ VIm~5 V~3"
     },
     {
-     "nome": "Parte 2",
+     "nome": "Parte 1",
      "deixa": "Venha o…",
      "graus": "_ IV~8 ; _ V~8 ; _ IV~8 ; _ V~8"
     },
     {
-     "nome": "Parte 3",
+     "nome": "Parte 2",
      "deixa": "Te convidamos…",
      "graus": "IV~8 ; VIm~8 ; V~8 ; IIIm~8 ; _ IV~8"
     },
@@ -3983,7 +3261,6 @@
    "artista": "Gustavo Veríssimo",
    "tom": "Bb",
    "cifraclub": "gustavo-verissimo/a-terra-clama",
-   "roteiro": "Verso → Pré → Refrão",
    "secoes": [
     {
      "nome": "Verso",
@@ -4010,7 +3287,6 @@
    "artista": "Arianne",
    "tom": "G",
    "cifraclub": "arianne/o-espirito-de-deus-esta-aqui",
-   "roteiro": "Intro → Primeira Parte → Pré-Refrão → Parte 1 → Refrão → Pós - Refrão → Ponte → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -4059,29 +3335,24 @@
    "artista": "Felipe Rodrigues",
    "tom": "E",
    "cifraclub": "felipe-rodrigues/atrai-o-meu-coracao-acustico",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 3 → Parte 4",
    "secoes": [
     {
      "nome": "Intro",
-     "graus": "I"
-    },
-    {
-     "nome": "Parte 1",
      "deixa": "Tu és…",
      "graus": "I~2 IV~3 V~3 ; _ I~8 ; IIm7~1 IIIm7~1 IV~3 V~3 ; _ I~3 IIm7~2 I~3"
     },
     {
-     "nome": "Parte 2",
+     "nome": "Parte 1",
      "deixa": "Sem Ti…",
      "graus": "_ IV~2 V~3 I~3 ; _ IIm7~8 ; IIIm7~3 IV~5 ; _ V4~5 V~3"
     },
     {
-     "nome": "Parte 3",
+     "nome": "Parte 2",
      "deixa": "A Tua…",
      "graus": "IIIm7~1 IV~4 I~3 ; IIIm7~1 IV~4 I~3"
     },
     {
-     "nome": "Parte 4",
+     "nome": "Parte 3",
      "deixa": "Atrai o…",
      "graus": "_ IV~8 ; _ IIm~4 IV~4 ; V4~3 V~2 I~3 ; _ IV~8 ; _ IIm~8 ; _ I~3 VIm7~1 V~1 I~3 ; _ IV~8 ; _ IIm~4 IV~4 ; V4~3 V~2 I~3 ; _ IV~8 ; _ IIm~8 ; I~3 VIm7~1 V~1 I~3"
     }
@@ -4095,7 +3366,6 @@
    "artista": "Aline Barros",
    "tom": "C",
    "cifraclub": "aline-barros/sonda-me-usa-me",
-   "roteiro": "Intro → Primeira Parte → Pré-Refrão → Refrão → Primeira Parte → Pré-Refrão → Refrão → Ponte → Refrão → Ponte",
    "secoes": [
     {
      "nome": "Intro",
@@ -4117,22 +3387,12 @@
      "graus": "_ I~4 V/VII~4 ; _ VIm~4 VIm7/V~4 ; _ IV9~4 I/III~4 ; _ IV/VI~3 V/VII~5 ; _ I~4 V/VII~4 ; _ VIm~4 VIm7/V~4 ; _ IV9~4 I/III~4 ; _ IV9~4 V~4 ; _ VIm~8 ; IV~5 V~3"
     },
     {
-     "nome": "Pré-Refrão",
-     "deixa": "E enche-me…",
-     "graus": "IV9~3 V/IV~5 ; IIIm7~5 VIm~3 ; VIm7/V~2 IV9~1 V~2 IV/VI~3 ; V/VII~8"
-    },
-    {
      "nome": "Ponte",
      "deixa": "Sonda-me, quebranta-me…",
      "graus": "I~2 VIm~2 IV9~4 ; IIm~3 IV9~2 V~3 ; I~2 VIm~2 IV9~4 ; IIm~2 IV9~1 V~5"
     },
     {
-     "nome": "Ponte",
-     "deixa": "Sonda-me, quebranta-me…",
-     "graus": "I~2 VIm~2 IV9~4 ; IIm~3 IV9~2 V~3 ; I~2 VIm~2 IV9~4 ; IIm~2 IV9~1 V~2 VIm~1 V/VII~2"
-    },
-    {
-     "nome": "Ponte",
+     "nome": "Ponte 2",
      "deixa": "Sonda-me, quebranta-me…",
      "graus": "I~2 VIm~2 IV9~4 ; IIm~3 IV9~2 V~3 ; I~2 VIm~2 IV9~4 ; IIm~2 IV9~1 V~1 VIm~1 V~3 ; IV9~2 V~3 I~3"
     }
@@ -4146,7 +3406,6 @@
    "artista": "fhop music",
    "tom": "D",
    "cifraclub": "florianopolis-house-of-prayer/uma-vez",
-   "roteiro": "Primeira Parte → Pré-Refrão → Refrão → Parte 1 → Primeira Parte → Pré-Refrão → Refrão → Ponte",
    "secoes": [
     {
      "nome": "Primeira Parte",
@@ -4159,44 +3418,24 @@
      "graus": "IV9~3 V9~5 ; IV9~5 V9~3 ; IV9~3 V9~5 ; VIm11~5 V9~3"
     },
     {
-     "nome": "Refrão",
-     "deixa": "Uma vez…",
-     "graus": "_ IV7M(9)~8 ; _ I/III~8 ; _ IIm7~8"
+     "nome": "Refrão / Ponte",
+     "deixa": "Eu estou…",
+     "graus": "_ IV7M(9)~8 ; _ I/III~8 ; _ IIm7~8 ; I/III~8"
     },
     {
-     "nome": "Parte 1",
-     "deixa": "Os meus…",
-     "graus": "_ I/III~8"
-    },
-    {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte 2",
      "deixa": "Eu não…",
      "graus": "VIm~8 ; V6~5 VIm~3 ; _ V6~8 ; VIm~5 V6~3 ; _ VIm~8 ; _ V6~8"
     },
     {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão 2",
      "deixa": "As escamas…",
      "graus": "IV~3 V9~5 ; IV~5 V9~3 ; IV~3 V9~5 ; VIm~5 V9~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão / Ponte 2",
      "deixa": "Uma vez…",
      "graus": "_ IV7M~8 ; _ I/III~8 ; _ IIm7~8 ; _ I/III~8"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Uma vez…",
-     "graus": "_ IV7M~8 ; _ I/III~8 ; _ IIm7~8 ; _ I/III~4 IV7M~4"
-    },
-    {
-     "nome": "Ponte",
-     "deixa": "Eu estou…",
-     "graus": "_ IV7M~8 ; _ I/III~8 ; _ IIm7~8 ; I/III~8"
-    },
-    {
-     "nome": "Ponte",
-     "deixa": "Eu estou…",
-     "graus": "_ IV7M(9)~8 ; _ I/III~8 ; _ IIm7~8 ; I/III~8"
     }
    ],
    "apelidos": [
@@ -4208,7 +3447,6 @@
    "artista": "Paulo César Baruk",
    "tom": "G",
    "cifraclub": "paulo-cesar-baruk/ate-que-nada-mais-importe",
-   "roteiro": "Intro → Parte 1 → Pré-Refrão → Refrão → Pré-Refrão → Refrão → Parte 2 → Ponte → Refrão → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -4230,12 +3468,12 @@
      "graus": "I~8 ; IV7M~8 ; _ IIm~8 ; IV~4 I~1 IV7M~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Até que…",
      "graus": "I~8 ; IV7M~8 ; _ IIm~8 ; IV7M~8"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 3",
      "deixa": "Até que…",
      "graus": "I~8 ; IV7M~8 ; _ IIm~5 IV7M~3 ; _ I~8"
     },
@@ -4250,12 +3488,7 @@
      "graus": "IV~2 IIm~3 I~3 ; _ V~5 IV~3 ; _ IIm~4 I~4 ; _ V~8 ; _ IV~1 IIm~2 I~1 V~4"
     },
     {
-     "nome": "Refrão",
-     "deixa": "Até que…",
-     "graus": "I~8 ; IV7M~8 ; _ IIm~8 ; _ IV7M~8"
-    },
-    {
-     "nome": "Refrão",
+     "nome": "Refrão 4",
      "deixa": "Até que…",
      "graus": "I~8 ; IV7M~8 ; _ IIm~5 IV~3"
     },
@@ -4273,16 +3506,11 @@
    "artista": "fhop music",
    "tom": "E",
    "cifraclub": "florianopolis-house-of-prayer/a-boa-parte",
-   "roteiro": "Intro → Primeira Parte → Pré-Refrão → Primeira Parte → Solo → Primeira Parte → Pré-Refrão → Refrão → Parte 1 → Ponte ×4 → Refrão → Ponte ×4 → Primeira Parte",
    "secoes": [
     {
-     "nome": "Intro",
-     "graus": "I"
-    },
-    {
-     "nome": "Primeira Parte",
+     "nome": "Intro / Primeira Parte",
      "deixa": "Precioso Jesus…",
-     "graus": "I~8"
+     "graus": "I~8 ; _ IV2~4 V4~4 ; VIm7~4 IV2~1 I~3"
     },
     {
      "nome": "Pré-Refrão",
@@ -4294,12 +3522,7 @@
      "graus": "VIm V4 I"
     },
     {
-     "nome": "Primeira Parte",
-     "deixa": "Precioso Jesus…",
-     "graus": "I~8 ; _ IV2~4 V4~4 ; VIm7~4 IV2~1 I~3"
-    },
-    {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão 2",
      "deixa": "Tudo o…",
      "graus": "I~4 IV2~4 ; _ VIm~2 IV2~3 I~3 ; _ IV2~5 I~3 ; VIm7~3 IV2~2 I~3 ; VIm7~3 IV2~2 I~3"
     },
@@ -4318,7 +3541,7 @@
      "graus": "_ V4~5 I/III~3 ; _ IV2~5 V4~3 ; _ I/III~2 IV2~6"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Eu encontrei…",
      "graus": "I~5 IIm7~3 ; I/III~4 IV2~1 V4~3 ; VIm7~4 IIm7~1 I~3 ; IV2~5 V4~3"
     }
@@ -4332,7 +3555,6 @@
    "artista": "Laura Souguellis",
    "tom": "C",
    "cifraclub": "laura-souguellis/abba",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 1 → Parte 3 → Parte 4 → Parte 5 → Parte 4 → Parte 3 → Parte 1 → Parte 5 → Parte 4 → Parte 3 → Parte 6 → Parte 1 → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -4340,8 +3562,8 @@
     },
     {
      "nome": "Parte 1",
-     "deixa": "És mais…",
-     "graus": "I9~5 IV9~3 ; I9~5 IV9~3"
+     "deixa": "Estas mais…",
+     "graus": "I9~5 IV9~3 ; I9~5 IV9~3 ; I9~5 IV9~3 ; I9~5 IV9~3"
     },
     {
      "nome": "Parte 2",
@@ -4354,18 +3576,8 @@
     },
     {
      "nome": "Parte 4",
-     "deixa": "Estas mais…",
-     "graus": "I9~5 IV9~3 ; I9~5 IV9~3 ; I9~5 IV9~3 ; I9~5 IV9~3"
-    },
-    {
-     "nome": "Parte 5",
      "deixa": "Teus pensamentos…",
      "graus": "I9~3 IIIm~2 IV9~3 ; _ I9~8 ; _ IV9~8 ; I9~3 IIIm~2 IV9~3 ; _ I9~8 ; _ IV9~8"
-    },
-    {
-     "nome": "Parte 6",
-     "deixa": "Teus pensamentos…",
-     "graus": "I9~3 IIIm~2 IV9~3 ; _ I9~8 ; _ IV9~8"
     },
     {
      "nome": "Final",
@@ -4382,14 +3594,9 @@
    "tom": "A",
    "tomPelosAcordes": true,
    "cifraclub": "diante-do-trono/nos-bracos-do-pai",
-   "roteiro": "Intro → Primeira Parte → Pré-Refrão → Refrão → Parte 1 → Parte 2 → Refrão → Primeira Parte → Pré-Refrão → Refrão → Parte 1 → Parte 3 → Refrão → Parte 1 → Parte 4 → Refrão ×2 → Segunda Parte → Parte 5 → Segunda Parte",
    "secoes": [
     {
-     "nome": "Intro",
-     "graus": "I V/VII VIm7(11) V/VII ; I I4 I V/VII VIm7(11)"
-    },
-    {
-     "nome": "Primeira Parte",
+     "nome": "Intro / Primeira Parte",
      "deixa": "Pai, Estou…",
      "graus": "I~1 V/VII~1 VIm7(11)~2 V/VII~4 ; I~1 I4~1 I~1 V/VII~1 VIm7(11)~4 ; _ IV~2 I/III~2 V4~1 V~3"
     },
@@ -4413,7 +3620,7 @@
      "graus": "I~2 I4~1 I~1 V~2 V4~2 ; V~2 IV~6 ; I/III~1 IIm7~1 VIm7(11)~2 V/VII~4 ; _ VIm7(11)~3 V~2 IV~3 ; _ I/III~1 IIm7~3 I/III~1 V~3 ; _ VIm7(11)~3 V/VII~2 IV~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Vem filho…",
      "graus": "I~4 I4~1 I~3 ; V~3 IV~1 V/IV~1 IV~3 ; I~4 I4~1 I~3 ; V~2 IV~1 IV/VI~1 V/VII~1 IV~3"
     },
@@ -4425,17 +3632,7 @@
     {
      "nome": "Parte 3",
      "deixa": "E bem…",
-     "graus": "I~2 I4~1 I~1 V~2 V4~2 ; V~2 IV~6 ; I/III~1 IIm7~1 VIm7(11)~2 V/VII~4 ; _ VIm7(11)~3 V~2 IV~3 ; _ I/III~1 IIm7~3 I/III~1 V~3 ; _ VIm7(11)~2 V/VII~1 IV~1 I/III~1 IIm7~1 V~2"
-    },
-    {
-     "nome": "Parte 4",
-     "deixa": "E bem…",
      "graus": "I~2 I4~1 I~1 V~2 V4~2 ; V~2 IV~6 ; I/III~2 IIm7~2 I/III~2 V~2 ; _ VIm7(11)~3 V/VII~2 IV~3 ; _ IIm7~3 I/III~2 V~3 ; _ VIm7(11)~3 V/VII~2 IV~3"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Vem filho…",
-     "graus": "I~4 I4~1 I~3 ; V~3 IV~1 V/IV~1 IV~3 ; I~4 I4~1 I~3 ; V~3 IV~1 V/IV~1 IV~3"
     },
     {
      "nome": "Segunda Parte",
@@ -4443,23 +3640,13 @@
      "graus": "I~1 V/VII~2 VIm7(11)~2 V/VII~3 ; I/III~3 IV~1 V4~4 ; V~2 I~1 IV/I~2 V/I~3"
     },
     {
-     "nome": "Segunda Parte",
-     "deixa": "Pai, meu…",
-     "graus": "I~1 V/VII~2 VIm7(11)~2 V/VII~3 ; I/III~3 IV~1 V4~4 ; V~4 I~4"
-    },
-    {
-     "nome": "Parte 5",
+     "nome": "Parte 4",
      "graus": "bIII/bII bII bIII/bII bII ; bIII7(4/9) bIII bIII7(4/9) bIII ; IIIm7 II/#IV I V/VII ; IIIm7 II/#IV V VI7"
     },
     {
-     "nome": "Segunda Parte",
+     "nome": "Segunda Parte 2",
      "deixa": "Pai, meu…",
      "graus": "II2~1 VI/bII~2 VIIm7~1 VI/bII~4 ; II/#IV~2 V~1 VI7(4)~5 ; VI7~2 II2~1 V~1 VI7~4"
-    },
-    {
-     "nome": "Segunda Parte",
-     "deixa": "Pai, meu…",
-     "graus": "II2~1 VI/bII~2 VIIm7~1 VI/bII~4 ; II/#IV~2 V~1 VI7(4)~5 ; VI7~4 II2~4"
     }
    ],
    "apelidos": [
@@ -4471,7 +3658,6 @@
    "artista": "Ton Molinari",
    "tom": "G",
    "cifraclub": "ton-molinari/senhor-te-amo",
-   "roteiro": "Parte 1 ×2 → Parte 2 → Parte 3 → Parte 4",
    "secoes": [
     {
      "nome": "Parte 1",
@@ -4503,29 +3689,24 @@
    "artista": "Ton Molinari",
    "tom": "E",
    "cifraclub": "ton-molinari/a-paz-e-uma-promessa",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 3 → Parte 4",
    "secoes": [
     {
      "nome": "Intro",
-     "graus": "I"
-    },
-    {
-     "nome": "Parte 1",
      "deixa": "Quando o…",
      "graus": "I~8 ; _ I/III~8 ; _ IIm~5 I~3 ; I~8 ; _ I/III~8 ; _ IIm~5 I~3"
     },
     {
-     "nome": "Parte 2",
+     "nome": "Parte 1",
      "deixa": "Que a…",
      "graus": "_ VIm~2 I/III~2 IV~4 ; _ VIm~2 I/III~3 IV~3 ; _ VIm~3 I/III~2 IV~3 ; _ IIm~5 I~3"
     },
     {
-     "nome": "Parte 3",
+     "nome": "Parte 2",
      "deixa": "Me lembrarei…",
      "graus": "_ IIm~3 I/III~2 IV~3 ; _ IIm~3 I/III~2 V~3"
     },
     {
-     "nome": "Parte 4",
+     "nome": "Parte 3",
      "deixa": "Você tem…",
      "graus": "_ IV~5 I~3 ; _ IV~5 I/III~3 ; _ IV~3 V~2 VIm~3 ; _ V~8"
     }
@@ -4540,7 +3721,6 @@
    "artista": "Central 3",
    "tom": "C",
    "cifraclub": "central-3/estremecem",
-   "roteiro": "Intro → Parte 1 ×2 → Parte 2 → Parte 3 → Parte 2 ×2 → Parte 4 → Parte 5 → Parte 6 → Parte 7 → Parte 4 ×2 → Parte 5 → Parte 8",
    "secoes": [
     {
      "nome": "Intro",
@@ -4573,15 +3753,6 @@
     },
     {
      "nome": "Parte 6",
-     "graus": "IV VIm V ; IV VIm V"
-    },
-    {
-     "nome": "Parte 7",
-     "deixa": "Jesus, Jesus…",
-     "graus": "IV~2 VIm~2 V~4 ; IV~3 VIm~2 V~3"
-    },
-    {
-     "nome": "Parte 8",
      "graus": "IV"
     }
    ],
@@ -4594,7 +3765,6 @@
    "artista": "Fernandinho",
    "tom": "G",
    "cifraclub": "fernandinho/nao-mais-escravos",
-   "roteiro": "Primeira Parte → Refrão → Parte 1 → Segunda Parte → Refrão → Parte 2 → Ponte ×2 → Parte 3 → Refrão ×2",
    "secoes": [
     {
      "nome": "Primeira Parte",
@@ -4608,7 +3778,7 @@
     },
     {
      "nome": "Parte 1",
-     "graus": "VIm V I III IV9"
+     "graus": "VIm V I III IV9 ; VIm V I III IV9 ; VIm V I III IV9 ; VIm V I III IV9 ; VIm V I III IV9 ; VIm V I III IV9 ; VIm V I III IV9 ; VIm V I III IV9 ; VIm V I III IV9 ; VIm V I III IV9 ; VIm V I III IV9 ; VIm V I III IV9 ; VIm V I III IV9"
     },
     {
      "nome": "Segunda Parte",
@@ -4616,21 +3786,12 @@
      "graus": "_ I~3 IIIm7~5 ; _ IV9~2 V9~3 I~3 ; _ I~3 IIIm7~5 ; _ IV9~2 V9~2 I~4"
     },
     {
-     "nome": "Refrão",
-     "deixa": "Eu não…",
-     "graus": "_ IV9~3 V9~2 I~3 ; VIm7~2 V9~2 I~4 ; _ IV9~3 V9~2 I~3 ; VIm7~2 V9~2 I~4"
-    },
-    {
-     "nome": "Parte 2",
-     "graus": "VIm V I III IV9 ; VIm V I III IV9 ; VIm V I III IV9 ; VIm V I III IV9 ; VIm V I III IV9 ; VIm V I III IV9 ; VIm V I III IV9 ; VIm V I III IV9 ; VIm V I III IV9 ; VIm V I III IV9 ; VIm V I III IV9 ; VIm V I III IV9 ; VIm V I III IV9"
-    },
-    {
      "nome": "Ponte",
      "deixa": "Abriu o…",
      "graus": "VIm7~2 V9~2 I~1 IV9~3 ; VIm7~2 V9~2 I~1 IV9~3 ; VIm7~2 V9~2 I~1 IIIm7~3 ; _ IV9~2 V9~2 I~4"
     },
     {
-     "nome": "Parte 3",
+     "nome": "Parte 2",
      "deixa": "Eu sou…",
      "graus": "_ IV9~2 V9~2 I~4 ; _ IV9~2 V9~2 I~4 ; _ IV9~2 V9~2 I~4 ; _ IV9~2 V9~2 I~4"
     }
@@ -4644,7 +3805,6 @@
    "artista": "Sarah Beatriz",
    "tom": "C",
    "cifraclub": "sarah-beatriz/o-medo-nao-vai-me-parar",
-   "roteiro": "Intro → Parte 1 → Pré-Refrão ×3 → Pré-Refrão → Refrão → Parte 2 → Pré-Refrão ×3 → Pré-Refrão → Refrão → Parte 3 → Refrão → Parte 3 → Ponte → Refrão → Parte 4",
    "secoes": [
     {
      "nome": "Intro",
@@ -4661,32 +3821,22 @@
      "graus": "IV7M~8 ; V~8"
     },
     {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão 2",
      "deixa": "Que presença…",
      "graus": "IV7M~8 ; _ V~3 V4~2 V~3"
     },
     {
      "nome": "Refrão",
-     "deixa": "Vem com…",
-     "graus": "_ VIm7~8 ; _ V~4 IV9~4 ; _ I9~5 V4~3"
-    },
-    {
-     "nome": "Parte 2",
      "deixa": "Traz o…",
      "graus": "_ VIm7~8 ; _ V~4 IV9~4 ; _ I9~4 V4~4 ; _ VIm7~1 IV9~2 I9/III~2 V4~3 ; _ VIm7~2 IV9~3 I9~3"
     },
     {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão 3",
      "deixa": "Que presença…",
      "graus": "IV7M~8 ; V4~8"
     },
     {
-     "nome": "Refrão",
-     "deixa": "Vem com…",
-     "graus": "_ VIm7~8 ; _ IV9~8 ; _ I9~5 V4~3"
-    },
-    {
-     "nome": "Parte 3",
+     "nome": "Refrão 2",
      "deixa": "Traz o…",
      "graus": "_ VIm7~8 ; _ IV9~8 ; _ I9~4 V4~4 ; _ VIm7~1 IV9~2 I9/III~2 V4~3 ; _ VIm7~1 IV9~2 I9~1 V4~4"
     },
@@ -4696,17 +3846,12 @@
      "graus": "VIm7~2 IV9~2 I9~1 V4/VII~3 ; VIm7~2 IV9~2 I9~1 V4/VII~3 ; VIm7~3 IV9~5 ; I9~3 V4/VII~5 ; VIm7~2 IV9~2 I9~1 V4/VII~3 ; VIm7~2 IV9~2 I9~1 V4~3 ; VIm7~2 IV9~2 I9~1 V4~3 ; VIm7~3 IV9~5 ; I9~3 V4~5 ; VIm7~2 IV9~2 I9~1 V4~3"
     },
     {
-     "nome": "Ponte",
-     "deixa": "O medo…",
-     "graus": "VIm7~2 IV9~2 I9~1 V4~3 ; VIm7~2 IV9~2 I9~1 V4~3 ; VIm7~3 IV9~5 ; I9~3 V4~5 ; VIm7~2 IV9~2 I9~1 V4~3"
-    },
-    {
-     "nome": "Refrão",
+     "nome": "Refrão 3",
      "deixa": "Vem com…",
      "graus": "_ VIm7~4 V~4 ; _ IV9~8 ; _ I9~4 V4/VII~4"
     },
     {
-     "nome": "Parte 4",
+     "nome": "Parte 2",
      "deixa": "Traz o…",
      "graus": "_ VIm7~8 ; _ IV9~8 ; _ I9~4 V4/VII~4 ; _ VIm7~1 IV9~2 I9/III~2 V4~3 ; _ VIm7~2 IV9~3 I9~3"
     }
@@ -4720,10 +3865,9 @@
    "artista": "Heloísa Rosa",
    "tom": "E",
    "cifraclub": "heloisa-rosa/vaidade",
-   "roteiro": "Intro → Parte 1 → Pré-Refrão → Refrão → Solo → Parte 2 → Solo → Parte 3 → Solo",
    "secoes": [
     {
-     "nome": "Intro",
+     "nome": "Intro / Solo",
      "graus": "IV9 I VIm V9 ; IV9 I VIm V9"
     },
     {
@@ -4751,10 +3895,6 @@
      "graus": "_ IV9~8 ; _ I~8 ; _ VIm~5 V9~3"
     },
     {
-     "nome": "Solo",
-     "graus": "IV9 I VIm V9"
-    },
-    {
      "nome": "Parte 3",
      "deixa": "Esconda-me do…",
      "graus": "_ IV9~8 ; _ I~4 VIm~1 V9~3 ; _ IV9~3 I~1 VIm~1 V9~3"
@@ -4769,7 +3909,6 @@
    "artista": "Davi Silva",
    "tom": "D",
    "cifraclub": "davi-silva/maior-prazer",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 3 → Parte 4 → Parte 5 → Parte 6 → Parte 3 → Parte 7",
    "secoes": [
     {
      "nome": "Intro",
@@ -4794,21 +3933,6 @@
      "nome": "Parte 4",
      "deixa": "Levanto as…",
      "graus": "I/III~2 IV~3 IIm7~3 ; _ I/III~4 VIm7~4 ; _ IIm7~8 ; _ V~8 ; V4~4 IV~1 V9~3"
-    },
-    {
-     "nome": "Parte 5",
-     "deixa": "Dá-me mais…",
-     "graus": "V9~1 I/III~1 IIm~1 V/VII~1 I9~1 V~1 V9~1 VIm7~1 ; _ IV~4 I/III~4 ; _ IIm7~5 V~3"
-    },
-    {
-     "nome": "Parte 6",
-     "deixa": "Sei que…",
-     "graus": "V9~1 I/III~2 IIm~1 V/VII~2 I9~2 ; V9~5 VIm7~3 ; _ I/III~1 IV~3 I/III~4 ; _ IIm7~4 V4~1 V~3"
-    },
-    {
-     "nome": "Parte 7",
-     "deixa": "Levanto as…",
-     "graus": "I/III~2 IV~3 IIm7~3 ; _ I/III~4 VIm7~4 ; _ IIm7~8 ; _ V~8 ; V4~5 I9~3"
     }
    ],
    "apelidos": [
@@ -4821,7 +3945,6 @@
    "tom": "G",
    "tomPelosAcordes": true,
    "cifraclub": "central-3/quero-jesus",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 3 → Parte 4 → Parte 5 → Parte 6 → Parte 7 → Parte 8 ×4 → Parte 9 → Parte 6",
    "secoes": [
     {
      "nome": "Intro",
@@ -4834,39 +3957,24 @@
     },
     {
      "nome": "Parte 2",
-     "deixa": "Agora sou…",
-     "graus": "_ I9~8 ; _ IV9/VI~8 ; _ IIm~4 I/III~4 ; _ IV9~8"
-    },
-    {
-     "nome": "Parte 3",
-     "deixa": "Quero Jesus…",
-     "graus": "_ I9~4 V4~1 V~3 ; _ IIm~2 VIm~2 IV~2 V~2"
-    },
-    {
-     "nome": "Parte 4",
-     "graus": "I9 I9"
-    },
-    {
-     "nome": "Parte 5",
-     "deixa": "Mais do…",
-     "graus": "_ I9~8 ; _ IV9/VI~8 ; _ IIm~3 I/III~5 ; IV9~5 V~3"
-    },
-    {
-     "nome": "Parte 6",
      "deixa": "Quero Jesus…",
      "graus": "_ I9~4 V4~1 V~3 ; _ IIm~2 VIm~2 IV~2 V~2 ; I9~3 V4~1 V~4 ; _ IIm~2 VIm~2 IV~2 V~2"
     },
     {
-     "nome": "Parte 7",
+     "nome": "Parte 3",
+     "graus": "I9 I9"
+    },
+    {
+     "nome": "Parte 4",
      "graus": "I/III IV9 VIm7 V ; I/III IV9 VIm7 V V/IV"
     },
     {
-     "nome": "Parte 8",
+     "nome": "Parte 5",
      "deixa": "Eu não…",
      "graus": "_ I/III~8 ; IV9~8 ; VIm7~8 ; V~8"
     },
     {
-     "nome": "Parte 9",
+     "nome": "Parte 6",
      "deixa": "Tu és…",
      "graus": "I/III~8 ; IV9~8 ; VIm7~5 V~3"
     }
@@ -4880,7 +3988,6 @@
    "artista": "Davi Fernandes",
    "tom": "A",
    "cifraclub": "davi-fernandes/ao-que-esta-assentado-sobre-o-trono",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 3 → Parte 4",
    "secoes": [
     {
      "nome": "Intro",
@@ -4899,11 +4006,6 @@
     {
      "nome": "Parte 3",
      "graus": "IV I IV I"
-    },
-    {
-     "nome": "Parte 4",
-     "deixa": "Santo, santo…",
-     "graus": "IIm~3 I/III~5 ; IV~5 V~3"
     }
    ],
    "apelidos": [
@@ -4915,7 +4017,6 @@
    "artista": "Davi Fernandes",
    "tom": "D",
    "cifraclub": "davi-fernandes/nada-vai-roubar-tua-gloria",
-   "roteiro": "Intro → Parte 1",
    "secoes": [
     {
      "nome": "Intro",
@@ -4946,7 +4047,6 @@
    "artista": "Diante do Trono",
    "tom": "Em",
    "cifraclub": "diante-do-trono/a-ele-gloria",
-   "roteiro": "Intro → Primeira Parte → Refrão → Parte 1 → Refrão → Parte 2 → Segunda Parte → Refrão → Parte 1 → Refrão → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -4958,7 +4058,7 @@
      "graus": "Im~5 bVI~3 ; _ bVII9(11)~4 Im~4 ; _ bVI~8 ; _ bVII9(11)~3 Im~1 Im7~1 I7(4/9)~3"
     },
     {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte 2",
      "deixa": "Porque dEle…",
      "graus": "_ bVI~8 ; _ bVII9(11)~4 Im~4 ; _ bVI~8 ; _ bVII9(11)~4 Im~4"
     },
@@ -4972,11 +4072,6 @@
      "graus": "I7(4/9) Im7 I7(4/9) Im7"
     },
     {
-     "nome": "Refrão",
-     "deixa": "A Ele…",
-     "graus": "_ bVI~2 bVII9(11)~6 ; _ bIII~2 bVII/II~3 Im~3 ; _ bVI~1 Vm7~4 Im~3"
-    },
-    {
      "nome": "Parte 2",
      "graus": "Im7 I7(4/9) ; Im Im7 I7(4/9)"
     },
@@ -4986,7 +4081,7 @@
      "graus": "Im~5 bVI~3 ; _ bVII9(11)~5 Im~3 ; _ bVI~4 bVII9(11)~4 ; _ Im~2 Im7~2 I7(4/9)~4"
     },
     {
-     "nome": "Segunda Parte",
+     "nome": "Segunda Parte 2",
      "deixa": "Quão profundas…",
      "graus": "_ bVI~8 ; _ bVII9(11)~5 Im~3 ; _ bVI~4 bVII9(11)~4 ; _ Im~8"
     },
@@ -5004,7 +4099,6 @@
    "artista": "Corinhos Evangélicos",
    "tom": "C",
    "cifraclub": "corinhos-evangelicos/deus-esta-aqui",
-   "roteiro": "Intro → Primeira Parte → Segunda Parte ×2 → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -5014,11 +4108,6 @@
      "nome": "Primeira Parte",
      "deixa": "Deus, está…",
      "graus": "I~8 ; _ IV9~4 V~1 I~3 ; _ IV9~5 V~3 ; _ I~2 V/VII~3 VIm~3 ; _ IIm~5 V~3 ; _ I~3 V~5"
-    },
-    {
-     "nome": "Primeira Parte",
-     "deixa": "Deus, está…",
-     "graus": "I~2 V/VII~1 VIm7~2 VIm7/V~3 ; _ IV9~4 V~1 I~3 ; _ IV9~5 V~3 ; _ I~2 V/VII~3 VIm~3 ; _ IIm~5 V~3 ; _ I~3 V~5"
     },
     {
      "nome": "Segunda Parte",
@@ -5039,7 +4128,6 @@
    "artista": "MORADA",
    "tom": "E",
    "cifraclub": "ministerio-morada/jesus-em-tua-presenca",
-   "roteiro": "Primeira Parte → Parte 1 → Pré-Refrão → Refrão → Solo 1 → Primeira Parte → Parte 1 → Pré-Refrão → Refrão → Solo 2 → Pré-Refrão → Refrão Final",
    "secoes": [
     {
      "nome": "Primeira Parte",
@@ -5052,7 +4140,7 @@
      "graus": "_ VIm~4 I/III~4 ; _ IV2~5 I~3 ; _ I/III~4 IV2~4 ; _ V4~3 I~1 V/VII~4"
     },
     {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão / Refrão Final",
      "deixa": "O véu…",
      "graus": "VIm~4 I/III~4 ; _ IV2~2 V4~2 VIm~4 ; _ I/III~8 ; IV2~8 ; V4~4 II7(11)~4"
     },
@@ -5062,32 +4150,8 @@
      "graus": "IV2~2 V4~2 VIm~4 ; I/III~2 IV2~2 V4~1 VIm~3 ; IV2~1 V4~1 VIm~1 V4~1 II7(11)~4 ; IV2~2 V4~2 IV2~4"
     },
     {
-     "nome": "Solo 1",
+     "nome": "Solo",
      "graus": "V4 VIm I/III V4 ; IV2 V4 II7(11) ; IV2 V4 VIm I/III V4 ; IV2 V4 II7(11)"
-    },
-    {
-     "nome": "Primeira Parte",
-     "deixa": "Jesus em…",
-     "graus": "_ I/III~4 IV2~4 ; _ V4~4 VIm~4 ; _ I/III~4 IV2~4 ; _ V4~3 I~1 V/VII~4"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Só pra…",
-     "graus": "IV2~2 V4~2 VIm~4 ; I/III~2 IV2~2 V4~1 VIm~3 ; IV2~1 V4~1 VIm~1 V4~1 II7(11)~4 ; IV2~2 V4~3 I~3"
-    },
-    {
-     "nome": "Solo 2",
-     "graus": "V4 VIm I/III V4 ; IV2 V4 II7(11)"
-    },
-    {
-     "nome": "Pré-Refrão",
-     "deixa": "O véu…",
-     "graus": "VIm~4 I/III~4 ; _ IV2~2 V4~2 VIm~4 ; I/III ; IV2~8 ; V4~4 II7(11)~4"
-    },
-    {
-     "nome": "Refrão Final",
-     "deixa": "Só pra…",
-     "graus": "IV2~8"
     }
    ],
    "aConfirmar": true,
@@ -5102,7 +4166,6 @@
    "artista": "Jesus Culture",
    "tom": "F",
    "cifraclub": "jesus-culture/i-see-heaven",
-   "roteiro": "Parte 1 → Parte 2 → Parte 3 → Parte 4",
    "secoes": [
     {
      "nome": "Parte 1",
@@ -5111,16 +4174,11 @@
     },
     {
      "nome": "Parte 2",
-     "deixa": "I see…",
-     "graus": "I~1 IV~1 I/III~3 IV~3 ; I~1 IV~2 I/III~2 IV~3 ; I/III~3 IV~5 ; I/III~4 IV~4"
-    },
-    {
-     "nome": "Parte 3",
      "deixa": "We give…",
      "graus": "I~8 ; IV~8 ; I/III~5 IV~3"
     },
     {
-     "nome": "Parte 4",
+     "nome": "Parte 3",
      "deixa": "Let Your…",
      "graus": "IIm7~1 I/III~2 IV~1 I~1 V/VII~1 IIm7~2 ; IIm7~1 I/III~2 IV~1 I~1 V/VII~1 IIm7~2 ; IIm7~1 I/III~2 IV~1 I~1 V/VII~1 IIm7~2 ; IIm7~1 I/III~2 IV~1 I~1 V/VII~1 IIm7~2"
     }
@@ -5135,7 +4193,6 @@
    "tom": "G",
    "tomPelosAcordes": true,
    "cifraclub": "marcos-brunet/deseable",
-   "roteiro": "Parte 1 → Parte 2 → Parte 3 → Parte 4",
    "secoes": [
     {
      "nome": "Parte 1",
@@ -5150,11 +4207,6 @@
      "nome": "Parte 3",
      "deixa": "Y llévame…",
      "graus": "IIm7~1 I/III~1 IV~1 I~1 V/VII~2 IIm7~2 ; I/III~3 IV~2 V~3 ; IIm7~1 I/III~1 IV~1 I~1 V/VII~2 IIm7~2 ; I/III~4 IV~1 V~3"
-    },
-    {
-     "nome": "Parte 4",
-     "deixa": "La LA…",
-     "graus": "I~1 I/III~1 IV~1 V~5"
     }
    ],
    "apelidos": [
@@ -5166,7 +4218,6 @@
    "artista": "Julliany Souza",
    "tom": "E",
    "cifraclub": "julliany-souza/lindo-momento",
-   "roteiro": "Intro → Primeira Parte ×2 → Refrão → Intro → Primeira Parte → Refrão ×2 → Parte 1 → Segunda Parte ×8 → Refrão → Segunda Parte ×2 → Refrão → Segunda Parte ×2",
    "secoes": [
     {
      "nome": "Intro",
@@ -5175,7 +4226,7 @@
     {
      "nome": "Primeira Parte",
      "deixa": "Tão lindo…",
-     "graus": "_ IIm7~4 IV~1 IV2~3 ; _ I~5 V~3 ; _ IIm7~4 IV~1 IV2~3 ; _ I~8 ; _ V~8"
+     "graus": "_ IIm7~4 IV~1 IV2~3 ; _ I~5 V~3 ; _ IIm7~4 IV~1 IV2~3 ; _ I~8 ; _ V~8 ; _ IIm7~4 IV~1 IV2~3 ; _ I~5 V~3 ; _ IIm7~4 IV~1 IV2~3 ; _ I~8 ; _ V~8"
     },
     {
      "nome": "Refrão",
@@ -5183,12 +4234,7 @@
      "graus": "_ IIm7~4 IV~4 ; _ IV2~3 I~5 ; _ V~8 ; _ IIm7~4 IV~4 ; _ IV2~3 I~5 ; _ V~8"
     },
     {
-     "nome": "Primeira Parte",
-     "deixa": "Tão lindo…",
-     "graus": "_ IIm7~4 IV~1 IV2~3 ; _ I~5 V~3 ; _ IIm7~4 IV~1 IV2~3 ; _ I~8 ; _ V~8 ; _ IIm7~4 IV~1 IV2~3 ; _ I~5 V~3 ; _ IIm7~4 IV~1 IV2~3 ; _ I~8 ; _ V~8"
-    },
-    {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Leva-me a…",
      "graus": "_ IIm7~4 IV~4 ; _ I~8 ; _ V~8 ; _ IIm7~4 IV~4 ; _ I~8 ; _ V~8"
     },
@@ -5211,7 +4257,6 @@
    "artista": "Diante do Trono",
    "tom": "A",
    "cifraclub": "diante-do-trono/preciso-de-ti",
-   "roteiro": "Intro → Parte 1 → Refrão → Segunda Parte → Refrão → Terceira parte → Parte 2 → Refrão → Parte 3",
    "secoes": [
     {
      "nome": "Intro",
@@ -5228,11 +4273,6 @@
      "graus": "_ VIm7~3 IIIm7~2 IV~3 ; _ I/III~4 IIm7~4 ; _ V4~5 V~3 ; IIIm7~5 IV~3 ; _ I/III~4 IIm7~4 ; _ IIm7/I~2 V/VII~1 IIm7~1 I2~1 V~3"
     },
     {
-     "nome": "Refrão",
-     "deixa": "Distante de…",
-     "graus": "_ VIm7~3 IIIm7~2 IV~3 ; _ I/III~4 IIm7~4 ; _ V4~5 V~3 ; IIIm7~5 IV~3 ; _ I/III~4 IIm7~4 ; _ IIm7/I~2 bVII~1 IV/VI~2 I2~1 V~2"
-    },
-    {
      "nome": "Segunda Parte",
      "deixa": "Não posso…",
      "graus": "_ VIm7~8 ; _ IV~8 ; _ IIIm7~8 ; _ IIm7~8 ; IIIm7~2 IV~6 ; _ IIm7~5 VIm7~3 ; IIIm7~2 IV~3 IIm7~3 ; _ V4~4 V~4"
@@ -5247,7 +4287,7 @@
      "graus": "I/bVII bVII I/bVII ; bVI bVII/bVI V4 V"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Distante de…",
      "graus": "_ I/III~4 IV~4 ; _ I/III~4 IIm7~4 ; _ V4~5 V~3 ; IIIm7~5 IV~3 ; _ I/III~4 IIm7~4 ; _ IIm7/I~2 V/VII~1 IIm7~1 I2~1 V~3"
     },
@@ -5277,11 +4317,10 @@
    "artista": "Fernandinho",
    "tom": "F#",
    "cifraclub": "fernandinho/uma-coisa-peco-ao-senhor",
-   "roteiro": "Intro → Primeira Parte ×2 → Refrão ×4 → Parte 1 → Refrão ×2 → Final",
    "secoes": [
     {
      "nome": "Intro",
-     "graus": "IIm VIm7 I V9"
+     "graus": "IIm VIm7 I V9 ; IIm VIm7 I V9"
     },
     {
      "nome": "Primeira Parte",
@@ -5292,10 +4331,6 @@
      "nome": "Refrão",
      "deixa": "Senhor…",
      "graus": "_ IIm~3 VIm7~5 ; _ I~4 V9~4 ; _ IIm~3 VIm7~5 ; _ I~4 V9~4"
-    },
-    {
-     "nome": "Parte 1",
-     "graus": "IIm VIm7 I V9 ; IIm VIm7 I V9"
     },
     {
      "nome": "Final",
@@ -5311,14 +4346,13 @@
    "artista": "Gabriela Rocha",
    "tom": "A",
    "cifraclub": "gabriela-rocha/me-aproximou",
-   "roteiro": "Intro → Parte 1 → Segunda Parte → Refrão → Parte 2 → Segunda Parte → Refrão ×2 → Parte 3 → Ponte → Parte 4 → Refrão → Final",
    "secoes": [
     {
      "nome": "Intro",
      "graus": "VIm7 IV9 I9"
     },
     {
-     "nome": "Parte 1",
+     "nome": "Final",
      "deixa": "Tão perdido…",
      "graus": "VIm7~3 IV~2 I9~3 ; VIm7~3 IV~2 I9~3 ; VIm7~2 IV~3 I9~3 ; _ V~2 VIm7~2 IV~2 I9~2"
     },
@@ -5330,44 +4364,16 @@
     {
      "nome": "Refrão",
      "deixa": "Quebrou o…",
-     "graus": "_ I9~8 ; IV9~8 ; VIm7~3 IV9~5"
+     "graus": "_ I9~8 ; IV9~8 ; VIm7~3 IV9~5 ; VIm7~3 IV9~5"
     },
     {
-     "nome": "Parte 2",
-     "graus": "VIm7 IV I9 ; VIm7 IV I9"
-    },
-    {
-     "nome": "Segunda Parte",
-     "deixa": "Mas em…",
-     "graus": "VIm7~3 IV~2 I9~3 ; VIm7~2 IV~3 I9~3 ; VIm~2 IV~3 I9~3 ; _ V~2 VIm7~2 IV~2 V9~2"
-    },
-    {
-     "nome": "Parte 3",
+     "nome": "Parte 1",
      "graus": "IV9 IIm7 VIm7 V"
     },
     {
      "nome": "Ponte",
      "deixa": "Nem a…",
      "graus": "_ IV~4 IIm7~4 ; _ VIm7~5 V~3 ; _ IV~4 IIm7~4 ; _ VIm7~5 V~3"
-    },
-    {
-     "nome": "Ponte",
-     "deixa": "Nem a…",
-     "graus": "_ IV~4 IIm7~4 ; _ VIm7~5 V~3 ; _ IV~4 IIm7~4"
-    },
-    {
-     "nome": "Parte 4",
-     "deixa": "Ou poderes…",
-     "graus": "_ VIm7~5 V~3 ; _ IV~4 IIm7~4 ; _ VIm7~5 V~3"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Quebrou o…",
-     "graus": "_ I9~8 ; IV9~8 ; VIm7~3 IV9~5 ; VIm7~3 IV9~5"
-    },
-    {
-     "nome": "Final",
-     "graus": "VIm7 IV I9"
     }
    ],
    "apelidos": [
@@ -5379,7 +4385,6 @@
    "artista": "Pra Tua Glória",
    "tom": "A",
    "cifraclub": "pra-tua-gloria/o-que-seria-de-nos",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 3",
    "secoes": [
     {
      "nome": "Intro",
@@ -5411,7 +4416,6 @@
    "artista": "Aline Barros",
    "tom": "D",
    "cifraclub": "aline-barros/diante-da-cruz",
-   "roteiro": "Intro → Primeira Parte → Refrão → Parte 1 → Segunda Parte → Refrão → Ponte → Terceira Parte → Refrão Final → Refrão → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -5437,12 +4441,12 @@
      "graus": "I/III~2 IV~2 V2~1 VIm~3 ; I/III~4 IV~1 V2~3 ; I/III~2 IV~2 V2~1 VIm~3 ; IV~4 V6~1 V~3 ; IV~4 V6~1 V~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Prostro-me diante…",
      "graus": "I~4 V/VII~1 VIm~3 ; _ I/III~4 IV~4 ; _ V4~3 V~5 ; I~4 V/VII~1 VIm~3 ; _ I/III~4 IV~4 ; _ V4~8"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 3",
      "deixa": "Prostro-me diante…",
      "graus": "I~4 V/VII~1 VIm~3 ; _ I/III~4 IV~4 ; _ V4~3 V~5 ; I~4 V/VII~1 VIm~3 ; _ I/III~4 IV~4 ; _ V~8"
     },
@@ -5462,7 +4466,7 @@
      "graus": "I~4 V/VII~1 VIm~3 ; _ I/III~4 IV~4 ; _ V~8 ; I~4 V/VII~1 VIm~3 ; _ I/III~4 IV~4 ; _ V~8"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 4",
      "deixa": "Prostro-me diante…",
      "graus": "II~4 VI/bII~1 VIIm~3 ; _ II/#IV~4 V~4 ; _ VI4~3 VI~5 ; II~4 VI/bII~1 VIIm~3 ; _ II/#IV~4 V~4 ; _ VI4~4 VI~4"
     },
@@ -5480,14 +4484,13 @@
    "artista": "Fernandinho",
    "tom": "B",
    "cifraclub": "fernandinho/jesus-filho-de-deus",
-   "roteiro": "Intro → Parte 1 ×2 → Refrão → Parte 2 → Segunda Parte → Refrão → Parte 2 → Ponte → Parte 3 → Final → Refrão → Parte 4 → Refrão → Parte 4 → Parte 5 → Final",
    "secoes": [
     {
      "nome": "Intro",
      "graus": "I IV/I I IV/I"
     },
     {
-     "nome": "Parte 1",
+     "nome": "Segunda Parte",
      "deixa": "Deixou os…",
      "graus": "_ I~3 IV/I~5 ; I~3 IV/I~5 ; _ VIm~2 IV~3 I~3"
     },
@@ -5497,17 +4500,12 @@
      "graus": "_ I~8 ; _ V/I~4 I~4 ; IV~2 I/III~3 V4~3"
     },
     {
-     "nome": "Parte 2",
+     "nome": "Parte 1",
      "deixa": "Deixou a…",
      "graus": "_ VIm~8 ; _ V/VII~5 I~3 ; IV~2 I/III~3 V4~3 ; _ IV~2 I/III~3 V4~3"
     },
     {
-     "nome": "Segunda Parte",
-     "deixa": "Levou sobre…",
-     "graus": "I~3 IV/I~5 ; _ I~4 IV/I~4 ; _ VIm~2 IV~3 I~3"
-    },
-    {
-     "nome": "Segunda Parte",
+     "nome": "Segunda Parte 2",
      "deixa": "Levou sobre…",
      "graus": "I~3 IIm7~5 ; _ I/III~4 IV~4 ; _ I/V~2 IV/VI~2 I/III~1 IV~1 V~2"
     },
@@ -5517,7 +4515,7 @@
      "graus": "_ IV~4 I~1 V~3 ; _ IV~4 I~1 V~3 ; _ IV/VI~2 I/III~3 V~3"
     },
     {
-     "nome": "Parte 3",
+     "nome": "Parte 2",
      "deixa": "A cruz…",
      "graus": "_ IV~4 I/III~4 ; _ VIm~5 V~3 ; _ IV~4 I/III~4 ; _ VIm~5 V~3"
     },
@@ -5526,17 +4524,12 @@
      "graus": "IV"
     },
     {
-     "nome": "Refrão",
-     "deixa": "No altar…",
-     "graus": "_ I~8 ; _ V/I~4 I~4 ; IV~2 I/III~3 V~3"
-    },
-    {
-     "nome": "Parte 4",
+     "nome": "Parte 3",
      "deixa": "Deixou a…",
      "graus": "_ VIm~8 ; _ V/VII~5 I~3 ; IV~2 I/III~3 V~3"
     },
     {
-     "nome": "Parte 5",
+     "nome": "Parte 4",
      "deixa": "Tu és…",
      "graus": "_ IV~2 I/III~3 V~3 ; _ IV~2 I/III~3 V~3 ; _ IV~2 I/III~3 V~3"
     }
@@ -5550,7 +4543,6 @@
    "artista": "Nívea Soares",
    "tom": "G",
    "cifraclub": "nivea-soares/em-tua-presenca",
-   "roteiro": "Intro → Parte 1 → Refrão → Pré-Refrão → Refrão → Solo → Parte 1 → Pré-Refrão → Refrão → Refrão ×2 → Solo 2 → Pré-Refrão → Refrão ×2",
    "secoes": [
     {
      "nome": "Intro",
@@ -5567,18 +4559,13 @@
      "graus": "_ IIm7~2 VIm7~1 I~1 V4~1 V~3 ; _ IIm7~3 VIm7~2 I~3"
     },
     {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão / Refrão",
      "deixa": "Santo Espírito…",
      "graus": "_ IV9~4 IIm7~4 ; _ VIm7~5 V~3 ; _ IV9~4 IIm7~4 ; _ VIm7~5 V~3"
     },
     {
-     "nome": "Refrão",
-     "deixa": "Em Tua…",
-     "graus": "_ IV9~4 IIm7~4 ; _ VIm7~4 V~4 ; _ IV9~4 IIm7~4 ; _ VIm7~4 V~4"
-    },
-    {
      "nome": "Solo",
-     "graus": "IV9 IIm7 VIm7 V9 ; IV9 IIm7 VIm7 V9"
+     "graus": "IV9 IIm7 VIm7 V9 ; IV9 IIm7 VIm7 V9 ; IV9 IIm7 VIm7 V9"
     },
     {
      "nome": "Pré-Refrão",
@@ -5586,13 +4573,9 @@
      "graus": "_ IIm7~2 VIm7~2 I~1 V~3 ; _ IIm7~3 VIm7~2 I~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Santo Espírito…",
      "graus": "_ IV9~1 IIm7~2 VIm7~2 V~3 ; _ IV9~1 IIm7~2 VIm7~2 V~3"
-    },
-    {
-     "nome": "Solo 2",
-     "graus": "IV9 IIm7 VIm7 V9 ; IV9 IIm7 VIm7 V9 ; IV9 IIm7 VIm7 V9"
     }
    ],
    "apelidos": [
@@ -5604,7 +4587,6 @@
    "artista": "Nívea Soares",
    "tom": "C",
    "cifraclub": "nivea-soares/digno-de-tudo-te-exaltamos",
-   "roteiro": "Intro → Primeira Parte → Refrão 1 → Parte 1 → Primeira Parte → Refrão 1 ×2 → Parte 2 → Ponte → Refrão 1 ×2 → Refrão 2 ×2 → Ponte 2 → Refrão 2 → Refrão 2 ×2",
    "secoes": [
     {
      "nome": "Intro",
@@ -5616,7 +4598,7 @@
      "graus": "_ IV~4 V/IV~4 ; IV~4 V/IV~4 ; IV~3 V4~1 I/III~4 ; _ IV9~3 V4~1 I~4"
     },
     {
-     "nome": "Refrão 1",
+     "nome": "Refrão",
      "deixa": "Tú És…",
      "graus": "_ I~8 ; _ V4~8 ; _ IV9~8 ; _ V4~8 ; _ I~3 I4~2 I~3"
     },
@@ -5625,14 +4607,9 @@
      "graus": "IV V/IV IV V/IV IV ; V I/III IV9 V4 I"
     },
     {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte 2",
      "deixa": "Os santos…",
      "graus": "_ IV~4 V~4 ; IV~5 V~3 ; IV~3 V~1 I/III~4 ; _ IV9~3 V~1 I~4"
-    },
-    {
-     "nome": "Refrão 1",
-     "deixa": "Tú És…",
-     "graus": "_ I~8 ; _ V4~8 ; _ IV9~8 ; _ V4~8 ; _ I~8"
     },
     {
      "nome": "Parte 2",
@@ -5644,12 +4621,12 @@
      "graus": "I/V~4 V~4 ; IIm7~4 IV9~4 ; I~4 IIIm~4 ; VIm7~4 IV9~4 ; I/V~4 V~4 ; IIm7~4 IV9~4 ; I~4 IIIm~4 ; VIm7~4 IV9~4 ; I/V~4 V~4 ; IIm7~4 IV9~4"
     },
     {
-     "nome": "Refrão 1",
+     "nome": "Refrão 2",
      "deixa": "Tú És…",
      "graus": "_ I~8 ; _ VIm7~3 V4~5 ; _ IV9~8 ; _ V4~8 ; _ I~8"
     },
     {
-     "nome": "Refrão 2",
+     "nome": "Refrão 3",
      "deixa": "Te exaltamos…",
      "graus": "_ I9~8 ; _ IIIm7~8 ; _ IV9~4 V4~4 ; _ I~8"
     },
@@ -5659,7 +4636,7 @@
      "graus": "_ IV9~3 V4~5 ; _ I~3 VIm7~5 ; _ IV9~3 V4~2 I~3 ; _ IV9~3 V4~5 ; _ I~3 VIm7~5 ; _ IV9~2 V4~2 I~1 I4~1 I~2"
     },
     {
-     "nome": "Refrão 2",
+     "nome": "Refrão 4",
      "deixa": "Te exaltamos…",
      "graus": "_ V4~8 ; _ bVII6(9)~8 ; _ IIm7~4 V4~4 ; _ I~2 I4~3 I~3"
     }
@@ -5675,7 +4652,6 @@
    "artista": "Cody Carnes",
    "tom": "C",
    "cifraclub": "cody-carnes/nothing-else",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 3 → Parte 1 → Parte 2 → Parte 4 → Parte 5 → Parte 1 → Parte 2",
    "secoes": [
     {
      "nome": "Intro",
@@ -5688,21 +4664,16 @@
     },
     {
      "nome": "Parte 2",
-     "deixa": "Oh, I'm…",
-     "graus": "_ IIm7~5 IV~3 ; _ I~8 ; _ IIm7~5 IV~3 ; _ I~8"
-    },
-    {
-     "nome": "Parte 3",
      "deixa": "I'm sorry…",
      "graus": "_ IV~8 ; _ I~3 VIm7~5 ; _ IV~8 ; _ VIm7~2 V~2 I~1 I4~1 I~2 ; _ IV~8 ; _ I~3 VIm7~5 ; _ IV~8 ; _ VIm7~2 V~2 I~1 I4~1 I~2"
     },
     {
-     "nome": "Parte 4",
+     "nome": "Parte 3",
      "deixa": "I just…",
      "graus": "_ IIm7~8 ; _ IV~4 VIm7~4 ; _ V~8"
     },
     {
-     "nome": "Parte 5",
+     "nome": "Parte 4",
      "deixa": "I'm coming…",
      "graus": "IV~5 VIm7~3 ; V~5 VIm7~3 ; _ IV~8 ; _ I~8 ; _ V~8 ; _ IV~8 ; _ I~8 ; _ V~8"
     }
@@ -5716,14 +4687,13 @@
    "artista": "David Quinlan",
    "tom": "G",
    "cifraclub": "david-quinlan/abraca-me",
-   "roteiro": "Intro → Primeira Parte → Parte 1 → Refrão ×3 → Ponte → Primeira Parte → Ponte → Refrão ×3 → Final",
    "secoes": [
     {
      "nome": "Intro",
      "graus": "I IIm7 V I V9/VII ; VIm IIm7 V I"
     },
     {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte / Ponte",
      "deixa": "Quero ser…",
      "graus": "_ IIm7~4 V~4 ; _ I~1 V9/VII~3 VIm~4 ; _ IIm7~4 V~4 ; _ I~8"
     },
@@ -5735,22 +4705,12 @@
     {
      "nome": "Refrão",
      "deixa": "Não posso…",
-     "graus": "_ IV~8 ; _ I/III~2 IIm7~3 V~3 ; _ IV~8 ; _ I/III~2 IIm7~3 V~3"
-    },
-    {
-     "nome": "Ponte",
-     "deixa": "Abraça-me…",
-     "graus": "_ IIm7~4 V~4 ; _ I~1 V9/VII~3 VIm~4 ; _ IIm7~4 V~4 ; _ I~1 V9/VII~3 VIm~4"
+     "graus": "_ IV~8 ; _ I/III~2 IIm7~3 V~3 ; _ IV~8 ; _ I/III~2 IIm7~3 V~3 ; _ IV~8 ; _ I/III~2 IIm7~3 V~3"
     },
     {
      "nome": "Ponte",
      "deixa": "Abraça-me…",
      "graus": "_ IIm7~4 V~4 ; _ I~1 V9/VII~3 VIm~4 ; _ IIm7~4 V~4 ; _ IV~2 I/III~3 IIm7~3 ; _ V~8"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Não posso…",
-     "graus": "_ IV~8 ; _ I/III~2 IIm7~3 V~3 ; _ IV~8 ; _ I/III~2 IIm7~3 V~3 ; _ IV~8 ; _ I/III~2 IIm7~3 V~3"
     },
     {
      "nome": "Final",
@@ -5767,7 +4727,6 @@
    "artista": "Filhos do Homem",
    "tom": "E",
    "cifraclub": "filhos-do-homem/estou-so",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 3",
    "secoes": [
     {
      "nome": "Intro",
@@ -5800,17 +4759,11 @@
    "tom": "G",
    "tomPelosAcordes": true,
    "cifraclub": "ton-molinari/o-pai-me-adotou",
-   "roteiro": "Parte 1 → Parte 2",
    "secoes": [
     {
-     "nome": "Parte 1",
+     "nome": "Música",
      "deixa": "O pai…",
      "graus": "I~8 ; _ IV~8 ; VIm~2 V/VII~3 IV~3"
-    },
-    {
-     "nome": "Parte 2",
-     "deixa": "Meu pai…",
-     "graus": "I~8 ; IV~8 ; VIm~2 V/VII~3 IV~3"
     }
    ],
    "apelidos": [
@@ -5822,10 +4775,9 @@
    "artista": "Davi Sacer",
    "tom": "A",
    "cifraclub": "davi-sacer/te-amo-jesus",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 3 → Refrão 1 → Solo → Parte 4 → Parte 5 → Refrão 1 → Refrão 2 ×2 → Refrão 1 → Final",
    "secoes": [
     {
-     "nome": "Intro",
+     "nome": "Intro / Solo",
      "graus": "I9 V/VII IIm7 IV9 ; I9 V/VII IIm7 IVm"
     },
     {
@@ -5835,42 +4787,13 @@
     },
     {
      "nome": "Parte 2",
-     "deixa": "Mesmo sem…",
-     "graus": "I9~3 VIm7(11)~5 ; _ IV9~3 IIm7~5 ; I9~3 VIm7(11)~5 ; II7/#IV~4 V4~1 V~3"
-    },
-    {
-     "nome": "Parte 3",
      "deixa": "Confio em…",
      "graus": "IIm7~4 I/III~4 ; IV9~3 IIm7~2 V~3"
     },
     {
-     "nome": "Refrão 1",
+     "nome": "Refrão",
      "deixa": "Te amo…",
      "graus": "I9~4 V/VII~4 ; _ IIm7~8 ; _ IV9~8 ; _ I9~8 ; _ V/VII~8 ; _ IIm7~8 ; _ IV9~8"
-    },
-    {
-     "nome": "Solo",
-     "graus": "I9 V/VII IIm7 IV9"
-    },
-    {
-     "nome": "Parte 4",
-     "deixa": "Mesmo sem…",
-     "graus": "I9~2 VIm7(11)~6 ; _ IV9~2 IIm7~6 ; I9~3 VIm~5 ; II7/#IV~4 V4~1 V~3"
-    },
-    {
-     "nome": "Parte 5",
-     "deixa": "Confio em…",
-     "graus": "IIm7~3 I/III~5 ; IV9~3 IIm7~2 V~3"
-    },
-    {
-     "nome": "Refrão 1",
-     "deixa": "Te amo…",
-     "graus": "I9~4 V/VII~4 ; _ IIm7~8 ; _ IV9~8 ; _ I9~8"
-    },
-    {
-     "nome": "Refrão 1",
-     "deixa": "Te amo…",
-     "graus": "_ V/VII~8 ; _ IIm7~8 ; _ IV9~8"
     },
     {
      "nome": "Refrão 2",
@@ -5878,19 +4801,14 @@
      "graus": "I9~8 ; Vm7~3 IV9~2 I9~3 ; _ Vm7~8 ; _ IV/VI~8 ; _ I9~8"
     },
     {
-     "nome": "Refrão 1",
+     "nome": "Refrão 3",
      "deixa": "Te amo…",
      "graus": "_ V/VII~8 ; _ IIm7~8 ; _ bVI5~1 V5~1 IV5~1 I5~1 bVI5~1 V5~3 ; _ I/III~8"
     },
     {
-     "nome": "Refrão 1",
+     "nome": "Refrão 4",
      "deixa": "Te amo…",
      "graus": "_ V/VII~8 ; _ IIm7~8 ; _ IV9~8 ; _ I9~8"
-    },
-    {
-     "nome": "Refrão 1",
-     "deixa": "Te amo…",
-     "graus": "_ V/VII~8 ; _ IIm7~8 ; _ bVI5~1 V5~1 IV5~1 I5~1 bVI5~1 V5~3"
     },
     {
      "nome": "Final",
@@ -5906,7 +4824,6 @@
    "artista": "Min. Thiago Rodrigues",
    "tom": "B",
    "cifraclub": "min-thiago-rodrigues/com-todo-o-meu-coracao",
-   "roteiro": "Parte 1 → Parte 2 → Parte 3",
    "secoes": [
     {
      "nome": "Parte 1",
@@ -5934,32 +4851,16 @@
    "artista": "Marcos Góes",
    "tom": "E",
    "cifraclub": "marcos-goes/senhor-formoso-es",
-   "roteiro": "Primeira Parte → Segunda Parte → Primeira Parte → Quarta Parte → Quinta Parte → Sexta Parte → Final",
    "secoes": [
     {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte / Segunda Parte",
      "deixa": "Senhor, formoso…",
      "graus": "_ I~1 IV~1 I/III~1 V4~1 V4~1 V/VII~3 ; _ I~1 I/III~1 IV~1 I/III~1 V4~1 V~1 bVI°~1 ; _ VIm7~1 III/bVI~2 IV~1 V~1 I~1 V/VII~2 ; _ IIm7~2 V/VII~1 I~1 V4~1 V/VII~3"
     },
     {
-     "nome": "Segunda Parte",
-     "deixa": "Acende a…",
-     "graus": "I~2 IV~1 I/III~1 V4~1 V4~1 V/VII~2 ; _ I~1 I/III~1 IV~1 I/III~1 V4~1 V~1 bVI°~1 ; _ VIm7~1 III/bVI~2 IV~1 V~1 I~1 V/VII~2 ; IIm7~1 I/III~1 V7/IV~1 V/VII~1 I~1 V4~1 V/VII~1"
-    },
-    {
-     "nome": "Quarta Parte",
-     "deixa": "Acende a…",
-     "graus": "I~2 IV~1 I/III~1 V4~1 V4~1 V/VII~2 ; _ I~1 I/III~1 IV~1 I/III~1 V4~1 V~1 bVI°~1 ; _ VIm7~1 III/bVI~2 IV~1 V~1 I~1 V/VII~2 ; IIm7~1 I/III~1 V7/IV~1 V/VII~2 I~3"
-    },
-    {
-     "nome": "Quinta Parte",
+     "nome": "Quinta Parte / Sexta Parte",
      "deixa": "Senhor, formoso…",
      "graus": "_ bII~2 #IV~1 bII/IV~1 bVI4~1 bVI4~1 bVI/I~2 ; _ bII~1 bII/IV~1 #IV~1 bII/IV~1 bVI4~1 bVI~1 VI°~1 ; _ bVIIm7~1 IV/VI~2 #IV~1 bVI~1 bII~1 bVI/I~2 ; _ bIIIm7~2 bVI/I~1 bII~1 bVI4~1 bVI/I~3"
-    },
-    {
-     "nome": "Sexta Parte",
-     "deixa": "Acende a…",
-     "graus": "bII~2 #IV~1 bII/IV~1 bVI4~1 bVI4~1 bVI/I~2 ; _ bII~1 bII/IV~1 #IV~1 bII/IV~1 bVI4~1 bVI~1 VI°~1 ; _ bVIIm7~1 IV/VI~2 #IV~1 bVI~1 bII~1 bVI/I~2 ; bIIIm7~1 bII/IV~1 bVI7/#IV~1 bVI/I~2 bII~3"
     },
     {
      "nome": "Final",
@@ -5977,7 +4878,6 @@
    "tom": "Em",
    "tomPelosAcordes": true,
    "cifraclub": "julliany-souza/jesus-e-o-centro-part-nivea-soares",
-   "roteiro": "Parte 1 ×2 → Parte 2 → Parte 3 → Interlúdio → Parte 1 ×2 → Parte 2 → Parte 3 → Parte 4 → Parte 5 → Parte 6 ×2 → Parte 7 → Parte 3",
    "secoes": [
     {
      "nome": "Parte 1",
@@ -6000,23 +4900,13 @@
     },
     {
      "nome": "Parte 4",
-     "deixa": "Jesus é…",
-     "graus": "bIII~1 Im~3 V~4 ; _ bVI~2 IVm~2 V~4 ; _ bIII~2 Im~3 V~3 ; _ bVI~2 IVm~3 V~3"
-    },
-    {
-     "nome": "Parte 5",
      "deixa": "Uoh-oh (oh-oh-oh)…",
      "graus": "IV~2 I/III~2 Im/bIII~4"
     },
     {
-     "nome": "Parte 6",
+     "nome": "Parte 5",
      "deixa": "Onde está…",
      "graus": "_ Vm~3 IV~5 ; I/III~3 bIII~2 II~3 ; _ Vm~3 IV~5 ; I/III~3 bIII~2 II~3"
-    },
-    {
-     "nome": "Parte 7",
-     "deixa": "Jesus é…",
-     "graus": "bIII~1 Im~3 V~4 ; _ bVI~2 IVm~3 V~3 ; _ bIII~2 Im~3 V~3 ; _ bVI~2 IVm~2 V~4"
     }
    ],
    "apelidos": [
@@ -6030,7 +4920,6 @@
    "artista": "Gabriela Rocha",
    "tom": "D",
    "cifraclub": "gabriela-rocha/meu-coracao--teu--pra-te-adorar-pot-pourri",
-   "roteiro": "Intro → Primeira Parte → Parte 1 → Intro → Primeira Parte ×2 → Parte 1 ×2 → Pré-Refrão → Refrão ×2 → Pré-Refrão ×2 → Refrão ×2",
    "secoes": [
     {
      "nome": "Intro",
@@ -6042,14 +4931,9 @@
      "graus": "I~1 I9~1 VIm7~6 ; _ IV9~3 I/III~2 IV~3"
     },
     {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte 2",
      "deixa": "Meu coração…",
      "graus": "I~3 VIm7~5 ; _ IV9~3 I/III~2 IV~3"
-    },
-    {
-     "nome": "Parte 1",
-     "deixa": "Pra sempre…",
-     "graus": "_ I~4 VIm7~4 ; _ IV9~3 I/III~2 IV~3"
     },
     {
      "nome": "Pré-Refrão",
@@ -6057,7 +4941,7 @@
      "graus": "V~2 VIm~2 I/III~4"
     },
     {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão 2",
      "deixa": "Ôôôô ôôôô…",
      "graus": "IV~1 V~1 VIm~2 I/III~4"
     },
@@ -6065,11 +4949,6 @@
      "nome": "Refrão",
      "deixa": "Pra Te…",
      "graus": "_ IV9~3 IIm7~5 ; _ I9~8 ; _ IV9~3 IIm7~5 ; _ I9~8"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Pra Te…",
-     "graus": "_ IV9~3 IIm7~5 ; _ I9~4 VIm7~4 ; _ IV9~3 IIm7~5 ; _ I9~8"
     }
    ],
    "aConfirmar": true,
@@ -6082,7 +4961,6 @@
    "artista": "Charity Gayle",
    "tom": "E",
    "cifraclub": "charity-gayle/i-speak-jesus-feat-steven-musso",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 3 → Parte 4 → Parte 5 → Parte 3 → Parte 6 ×2 → Parte 3 ×2 → Parte 7 → Parte 8 ×2 → Parte 9",
    "secoes": [
     {
      "nome": "Intro",
@@ -6095,41 +4973,16 @@
     },
     {
      "nome": "Parte 2",
-     "deixa": "I just…",
-     "graus": "I~2 I4~3 I~3 ; _ VIm7~2 IV9~3 VIm7~3 ; IV9~8 ; _ I~8"
-    },
-    {
-     "nome": "Parte 3",
      "deixa": "Your name…",
      "graus": "_ V~8 ; _ I/III~4 IV~4 ; _ I~2 I4~2 I~4 ; _ V~8 ; _ I/III~4 IV~4 ; _ I~8"
     },
     {
-     "nome": "Parte 4",
-     "deixa": "I just…",
-     "graus": "I~2 I4~3 I~3 ; VIm7~3 IV9~1 VIm7~4 ; _ IV9~8 ; _ I~8"
-    },
-    {
-     "nome": "Parte 5",
-     "deixa": "'Cause your…",
-     "graus": "_ V~8 ; _ I/III~4 IV~4 ; _ I~8 ; _ V~8 ; _ I/III~4 IV~4 ; _ I~8"
-    },
-    {
-     "nome": "Parte 6",
+     "nome": "Parte 3",
      "deixa": "Shout Jesus…",
      "graus": "_ I~8 ; I4~4 I~4 ; VIm7~4 IV9~1 VIm7~3 ; _ IV~8 ; _ I~8"
     },
     {
-     "nome": "Parte 7",
-     "deixa": "I just…",
-     "graus": "I~2 I4~3 I~3 ; VIm7~2 IV9~3 VIm7~3 ; _ IV9~8 ; _ I~8"
-    },
-    {
-     "nome": "Parte 8",
-     "deixa": "Shout Jesus…",
-     "graus": "_ I~8 ; I4~4 I~4 ; VIm7~4 IV9~1 VIm7~3 ; IV~8 ; _ I~8"
-    },
-    {
-     "nome": "Parte 9",
+     "nome": "Parte 4",
      "deixa": "Shout Jesus…",
      "graus": "_ I~8 ; _ VIIM7~3 III7~5 ; VIm7~4 VM7~1 I7~3 ; _ IV~8 ; IIm~5 I~3"
     }
@@ -6144,7 +4997,6 @@
    "artista": "Tasha Cobbs",
    "tom": "A",
    "cifraclub": "tasha-cobbs/break-every-chain",
-   "roteiro": "Parte 1 ×2 → Parte 2 → Parte 3",
    "secoes": [
     {
      "nome": "Parte 1",
@@ -6153,10 +5005,6 @@
     },
     {
      "nome": "Parte 2",
-     "graus": "VIm IV I V ; VIm IV I V"
-    },
-    {
-     "nome": "Parte 3",
      "deixa": "I hear…",
      "graus": "VIm~2 IV~2 I~1 V~3 ; VIm~2 IV~2 I~1 V~3 ; _ I~1 VII~2 VIm~5 ; _ I~1 VII~2 VIm~5 ; _ I~1 VII~2 VIm~5 ; VIm~2 IV~2 I~1 V~3"
     }
@@ -6181,7 +5029,6 @@
    "artista": "Gabriel Guedes",
    "tom": "C",
    "cifraclub": "gabriel-guedes/sua-presenca-e-tudo-pra-mim",
-   "roteiro": "Parte 1 → Parte 2 → Parte 3 → Parte 4 → Parte 5 → Parte 6 → Parte 7 → Parte 8 → Parte 9",
    "secoes": [
     {
      "nome": "Parte 1",
@@ -6189,41 +5036,21 @@
     },
     {
      "nome": "Parte 2",
-     "deixa": "Não existe…",
-     "graus": "V/VII~2 I9~3 V9~3 ; V/VII~3 I9~2 V9~3 ; V/VII~3 I9~2 V9~3 ; V/VII~3 I9~2 V9~3"
-    },
-    {
-     "nome": "Parte 3",
-     "deixa": "Sua presença…",
-     "graus": "II~3 I9~2 V~3 ; II~3 I9~2 V~3"
-    },
-    {
-     "nome": "Parte 4",
-     "deixa": "O tesouro…",
-     "graus": "V/VII~2 I9~3 V9~3 ; V/VII~2 I9~2 V9~4 ; V/VII~2 I9~2 V9~4 ; V/VII~2 I9~3 V9~3"
-    },
-    {
-     "nome": "Parte 5",
-     "deixa": "Sua presença…",
-     "graus": "II~3 I9~2 V~3 ; II~3 I9~2 V~3 ; II~3 I9~2 V~3 ; II~1 I9~2 I9~1 II~1 IIIm7~1 II/#IV~2"
-    },
-    {
-     "nome": "Parte 6",
-     "deixa": "Oh Jesus…",
-     "graus": "V~3 IIIm7~2 II~3 ; I9~8 ; V~3 IIIm7~2 II~3 ; I9~8"
-    },
-    {
-     "nome": "Parte 7",
      "deixa": "Enquanto eu…",
      "graus": "V/VII~2 I9~3 V9~3 ; V/VII~2 I9~3 V9~3 ; V/VII~2 I9~3 V9~3 ; V/VII~2 I9~3 V9~3 ; V/VII~2 I9~3 V9~3 ; V/VII~2 I9~3 V9~3"
     },
     {
-     "nome": "Parte 8",
+     "nome": "Parte 3",
      "deixa": "Sua presença…",
-     "graus": "II~3 I9~2 V~3 ; II~3 I9~2 V~3 ; II~3 I9~2 V~3 ; II~3 I9~2 V~3"
+     "graus": "II~3 I9~2 V~3 ; II~3 I9~2 V~3 ; II~3 I9~2 V~3 ; II~1 I9~2 I9~1 II~1 IIIm7~1 II/#IV~2"
     },
     {
-     "nome": "Parte 9",
+     "nome": "Parte 4",
+     "deixa": "Oh Jesus…",
+     "graus": "V~3 IIIm7~2 II~3 ; I9~8 ; V~3 IIIm7~2 II~3 ; I9~8"
+    },
+    {
+     "nome": "Parte 5",
      "deixa": "Eu quero…",
      "graus": "V~3 II/#IV~1 IIIm7~4 ; II/#IV~2 V~1 IIIm7~1 II~1 II/#IV~3 ; _ V~1 IIm6/IV~2 IIIm7~1 Im6/bIII~4 ; _ V/II~1 IIIm7~1 II4/VI~1 II~1 V7M~4"
     }
@@ -6238,47 +5065,37 @@
    "artista": "Gabi Sampaio",
    "tom": "Bb",
    "cifraclub": "gabi-sampaio/santo-e-ungido",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Intro → Parte 1 → Parte 3 → Parte 4 → Parte 5 → Parte 6 → Parte 7 → Parte 8",
    "secoes": [
     {
      "nome": "Intro",
-     "graus": "VIm V IV"
-    },
-    {
-     "nome": "Parte 1",
      "deixa": "Jesus, Jesus…",
      "graus": "I~1 V~1 IV~1 VIm~1 V~1 IV~3 ; VIm~1 V~2 IV~5 ; I~2 V~1 IV~5"
     },
     {
-     "nome": "Parte 2",
+     "nome": "Parte 1",
      "deixa": "O teu…",
      "graus": "V~5 IV~3 ; _ I~8 ; _ IV~8 ; _ I~8 ; _ IV~8 ; _ VIm~8 ; _ V4~4 V~4"
     },
     {
-     "nome": "Parte 3",
+     "nome": "Parte 2",
      "graus": "V IV V"
     },
     {
-     "nome": "Parte 4",
+     "nome": "Parte 3",
      "deixa": "O teu…",
      "graus": "V~5 IV~3 ; _ I~8 ; _ IV~8 ; _ I~8 ; _ I/III~3 IV~5 ; _ V~3 VIm~5 ; _ V~8"
     },
     {
-     "nome": "Parte 5",
-     "deixa": "O teu…",
-     "graus": "V~3 I/III~2 IV~3 ; _ I~8 ; _ IV~8 ; _ I~8 ; _ I/III~3 IV~5 ; _ V~3 VIm~5 ; _ V~8"
-    },
-    {
-     "nome": "Parte 6",
+     "nome": "Parte 4",
      "graus": "IV V VIm V ; IV V VIm V ; IV V VIm V ; IV V VIm V"
     },
     {
-     "nome": "Parte 7",
+     "nome": "Parte 5",
      "deixa": "O pão…",
      "graus": "_ IV~8 ; _ V~8 ; _ VIm~8 ; _ V/VII~4 V~4"
     },
     {
-     "nome": "Parte 8",
+     "nome": "Parte 6",
      "deixa": "O pão…",
      "graus": "_ IV~8 ; _ V~8 ; _ VIm~8 ; _ V~5 IV~3"
     }
@@ -6294,11 +5111,10 @@
    "artista": "Elevation Worship",
    "tom": "C",
    "cifraclub": "elevation-worship/trust-in-god-feat-chris-brown-isaiah-templeton",
-   "roteiro": "Intro → Primeira Parte → Refrão 1 → Segunda Parte → Refrão 1 → Ponte 1 ×2 → Refrão → Refrão 2 → Ponte 1 → Parte 1 → Refrão 1 → Final 1 → Parte 2 ×2",
    "secoes": [
     {
      "nome": "Intro",
-     "graus": "I VIm7 IV2"
+     "graus": "I VIm7 IV2 ; I VIm7 IV2"
     },
     {
      "nome": "Primeira Parte",
@@ -6306,7 +5122,7 @@
      "graus": "_ I~4 VIm7~4 ; _ IV2~8 ; I/III~3 IIm7(11)~5 ; _ I~4 VIm7~4 ; _ IV2~8 ; I/III~2 IIm7(11)~6"
     },
     {
-     "nome": "Refrão 1",
+     "nome": "Refrão",
      "deixa": "I trust…",
      "graus": "_ I~8 ; _ VIm7~5 IV2~3 ; _ IIm7(11)~4 IV2~4 ; _ I~8 ; _ VIm7~5 IV2~3 ; _ IIm7(11)~4 IV2~4"
     },
@@ -6316,14 +5132,9 @@
      "graus": "_ I~5 VIm7~3 ; _ IV2~8 ; _ I/III~3 IIm7(11)~5 ; _ I~5 VIm7~3 ; _ I/III~1 IV2~7 ; I/III~2 IIm7(11)~3 IV2~3"
     },
     {
-     "nome": "Ponte 1",
+     "nome": "Ponte",
      "deixa": "I sought…",
-     "graus": "I~8 ; VIm7~8 ; IV2~8 ; IIm7(11)~8 ; IV2~8"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "I trust…",
-     "graus": "_ I~8 ; _ VIm7~5 IV2~3 ; _ IIm7(11)~4 IV2~4"
+     "graus": "I~8 ; VIm7~8 ; IV2~8 ; IIm7(11)~8 ; IV2~8 ; I~8 ; VIm7~8 ; IV2~8 ; IIm7(11)~8 ; IV2~8"
     },
     {
      "nome": "Refrão 2",
@@ -6331,20 +5142,11 @@
      "graus": "_ I~8 ; _ VIm7~2 VIm7/II~1 I~1 IV2~1 IV2/I~1 IV2~2 ; _ IIm7(11)~4 IV2~4"
     },
     {
-     "nome": "Ponte 1",
-     "deixa": "I sought…",
-     "graus": "I~8 ; VIm7~8 ; IV2~8 ; IIm7(11)~8 ; IV2~8 ; I~8 ; VIm7~8 ; IV2~8 ; IIm7(11)~8 ; IV2~8"
-    },
-    {
-     "nome": "Parte 1",
-     "graus": "I VIm7 IV2 ; I VIm7 IV2"
-    },
-    {
-     "nome": "Final 1",
+     "nome": "Final",
      "graus": "IV2 I"
     },
     {
-     "nome": "Parte 2",
+     "nome": "Parte 1",
      "deixa": "I Will…",
      "graus": "_ I~8 ; _ IV2~8 ; _ I~8 ; _ IV2~8 ; _ I~8 ; _ VIm7~8"
     }
@@ -6358,7 +5160,6 @@
    "artista": "Brandon Lake",
    "tom": "B",
    "cifraclub": "brandon-lake/gratitude",
-   "roteiro": "Parte 1 ×2 → Parte 2 → Parte 1 → Parte 2 → Parte 3 → Parte 4 → Parte 5",
    "secoes": [
     {
      "nome": "Parte 1",
@@ -6394,12 +5195,11 @@
    "artista": "Get Worship",
    "tom": "A",
    "cifraclub": "get-worship/ele-e-deus-get-worship-collab-one-house",
-   "roteiro": "Primeira Parte → Refrão → Segunda Parte → Refrão → Terceira Parte → Pré-Refrão → Refrão → Terceira Parte → Pré-Refrão → Refrão Final → Refrão",
    "secoes": [
     {
-     "nome": "Primeira Parte",
-     "deixa": "Mesmo perdido…",
-     "graus": "VIm7~4 V~4 ; VIm7~5 V~3 ; VIm7~4 V~4 ; _ IV~3 I/III~2 V~3"
+     "nome": "Primeira Parte / Segunda Parte",
+     "deixa": "Pensei que…",
+     "graus": "VIm7~4 V~4 ; _ VIm7~4 V~4 ; _ VIm7~4 V~4 ; _ IV~2 I/III~3 V~3 ; _ IV~2 I/III~3 V~3"
     },
     {
      "nome": "Refrão",
@@ -6407,12 +5207,7 @@
      "graus": "_ IV~2 IV7M~3 V~3 ; _ VIm7~4 V4~4 ; _ IV~2 IV7M~3 V~3 ; _ VIm7~4 V4~4"
     },
     {
-     "nome": "Segunda Parte",
-     "deixa": "Pensei que…",
-     "graus": "VIm7~4 V~4 ; _ VIm7~4 V~4 ; _ VIm7~4 V~4 ; _ IV~2 I/III~3 V~3 ; _ IV~2 I/III~3 V~3"
-    },
-    {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Ele é…",
      "graus": "_ IV7M~4 V~4 ; _ VIm7~3 IIIm7~5 ; _ IV~4 V~4 ; _ VIm7~3 IIIm7~5"
     },
@@ -6422,7 +5217,7 @@
      "graus": "_ IV~8 ; _ V~8 ; _ VIm7~5 IIIm7~3 ; _ IV~8 ; _ V11~8 ; VIm7~4 IIIm7~4"
     },
     {
-     "nome": "Terceira Parte",
+     "nome": "Terceira Parte 2",
      "deixa": "Se o…",
      "graus": "_ IV7M~8 ; _ V11~8 ; _ VIm7~5 IIIm7~3 ; _ IV~8 ; _ V~8 ; VIm7~4 IIIm7~4"
     },
@@ -6432,7 +5227,7 @@
      "graus": "IV~5 V~3 ; _ VIm7~5 IIIm7~3 ; IV~8 ; V~8 ; VIm~4 V~4 ; VIm~4 V~4 ; VIm~4 V~4"
     },
     {
-     "nome": "Terceira Parte",
+     "nome": "Terceira Parte 3",
      "deixa": "Se o…",
      "graus": "_ IV~8 ; _ V~8 ; _ VIm7~5 IIIm7~3 ; _ IV~8 ; _ V~8 ; VIm7~4 IIIm7~4"
     },
@@ -6442,7 +5237,7 @@
      "graus": "IV~5 V~3 ; VIm7~5 IIIm7~3 ; IV~5 V~3 ; VIm7~4 IIIm7~4 ; IV~5 V~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 3",
      "deixa": "Ele é…",
      "graus": "_ VIm7~8 ; IIIm7~5 IV~3 ; V~5 VIm7~3 ; IIIm7~5 IV~3 ; V~5 VIm7~3 ; IIIm7~5 IV~3 ; V~5 VIm7~3 ; IIIm7~5 IV~3 ; V~5 VIm7~3 ; IIIm7~5 IV~3 ; V~5 VIm7~3 ; IIIm7~5 IV~3"
     }
@@ -6456,7 +5251,6 @@
    "artista": "Soraya Moraes",
    "tom": "G",
    "cifraclub": "soraya-moraes/quao-grande-o-meu-deus",
-   "roteiro": "Intro → Refrão → Primeira Parte → Parte 1 → Refrão → Segunda Parte → Parte 2 → Refrão → Terceira Parte → Refrão Final → Refrão ×2 → Refrão Final → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -6468,24 +5262,9 @@
      "graus": "_ I~8 ; _ V/VII~1 VIm7~7 ; _ VIm/V~4 IV9~4 ; _ IV/V~4 I~1 IV/V~3"
     },
     {
-     "nome": "Primeira Parte",
-     "deixa": "Com esplendor…",
-     "graus": "_ I~8 ; _ VIm7~8 ; _ IV9~8"
-    },
-    {
-     "nome": "Parte 1",
+     "nome": "Primeira Parte / Segunda Parte",
      "deixa": "Ele é…",
      "graus": "I~8 ; _ VIm7~8 ; _ IV9~8 ; _ IV/V~8"
-    },
-    {
-     "nome": "Segunda Parte",
-     "deixa": "Por gerações…",
-     "graus": "_ I~8 ; VIm7~8 ; _ IV9~8"
-    },
-    {
-     "nome": "Parte 2",
-     "deixa": "Três se…",
-     "graus": "I~8 ; VIm7~8 ; _ IV9~8 ; _ IV/V~8"
     },
     {
      "nome": "Terceira Parte",
@@ -6493,14 +5272,9 @@
      "graus": "_ I~8 ; _ VIm7~8 ; _ IV9~3 IV/V~2 I~3 ; _ #IV/bVI~8"
     },
     {
-     "nome": "Refrão Final",
+     "nome": "Refrão Final / Refrão",
      "deixa": "Quão grande…",
      "graus": "_ bII~8 ; _ bVI/I~1 bVIIm~7 ; _ #IV~8 ; _ #IV/bVI~5 bII~3"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Quão grande…",
-     "graus": "_ bII~8 ; _ bVI/I~1 bVIIm~7 ; _ #IV~8 ; _ #IV/bVI~3 bII~1 #IV/bVI~4"
     },
     {
      "nome": "Final",
@@ -6516,7 +5290,6 @@
    "artista": "fhop music",
    "tom": "Em",
    "cifraclub": "florianopolis-house-of-prayer/nada-mais",
-   "roteiro": "Intro → Primeira Parte → Parte 1 → Pré-Refrão ×2 → Primeira Parte → Parte 1 → Pré-Refrão ×2 → Final ×4 → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -6543,7 +5316,7 @@
      "graus": "_ Im7~8 ; _ bIII~8 ; _ Vm~8 ; _ IV~8"
     },
     {
-     "nome": "Final",
+     "nome": "Final 2",
      "graus": "Im7 bIII Vm IV bVII"
     }
    ],
@@ -6557,7 +5330,6 @@
    "artista": "Fernanda Brum",
    "tom": "B",
    "cifraclub": "fernanda-brum/jesus-meu-primeiro-amor",
-   "roteiro": "Intro → Primeira Parte → Refrão ×2 → Primeira Parte → Refrão ×2 → Ponte → Parte 1 → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -6569,17 +5341,12 @@
      "graus": "I2~5 I7M(9)~3 ; IV9~8 ; I2~5 I7M(9)~3 ; _ V~3 IIm7~2 IV2~3 ; _ I2~8"
     },
     {
-     "nome": "Primeira Parte",
-     "deixa": "Abre os…",
-     "graus": "I2~5 I7M(9)~3 ; IV9~8 ; I2~8 ; _ V~3 IIm7~2 IV2~3 ; _ I2~8"
-    },
-    {
      "nome": "Refrão",
      "deixa": "Eu quero…",
      "graus": "_ IV9~4 IIm7~4 ; _ I2~8 ; _ IV9~4 IIm7~4 ; _ V4~5 V~3"
     },
     {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte 2",
      "deixa": "Abre os…",
      "graus": "I2~8 ; IV9~8 ; I2~8 ; _ V~4 IIm7~4 ; _ I2~8"
     },
@@ -6607,51 +5374,36 @@
    "artista": "Alessandro Vilas Boas",
    "tom": "G",
    "cifraclub": "alessandro-vilas-boas/deixa-queimar-2",
-   "roteiro": "Parte 1 → Parte 2 → Parte 1 → Parte 3 → Parte 4 → Parte 5 → Parte 6 → Parte 4 ×2 → Parte 5 → Parte 7 → Parte 4 → Parte 8 → Final",
    "secoes": [
     {
-     "nome": "Parte 1",
+     "nome": "Final",
      "deixa": "Ouvi o…",
      "graus": "I~1 I/III~2 VIm~5 ; IV~5 I~3 ; I~1 I/III~2 VIm~5 ; IV~5 I~3"
     },
     {
-     "nome": "Parte 2",
+     "nome": "Parte 1",
      "deixa": "Eu não…",
      "graus": "_ I/III~8 ; _ VIm~5 IV~3 ; I~4 I/III~4 ; _ VIm~5 IV~3"
     },
     {
-     "nome": "Parte 3",
+     "nome": "Parte 2",
      "deixa": "E eu…",
      "graus": "I~3 I/III~5 ; _ VIm~5 IV~3 ; I~4 I/III~4"
     },
     {
-     "nome": "Parte 4",
-     "deixa": "Lárara lárarararara…",
-     "graus": "I~8 ; V~8 ; VIm~5 IV~3"
-    },
-    {
-     "nome": "Parte 5",
-     "deixa": "Eu tenho…",
-     "graus": "VIm~5 V~3 ; _ I/III~4 IV~4 ; VIm~5 V~3 ; _ I/III~8 ; _ IV~8"
-    },
-    {
-     "nome": "Parte 6",
-     "deixa": "Deixa queimar…",
-     "graus": "I~8 ; V/VII~8 ; VIm~5 IV~3 ; I~8 ; V/VII~8 ; VIm~5 IV~3"
-    },
-    {
-     "nome": "Parte 7",
-     "deixa": "Deixa queimar…",
-     "graus": "I~8 ; V/VII~8 ; VIm~5 IV~3 ; I~8 ; V/VII~8 ; VIm~5 IV~3 ; I~8 ; V/VII~8 ; VIm~5 IV~3"
-    },
-    {
-     "nome": "Parte 8",
+     "nome": "Parte 3",
      "deixa": "Deixa queimar…",
      "graus": "I~8 ; V/VII~8 ; VIm~5 IV~3 ; I~8 ; VIm~4 IV~4 ; VIm~4 IV~4 ; I~8 ; V~8 ; VIm~5 IV~3"
     },
     {
-     "nome": "Final",
-     "graus": "I I/III VIm"
+     "nome": "Parte 4",
+     "deixa": "Eu tenho…",
+     "graus": "VIm~5 V~3 ; _ I/III~4 IV~4 ; VIm~5 V~3 ; _ I/III~8 ; _ IV~8"
+    },
+    {
+     "nome": "Parte 5",
+     "deixa": "Deixa queimar…",
+     "graus": "I~8 ; V/VII~8 ; VIm~5 IV~3 ; I~8 ; V/VII~8 ; VIm~5 IV~3 ; I~8 ; V/VII~8 ; VIm~5 IV~3"
     }
    ],
    "apelidos": [
@@ -6664,7 +5416,6 @@
    "artista": "Toque no Altar",
    "tom": "C",
    "cifraclub": "toque-no-altar/deus-de-promessas",
-   "roteiro": "Intro → Primeira Parte → Pré-Refrão → Refrão → Primeira Parte → Pré-Refrão → Refrão → Ponte → Refrão → Refrão ×2 → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -6686,17 +5437,17 @@
      "graus": "_ I/III~8 ; _ VIm~8 ; _ IIm7~5 V4~3 ; _ I/III~4 VIm~4 ; _ IIm7~4 V4~1 V~3"
     },
     {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte 2",
      "deixa": "Sei que…",
      "graus": "IIm7~4 V/VII~4 ; _ I/III~5 IV~3 ; IIm7~4 V/VII~4 ; _ I/III~5 IV~3 ; IV~1 I/III~2 IIm7~2 V/VII~3 ; _ I4~1 I~1 V/VII~3 VIm7~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Deus de…",
      "graus": "V/IV~4 I/III~4 ; _ VIm~8 ; _ IIm7~5 V4~3 ; V/IV~2 I/III~3 VIm~3 ; _ IIm7~5 V4~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 3",
      "deixa": "Deus de…",
      "graus": "V/IV~4 I/III~4 ; _ VIm~8 ; VIm~1 V/VII~1 I~1 IIIm~1 IIm7~2 V4~2 ; V/IV~2 I/III~3 VIm~3 ; _ IIm7~4 V4~1 V~3"
     },
@@ -6704,11 +5455,6 @@
      "nome": "Ponte",
      "deixa": "Posso enfrentar…",
      "graus": "VIm7~3 V~2 IV~3 ; _ V~4 VIm7~4 ; _ V~2 IV~3 V~3 ; VIm7~3 V~2 IV~3 ; _ V~4 VIm7~4 ; _ V~2 bVII9~2 IV/VI~4 ; _ V4~4 V~4"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Deus de…",
-     "graus": "V/IV~4 I/III~4 ; _ VIm~8 ; VIm~1 V/VII~1 I~1 IIIm~1 IIm7~2 V4~2 ; V/IV~2 I/III~3 VIm~3 ; _ IIm7~5 V4~3"
     },
     {
      "nome": "Final",
@@ -6724,7 +5470,6 @@
    "artista": "Kemilly Santos",
    "tom": "G",
    "cifraclub": "kemilly-santos/deus-de-obras-completas",
-   "roteiro": "Intro → Parte 1 → Pré-Refrão → Parte 2 → Refrão → Solo → Pré-Refrão → Parte 3 → Refrão → Pós-Refrão → Refrão ×2 → Solo 2 → Refrão ×2 → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -6751,7 +5496,7 @@
      "graus": "_ IV~8 ; _ V/VII~8 ; _ IIIm~8 ; _ VIm7~8"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Não vou…",
      "graus": "_ IV~8 ; _ V~8 ; _ IIIm~8 ; _ VIm~8"
     },
@@ -6760,7 +5505,7 @@
      "graus": "IV VIm V VIm IIm VIm V"
     },
     {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão 2",
      "deixa": "Pois eu…",
      "graus": "_ IV7M~8 ; _ IIm~8 ; _ I~5 V~3"
     },
@@ -6770,14 +5515,9 @@
      "graus": "_ IV7M~8 ; _ IIm~8 ; VIm~5 V~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 3",
      "deixa": "Eu vou…",
      "graus": "_ IV~8 ; _ V/VII~8 ; _ IIIm~8 ; _ VIm~8"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Não vou…",
-     "graus": "_ IV~8 ; _ V/VII~8 ; _ IIIm~8"
     },
     {
      "nome": "Pós-Refrão",
@@ -6785,12 +5525,7 @@
      "graus": "_ IV~8 ; _ V/VII~8 ; _ I/III~4 bVI°~1 VIm~3"
     },
     {
-     "nome": "Pós-Refrão",
-     "deixa": "Meu Deus…",
-     "graus": "_ IV~8 ; _ V/VII~8 ; _ I/III~5 VIm~3"
-    },
-    {
-     "nome": "Pós-Refrão",
+     "nome": "Pós-Refrão 2",
      "deixa": "Meu Deus…",
      "graus": "_ IV5~8 ; _ V5~8 ; _ IV5~8 ; _ V/IV~8 ; _ I~2 V/VII~1 VIm~1 V~1 IV~3"
     },
@@ -6814,7 +5549,6 @@
    "artista": "Ludmila Ferber",
    "tom": "G",
    "cifraclub": "ludmila-ferber/os-sonhos-de-deus",
-   "roteiro": "Intro → Primeira Parte → Pré-Refrão → Refrão ×2 → Primeira Parte → Pré-Refrão → Refrão ×2 → Parte 1 → Refrão ×2",
    "secoes": [
     {
      "nome": "Intro",
@@ -6824,11 +5558,6 @@
      "nome": "Primeira Parte",
      "deixa": "Se tentaram…",
      "graus": "_ V9/VII~4 IV9~4 ; _ V9/VII~5 VIm7~3 ; _ IIIm7~5 IV9~3 ; IV9~1 I/III~1 IIm7~3 I~3"
-    },
-    {
-     "nome": "Primeira Parte",
-     "deixa": "Se tentaram…",
-     "graus": "_ V9/VII~4 IV9~4 ; _ V9/VII~5 VIm7~3 ; _ IIIm7~5 IV9~3 ; IV9~1 I/III~1 IIm7~1 IIm7/I~1 V4~1 V~3"
     },
     {
      "nome": "Pré-Refrão",
@@ -6854,7 +5583,6 @@
    "artista": "Elevation Worship",
    "tom": "Db",
    "cifraclub": "elevation-worship/jesus-be-the-name-feat-tiffany-hudson",
-   "roteiro": "Intro → Primeira Parte → Refrão 1 → Segunda Parte → Refrão 2 ×2 → Parte 1 → Ponte → Refrão 3 ×2 → Parte 2 → Refrão 3 → Parte 3 → Refrão 3 ×2 → Alt Refrão → Parte 4",
    "secoes": [
     {
      "nome": "Intro",
@@ -6866,7 +5594,7 @@
      "graus": "I~2 V/VII~1 IV~5 ; I~2 V/VII~2 IV~4 ; VIm~1 V~3 IV~4 ; VIm~1 V~3 IV~4"
     },
     {
-     "nome": "Refrão 1",
+     "nome": "Refrão",
      "deixa": "There's just…",
      "graus": "_ IIm~8 ; _ IV~8 ; _ I~8 ; _ V~8 ; _ IIm~5 IV~3 ; _ I~5 V~3"
     },
@@ -6924,7 +5652,6 @@
    "artista": "Weslei Santos",
    "tom": "F#",
    "cifraclub": "weslei-santos/o-seu-amor-por-mim",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 3 → Parte 4 → Parte 5 → Parte 6 → Parte 7 → Solo → Parte 8 → Parte 9",
    "secoes": [
     {
      "nome": "Intro",
@@ -6948,20 +5675,10 @@
     {
      "nome": "Parte 4",
      "deixa": "Ele me…",
-     "graus": "_ I7M~8 ; _ IV7M~8 ; _ VIm7(9)~4 V~4 ; _ IV7M~8"
-    },
-    {
-     "nome": "Parte 5",
-     "deixa": "Ele me…",
      "graus": "_ I7M~8 ; _ IV7M~8 ; _ VIm7(9)~4 V~4 ; _ IV7M~8 ; _ IIm7~8 ; _ IV9~8"
     },
     {
-     "nome": "Parte 6",
-     "deixa": "O seu…",
-     "graus": "I~3 IV~5 ; VIm7~2 V~2 IV~4 ; I~3 IV~5 ; VIm7~1 V~1 IV~3 VIm7~3"
-    },
-    {
-     "nome": "Parte 7",
+     "nome": "Parte 5",
      "graus": "II III II I VI"
     },
     {
@@ -6969,14 +5686,9 @@
      "graus": "VIm7 I IV9 ; VIm7 I IV9 ; VIm7 I IV9 ; VIm7 I IV9"
     },
     {
-     "nome": "Parte 8",
+     "nome": "Parte 6",
      "deixa": "Ele é…",
      "graus": "_ IIm7~8 ; _ IIm7~8 ; _ IV9~8 ; _ IV9~8"
-    },
-    {
-     "nome": "Parte 9",
-     "deixa": "O seu…",
-     "graus": "I~3 IV~5 ; VIm7~2 V~2 IV~4 ; I~3 IV~5 ; VIm7~1 V~1 IV~6"
     }
    ],
    "apelidos": [
@@ -6988,7 +5700,6 @@
    "artista": "Fred Arrais",
    "tom": "B",
    "cifraclub": "fred-arrais/tu-es-bom",
-   "roteiro": "Intro → Primeira Parte → Intro → Primeira Parte → Pré-Refrão → Refrão ×2 → Pré-Refrão ×2 → Refrão → Ponte",
    "secoes": [
     {
      "nome": "Intro",
@@ -7010,12 +5721,7 @@
      "graus": "_ I~4 V/VII~4 ; _ VIm~8 ; _ V~5 IV~3"
     },
     {
-     "nome": "Refrão",
-     "deixa": "Tu és…",
-     "graus": "_ I~4 V~4 ; _ VIm~8 ; _ V~5 IV~3"
-    },
-    {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Tu és…",
      "graus": "_ I~1 IIm~2 VIm~1 V~4 ; _ VIm~8 ; _ IV~3 V~5"
     },
@@ -7035,45 +5741,25 @@
    "artista": "Diante do Trono",
    "tom": "A",
    "cifraclub": "diante-do-trono/me-ama-",
-   "roteiro": "Intro → Dedilhado - Intro e Primeira Parte → Refrão → Intro → Dedilhado - Intro e Primeira Parte → Refrão → Intro → Refrão Final → Segunda Parte → Parte 1 → Refrão Final → Parte 2 → Refrão Final → Parte 2 → Parte 3",
    "secoes": [
     {
      "nome": "Intro",
-     "graus": "I IV/VI V IV2"
+     "graus": "I IV/VI V IV2 ; I IV/VI V IV2"
     },
     {
-     "nome": "Dedilhado - Intro e Primeira Parte",
+     "nome": "Dedilhado - Intro e Primeira Parte / Segunda Parte",
      "deixa": "Tem ciúmes…",
      "graus": "I~8 ; IV/VI~8 ; V~8 ; _ IV2~8 ; I~8 ; _ IV/VI~8 ; _ V~8 ; _ IV2~8"
     },
     {
      "nome": "Refrão",
-     "deixa": "Ô, Ele…",
-     "graus": "I~4 IV/VI~4 ; _ V~8 ; _ IV2~8"
+     "deixa": "Oh, Ele…",
+     "graus": "I~4 IV/VI~4 ; _ V~5 IV2~3 ; I~4 IV/VI~4 ; _ V~8 ; _ IV2~8"
     },
     {
      "nome": "Refrão Final",
      "deixa": "Me ama…",
      "graus": "I~4 IV/VI~4 ; _ V~4 IV2~4 ; I~4 IV/VI~4 ; _ V~4 IV2~4"
-    },
-    {
-     "nome": "Segunda Parte",
-     "deixa": "Somos sua…",
-     "graus": "I~8 ; IV/VI~8 ; _ V~8 ; _ IV2~8"
-    },
-    {
-     "nome": "Parte 1",
-     "deixa": "O céu…",
-     "graus": "I~8 ; _ IV/VI~8 ; _ V~8 ; _ IV2~8"
-    },
-    {
-     "nome": "Parte 2",
-     "graus": "I IV/VI V IV2 ; I IV/VI V IV2"
-    },
-    {
-     "nome": "Parte 3",
-     "deixa": "Oh, Ele…",
-     "graus": "I~4 IV/VI~4 ; _ V~5 IV2~3 ; I~4 IV/VI~4 ; _ V~8 ; _ IV2~8"
     }
    ],
    "apelidos": [
@@ -7085,21 +5771,15 @@
    "artista": "Julliany Souza",
    "tom": "F#",
    "cifraclub": "julliany-souza/tao-bom-pra-mim",
-   "roteiro": "Intro → Primeira Parte → Parte 1 → Pré-Refrão → Refrão → Intro → Segunda Parte → Parte 2 → Pré-Refrão → Refrão → Parte 3 → Ponte → Parte 4 → Parte 5 → Final → Refrão → Final",
    "secoes": [
     {
      "nome": "Intro",
      "graus": "I I/III IV V"
     },
     {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte / Segunda Parte",
      "deixa": "Meu Deus…",
      "graus": "I~3 I/III~5 ; IV~8 ; V~8"
-    },
-    {
-     "nome": "Parte 1",
-     "deixa": "Eu sou…",
-     "graus": "I~3 I/III~5 ; _ IV~8 ; V~8"
     },
     {
      "nome": "Pré-Refrão",
@@ -7112,22 +5792,7 @@
      "graus": "_ IV~3 V~5 ; _ I/III~8 ; VIm~2 V~2 IV~4 ; _ V~8 ; _ I/III~8 ; VIm~2 V~2 I~4"
     },
     {
-     "nome": "Segunda Parte",
-     "deixa": "Meu salvador…",
-     "graus": "I~3 I/III~5 ; _ IV~8 ; _ V~8"
-    },
-    {
-     "nome": "Parte 2",
-     "deixa": "É poderoso…",
-     "graus": "I~4 I/III~4 ; _ IV~8 ; _ V~8"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "É pra…",
-     "graus": "_ IV~3 V~5 ; _ I/III~8 ; VIm~2 V~2 IV~4 ; _ V~8 ; _ I/III~8 ; VIm~2 V~2 IV~4"
-    },
-    {
-     "nome": "Parte 3",
+     "nome": "Parte 1",
      "graus": "IV V I/III VIm V IV ; IV V I/III VIm V IV"
     },
     {
@@ -7136,21 +5801,16 @@
      "graus": "IV~8 ; V~3 I/III~5 ; VIm~3 V~5 ; IV~8 ; V~5 I/III~3"
     },
     {
-     "nome": "Parte 4",
+     "nome": "Parte 2",
      "deixa": "Sou tão…",
      "graus": "VIm~3 V~5 ; IV~3 V~2 I/III~3 ; VIm~3 V~5 ; IV~3 I/III~5"
-    },
-    {
-     "nome": "Parte 5",
-     "deixa": "Sou tão…",
-     "graus": "VIm~3 V~5"
     },
     {
      "nome": "Final",
      "graus": "IV VIm I V ; IV VIm I V ; IIm VIm I/III V ; IV VIm I V"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "É pra…",
      "graus": "_ IV~3 V~5 ; _ I/III~8 ; VIm~2 V~2 IV~4 ; IIm~2 I~2 V/VII~4 ; _ I/III~8 ; I~2 V~2 IV~4"
     }
@@ -7165,7 +5825,6 @@
    "artista": "Gabriela Rocha",
    "tom": "E",
    "cifraclub": "gabriela-rocha/bom-bom-pai",
-   "roteiro": "Intro → Parte 1 ×2 → Parte 2 → Parte 3 → Parte 4 → Parte 1",
    "secoes": [
     {
      "nome": "Intro",
@@ -7185,11 +5844,6 @@
      "nome": "Parte 3",
      "deixa": "Tu es…",
      "graus": "_ IV9~8 ; _ I~2 VIm7~3 V9~3 ; _ IIIm~5 IV9~3 ; _ I~2 VIm7~3 V9~3"
-    },
-    {
-     "nome": "Parte 4",
-     "deixa": "Es perfeito…",
-     "graus": "_ IV9~5 I~3 ; _ VIm7~5 V9~3 ; _ IV9~3 VIm7~2 V9~3"
     }
    ],
    "apelidos": [
@@ -7201,7 +5855,6 @@
    "artista": "Nívea Soares",
    "tom": "G",
    "cifraclub": "nivea-soares/rei-do-meu-coracao",
-   "roteiro": "Intro → Parte 1 → Parte 2 ×2 → Parte 3 ×2 → Parte 2 ×2 → Parte 4 ×2 → Parte 5 → Parte 2 ×2 → Parte 5 → Parte 2 ×2",
    "secoes": [
     {
      "nome": "Intro",
@@ -7219,16 +5872,6 @@
     },
     {
      "nome": "Parte 3",
-     "deixa": "Rei do…",
-     "graus": "_ I~3 IV9~1 I~4 ; _ VIm~1 V4/II~2 IV9~2 I~3 ; _ I~3 IV9~2 I~3 ; VIm~1 V4/II~2 IV9~2 I~3"
-    },
-    {
-     "nome": "Parte 4",
-     "deixa": "Tu não…",
-     "graus": "I~8 ; IV9~5 I~3 ; I~8 ; IV9~5 I~3"
-    },
-    {
-     "nome": "Parte 5",
      "deixa": "Tu não…",
      "graus": "I~8 ; IV9~5 I~3 ; I~8 ; IV9~5 I~3 ; I~8 ; IV9~5 V~3 ; VIm~2 V4/II~6 ; IV9~5 I~3"
     }
@@ -7244,7 +5887,6 @@
    "tom": "C",
    "tomPelosAcordes": true,
    "cifraclub": "ana-nobrega/oh-quao-lindo-esse-nome-",
-   "roteiro": "Intro → Parte 1 → Refrão → Segunda Parte → Refrão → Parte 2 → Ponte → Parte 3 → Parte 4 → Ponte → Parte 5 → Refrão → Ponte → Refrão",
    "secoes": [
     {
      "nome": "Intro",
@@ -7261,7 +5903,7 @@
      "graus": "_ I~8 ; _ V~8 ; _ VIm7~2 V~3 IV2~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Oh, quão…",
      "graus": "_ I/III~8 ; _ V~8 ; _ VIm7~8 ; _ V~3 IV2~5"
     },
@@ -7269,16 +5911,6 @@
      "nome": "Segunda Parte",
      "deixa": "Deixou o…",
      "graus": "IV/I~1 I~7 ; _ IV~3 VIm7~2 V~3 ; VIm7~4 V/VII~1 I~3 ; _ IV~3 VIm7~2 V~3"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Oh, quão…",
-     "graus": "_ I~8 ; _ V~8 ; _ VIm7~2 V~3 IV/I~3"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Oh, quão…",
-     "graus": "_ I/III~8 ; _ V~8 ; _ VIm7~8"
     },
     {
      "nome": "Parte 2",
@@ -7290,42 +5922,22 @@
      "graus": "V6 VIm7 I/III ; IV V6 VIm7 I/III ; IV V6 VIm7 I/III ; IV V6 VIm7 I/III"
     },
     {
-     "nome": "Parte 3",
+     "nome": "Ponte 2",
      "deixa": "A morte…",
      "graus": "_ IV7M/I~8 ; _ V~8 ; _ VIm7~4 I/III~4"
     },
     {
-     "nome": "Parte 4",
-     "deixa": "O céu…",
-     "graus": "_ IV7M/I~8 ; _ V~8 ; _ VIm7~5 I/III~3"
-    },
-    {
-     "nome": "Ponte",
+     "nome": "Ponte 3",
      "deixa": "És invencível…",
      "graus": "_ IV7M/I~4 V~4 ; _ VIm7~4 I/III~4"
     },
     {
-     "nome": "Parte 5",
+     "nome": "Parte 3",
      "deixa": "Teu é…",
      "graus": "_ IV7M/I~4 V~4 ; _ VIm7~5 V~3"
     },
     {
-     "nome": "Refrão",
-     "deixa": "Poderoso esse…",
-     "graus": "_ I~8 ; _ V~8 ; _ VIm7~1 V~3 IV7M/I~4"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Poderoso esse…",
-     "graus": "_ I/III~8 ; _ V~8 ; _ VIm7~8 ; _ V~3 IV7M/I~5"
-    },
-    {
-     "nome": "Ponte",
-     "deixa": "És invencível…",
-     "graus": "_ V~8 ; _ VIm7~4 I/III~4"
-    },
-    {
-     "nome": "Refrão",
+     "nome": "Refrão 3",
      "deixa": "Poderoso esse…",
      "graus": "_ I/III~8 ; _ V~8 ; _ VIm7~8 ; _ V~3 IV7M/I~5 ; _ VIm7~8 ; _ V~3 IV7M/I~5 ; _ VIm7~8 ; _ V~3 IV7M/I~5"
     }
@@ -7340,10 +5952,9 @@
    "tom": "G",
    "tomPelosAcordes": true,
    "cifraclub": "davi-sacer/tu-s-meu-abrigo",
-   "roteiro": "Intro → Ponte → Pré-Refrão → Refrão → Solo → Ponte → Pré-Refrão → Refrão ×2 → Parte 1 → Ponte → Refrão ×2",
    "secoes": [
     {
-     "nome": "Intro",
+     "nome": "Intro / Solo",
      "graus": "VIm IV I V/VII ; VIm IV I V/VII"
     },
     {
@@ -7362,15 +5973,11 @@
      "graus": "I~3 V/VII~5 ; IIm~3 IV~5 ; I~3 V/VII~5 ; IIm~3 IV~5"
     },
     {
-     "nome": "Solo",
-     "graus": "VIm IV I V/VII"
-    },
-    {
      "nome": "Parte 1",
      "graus": "I IV I IV"
     },
     {
-     "nome": "Ponte",
+     "nome": "Ponte 2",
      "deixa": "O Senhor…",
      "graus": "I~8 ; _ IV~8 ; I~8 ; _ IV~8 ; I~8 ; _ IV~8 ; I~8 ; _ IV~8 ; I~8 ; _ IV~8 ; I~8 ; I/III~5 IV~3"
     }
@@ -7394,7 +6001,6 @@
    "artista": "Joe Vasconcelos",
    "tom": "G",
    "cifraclub": "joe-vasconcelos/tudo-novo",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 3 → Parte 4 → Parte 5 → Parte 6",
    "secoes": [
     {
      "nome": "Intro",
@@ -7417,16 +6023,6 @@
     },
     {
      "nome": "Parte 4",
-     "deixa": "E agora…",
-     "graus": "bIII~2 Im~3 bVII~3 ; _ Im~3 bVI~5 ; bIII~5 bVII~3"
-    },
-    {
-     "nome": "Parte 5",
-     "deixa": "Se ofertou…",
-     "graus": "bVI~4 bIII~4 ; bVI~5 bIII~3 ; bVI~4 bIII~4 ; bVI~5 bIII~3"
-    },
-    {
-     "nome": "Parte 6",
      "deixa": "Ele faz…",
      "graus": "bVI~8 ; IVm~8 ; bIII~8 ; bVII~8"
     }
@@ -7441,11 +6037,11 @@
    "tom": "E",
    "tomPelosAcordes": true,
    "cifraclub": "hillsong-worship/eu-sou-quem-dizes-que-eu-sou",
-   "roteiro": "Intro → Primeira Parte → Refrão → Segunda Parte → Refrão → Ponte → Refrão → Parte 1 → Ponte ×2 → Parte 2 → Refrão",
    "secoes": [
     {
-     "nome": "Intro",
-     "graus": "I"
+     "nome": "Intro / Segunda Parte",
+     "deixa": "Sua graça…",
+     "graus": "I~3 VIm7~1 V4~1 I~3 ; I~8 ; _ VIm7~1 V4~1 IV9~2 VIm7~1 V4~1 IV9~2"
     },
     {
      "nome": "Primeira Parte",
@@ -7455,17 +6051,7 @@
     {
      "nome": "Refrão",
      "deixa": "Quem Deus…",
-     "graus": "_ I~4 V4~4 ; _ VIm7~1 V4~1 IV9~2 I~4"
-    },
-    {
-     "nome": "Segunda Parte",
-     "deixa": "Sua graça…",
-     "graus": "I~3 VIm7~1 V4~1 I~3 ; I~8 ; _ VIm7~1 V4~1 IV9~2 VIm7~1 V4~1 IV9~2"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Quem Deus…",
-     "graus": "_ I~4 V4~4 ; _ VIm7~1 V4~1 IV9~2 I~4 ; _ I~3 V4~5 ; _ VIm7~1 V4~1 IV9~2 I~4"
+     "graus": "_ I~4 V4~4 ; _ VIm7~1 V4~1 IV9~2 I~4 ; _ I~3 V4~5 ; _ VIm7~1 V4~1 IV9~2 I~4 ; _ I~3 V4~5 ; _ VIm7~1 V4~1 IV9~2 I~4"
     },
     {
      "nome": "Ponte",
@@ -7473,21 +6059,7 @@
      "graus": "_ VIm7~1 V/VII~1 I~3 IV9~3 ; _ VIm7~1 V/VII~1 I~3 IV9~3 ; _ VIm7~1 V/VII~1 I~3 IV9~3 ; _ VIm7~1 V/VII~1 I~3 IV9~3 ; _ VIm7~2 V/VII~3 IV9~3"
     },
     {
-     "nome": "Refrão",
-     "deixa": "Quem Deus…",
-     "graus": "_ I~4 V4~4 ; _ VIm7~1 V4~1 IV9~2 I~4 ; _ I~3 V4~5 ; _ VIm7~1 V4~1 IV9~2 I~4 ; _ I~3 V4~5 ; _ VIm7~1 V4~1 IV9~2 I~4"
-    },
-    {
      "nome": "Parte 1",
-     "graus": "VIm7 V/VII I IV9"
-    },
-    {
-     "nome": "Ponte",
-     "deixa": "Escolhido perdoado…",
-     "graus": "_ VIm7~1 V/VII~1 I~3 IV9~3 ; _ VIm7~1 V/VII~1 I~3 IV9~3 ; _ VIm7~1 V/VII~1 I~3 IV9~3 ; _ VIm7~1 V/VII~1 I~3 IV9~3"
-    },
-    {
-     "nome": "Parte 2",
      "deixa": "Oh eu…",
      "graus": "_ VIm7~2 V/VII~3 IV9~3 ; _ VIm7~2 V/VII~3 IV9~3"
     }
@@ -7502,7 +6074,6 @@
    "tom": "C",
    "tomPelosAcordes": true,
    "cifraclub": "aline-barros/refinador",
-   "roteiro": "Intro → Primeira Parte → Pré-Refrão → Refrão ×2 → Primeira Parte → Pré-Refrão → Refrão ×2 → Ponte ×4 → Pré-Refrão → Parte 1 → Ponte → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -7529,21 +6100,16 @@
      "graus": "_ IV7M(2)~4 V~1 VIm~3 ; _ I4~2 I~1 VIm~2 V~3 ; IV7M(2)~4 V~1 VIm~3 ; _ I4~2 I~1 VIm~2 V~3"
     },
     {
-     "nome": "Pré-Refrão",
-     "deixa": "Que refina…",
-     "graus": "_ I/III~8 ; _ IV7M(2)~4 I2~4"
-    },
-    {
      "nome": "Parte 1",
      "graus": "V VIm IVm/I I VIm V"
     },
     {
-     "nome": "Ponte",
+     "nome": "Ponte 2",
      "deixa": "Vem limpar…",
      "graus": "_ IV2~4 V~1 VIm~3 ; _ I4~2 I~1 VIm~2 V~3 ; IV2~4 V~1 VIm~3 ; _ IVm/I~1 I~1 II4~1 VIm~2 V~1 I~2"
     },
     {
-     "nome": "Ponte",
+     "nome": "Ponte 3",
      "deixa": "Vem limpar…",
      "graus": "_ IV2~4 V~1 VIm~3 ; _ I4~2 I~1 VIm~2 V~3 ; IV2~4 V~1 VIm~3 ; _ I4~2 I~1 VIm~2 V~1 I~2"
     },
@@ -7563,7 +6129,6 @@
    "artista": "Daniel Alencar",
    "tom": "C",
    "cifraclub": "daniel-alencar/eu-te-amo-espirito-santo",
-   "roteiro": "Parte 1 → Solo → Parte 2 → Parte 3",
    "secoes": [
     {
      "nome": "Parte 1",
@@ -7576,11 +6141,6 @@
     },
     {
      "nome": "Parte 2",
-     "deixa": "E eu…",
-     "graus": "IV~3 V~2 VIm~3 ; IV~2 V~3 I~3"
-    },
-    {
-     "nome": "Parte 3",
      "deixa": "Não eu…",
      "graus": "IV~3 V~5 ; I~8 ; IV~8 ; V~8 ; VIm~8 ; IV~8 ; V~8 ; VIm~8"
     }
@@ -7596,7 +6156,6 @@
    "artista": "Toque no Altar",
    "tom": "G",
    "cifraclub": "toque-no-altar/olha-pra-mim",
-   "roteiro": "Intro → Parte 1 → Parte 2 → Parte 3 → Parte 4 → Parte 5 → Parte 2",
    "secoes": [
     {
      "nome": "Intro",
@@ -7610,20 +6169,10 @@
     {
      "nome": "Parte 2",
      "deixa": "Olha pra…",
-     "graus": "_ IIm7~4 IIIm~4 ; _ IIm7~4 IIIm~1 VIm7~3 ; _ IIm7~5 IIIm~3 ; _ IV7M~3 V7/4~5"
-    },
-    {
-     "nome": "Parte 3",
-     "deixa": "Eu me…",
-     "graus": "_ IIm7~5 I/III~3 ; _ IV9~5 V7/4~3 ; _ IIm7~5 I/III~3 ; _ IV9~5 V7/4~3"
-    },
-    {
-     "nome": "Parte 4",
-     "deixa": "Olha pra…",
      "graus": "_ IIm7~4 IIIm~4 ; _ IIm7~4 IIIm~1 VIm7~3 ; _ IIm7~5 IIIm~3 ; _ IV7M~3 V7/4~5 ; _ IIm7~4 IIIm~4 ; _ IIm7~4 IIIm~1 VIm7~3 ; _ IIm7~5 IIIm~3 ; _ IV7M~3 V7/4~5"
     },
     {
-     "nome": "Parte 5",
+     "nome": "Parte 3",
      "deixa": "Eu farei…",
      "graus": "_ IIm7~8 ; _ IIIm7~8 ; _ IV7M~8 ; I~1 V/VII~1 VIm7~1 V/VII~1 IIIm7~1 VIm7~3 ; _ IIm7~8 ; _ IIIm7~8 ; _ IV7M~5 IIm7~3 ; _ V7/4~8 ; _ IIm7~8 ; _ IIIm7~8 ; _ IV7M~8 ; I~1 V/VII~1 VIm7~1 V/VII~1 IIIm7~1 VIm7~3 ; _ IIm7~8 ; _ IIIm7~8 ; _ IV7M~5 IIm7~3 ; _ V7/4~8"
     }
@@ -7637,7 +6186,6 @@
    "artista": "Gabriela Rocha",
    "tom": "Em",
    "cifraclub": "gabriela-rocha/atos-2",
-   "roteiro": "Intro → Primeira Parte → Parte 1 → Primeira Parte → Refrão ×2 → Parte 2 → Primeira Parte → Refrão ×2 → Parte 2 → Segunda Parte ×3 → Refrão",
    "secoes": [
     {
      "nome": "Intro",
@@ -7649,32 +6197,18 @@
      "graus": "_ Im7~8 ; _ bVI9~8 ; _ bIII~4 bIII9/V~4 ; _ Im7~8 ; _ bVI9~8 ; _ bIII~4 bIII9/V~4"
     },
     {
-     "nome": "Parte 1",
-     "graus": "Im7 bVI9 bIII bIII9/V"
-    },
-    {
-     "nome": "Primeira Parte",
-     "deixa": "Nós estamos…",
-     "graus": "_ Im7~8 ; _ bVI9~8 ; _ bIII~4 bIII9/V~4 ; _ Im7~8 ; _ bVI9~8 ; _ bIII~5 bVII4~3"
-    },
-    {
      "nome": "Refrão",
      "deixa": "Então vem…",
      "graus": "_ bVI9~4 Im7~4 ; _ bIII~2 bVI9~2 bVII4~4 ; _ bVI9~4 Im7~4 ; _ bIII~2 bVI9~3 bVII4~3"
     },
     {
-     "nome": "Parte 2",
+     "nome": "Parte 1",
      "graus": "bVI9 Im7 bIII bVI9 bVII4"
     },
     {
      "nome": "Segunda Parte",
      "deixa": "Te damos…",
      "graus": "_ bVI9~8 ; _ Im7~8 ; _ bIII~3 bVI9~5 ; _ bVII4~8"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Então vem…",
-     "graus": "_ bVI9~4 Im7~4 ; _ bIII~2 bVI9~2 bVII4~4 ; _ bVI9~4 Im7~4 ; _ bIII~2 bVI9~2 bVII4~1 bVI9~3"
     }
    ],
    "apelidos": [
@@ -7686,7 +6220,6 @@
    "artista": "Adhemar de Campos",
    "tom": "F",
    "cifraclub": "adhemar-de-campos/ele-exaltado",
-   "roteiro": "Intro → Primeira Parte → Refrão → Segunda Parte → Refrão → Primeira Parte → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -7708,14 +6241,9 @@
      "graus": "II~8 ; II/#IV~5 V9~3 ; _ V/VII~3 VI/bII~5 ; II~8 ; _ II/#IV~8 ; _ V~1 VI~1 V/VII~1 VI/bII~1 VII4~1 VII7~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão / Primeira Parte",
      "deixa": "Ele é…",
      "graus": "IIIm7~2 IIIm7/II~3 VI~3 ; _ II~2 II/#IV~2 V~1 II/#IV~3 ; IIIm7~1 IIIm7/II~2 VI/bII~1 V/VII~1 VI~3 ; _ II~2 II/I~2 VII4~1 VII7~3 ; IIIm7~4 IIIm/II~4 ; I~2 VI~2 II~1 VII~1 VII/bIII~2"
-    },
-    {
-     "nome": "Primeira Parte",
-     "deixa": "Ele é…",
-     "graus": "IIIm7~2 IIIm7/II~3 VI~3 ; _ II~2 II/#IV~2 V~1 II/#IV~3 ; IIIm7~1 IIIm7/II~2 VI/bII~1 V/VII~1 VI~3 ; _ II~2 II/I~2 VII4~1 VII7~3"
     },
     {
      "nome": "Final",
@@ -7732,7 +6260,6 @@
    "artista": "Luma Elpidio",
    "tom": "E",
    "cifraclub": "luma-elpidio/liberta-me-de-mim",
-   "roteiro": "Intro → Primeira Parte → Segunda Parte ×2 → Pré-Refrão → Parte 1 → Refrão ×2 → Solo 1 → Segunda Parte → Parte 2 → Pré-Refrão → Parte 1 → Refrão ×2 → Ponte → Solo 2 → Refrão ×3 → Parte 3 → Parte 4",
    "secoes": [
     {
      "nome": "Intro",
@@ -7764,14 +6291,9 @@
      "graus": "_ IV2~8 ; _ V4~8 ; _ I~8 ; _ IIm7(11)~8"
     },
     {
-     "nome": "Solo 1",
+     "nome": "Solo",
      "graus": "IV2 V4 I IIm7(11)",
      "tab": true
-    },
-    {
-     "nome": "Parte 2",
-     "deixa": "Em meu…",
-     "graus": "_ IV2~5 V4~3 ; _ I~8 ; _ VIm7~8"
     },
     {
      "nome": "Ponte",
@@ -7784,12 +6306,12 @@
      "tab": true
     },
     {
-     "nome": "Parte 3",
+     "nome": "Parte 2",
      "deixa": "Então enche-me…",
      "graus": "_ IV2~8 ; _ V~8 ; _ I~8 ; _ IIm7(11)~8"
     },
     {
-     "nome": "Parte 4",
+     "nome": "Parte 3",
      "deixa": "E reina…",
      "graus": "IV2~2 V4~1 VIm7~2 V4~3 ; IV2~2 V4~1 I~5"
     }
@@ -7803,11 +6325,10 @@
    "artista": "Quatro Por Um",
    "tom": "E",
    "cifraclub": "quatro-por-um/espirito-enche-minha-vida",
-   "roteiro": "Intro → Primeira Parte → Parte 1 → Primeira Parte → Refrão → Primeira Parte → Refrão → Interlúdio → Refrão",
    "secoes": [
     {
-     "nome": "Intro",
-     "graus": "IV9 IIm7 IV9 IIm7 ; IV9 IIm7 IV9 IIm7",
+     "nome": "Intro / Interlúdio",
+     "graus": "I IV9 VIm7 IIm7 ; IV9 IIm7 IV9 IIm7 ; IV9 IIm7 IV9 IIm7",
      "tab": true
     },
     {
@@ -7820,34 +6341,14 @@
      "graus": "IV9 IIm7 IV IIm7 ; IV9 IIm7 IV IIm7"
     },
     {
-     "nome": "Primeira Parte",
-     "deixa": "Espírito, enche…",
-     "graus": "I~2 IV9~6 ; I~2 IV9~3 V4~3 ; VIm7~3 V4~5 ; IV9~4 I~4 ; IV9~2 V4~3 I~3"
-    },
-    {
      "nome": "Refrão",
      "deixa": "As minhas…",
      "graus": "IV9~2 V~2 IIIm7~1 VIm7~3 ; IV9~2 V~3 VIm7~3 ; IV9~1 V~2 IIIm7~1 VIm7~4 ; IV9~2 V~2 IV9~1 IIm~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "As minhas…",
      "graus": "IV9~2 V4~2 IIIm7~1 VIm7~3 ; IV9~2 V4~2 VIm7~4 ; IV9~1 V4~2 IIIm7~1 VIm7~4 ; IV9~3 V4~5"
-    },
-    {
-     "nome": "Interlúdio",
-     "graus": "I IV9 VIm7 IIm7 ; IV9 IIm7 IV9 IIm7 ; IV9 IIm7 IV9 IIm7",
-     "tab": true
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "As minhas…",
-     "graus": "IV9~2 V~2 IIIm7~1 VIm7~3 ; IV9~2 V~2 VIm7~4 ; IV9~1 V~2 IIIm7~1 VIm7~4 ; IV9~3 V~2 I~3"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "As minhas…",
-     "graus": "IV9~2 V~2 IIIm7~1 VIm7~3 ; IV9~2 V~2 VIm7~4 ; IV9~1 V~2 IIIm7~1 VIm7~4 ; IV9~2 V~1 IV9~1 IIm7~1 IV9~1 IIm7~2"
     }
    ],
    "apelidos": [
@@ -7859,13 +6360,7 @@
    "artista": "Laura Souguellis",
    "tom": "D",
    "cifraclub": "laura-souguellis/santo-espirito",
-   "roteiro": "Refrão → Primeira Parte ×2 → Refrão → Solo → Parte 1 → Parte 2 → Refrão",
    "secoes": [
-    {
-     "nome": "Refrão",
-     "deixa": "Santo Espírito…",
-     "graus": "I9~8 ; _ IV5(7M)~4 IIm7~4 ; I9~8 ; _ IV5(7M)~3 IIm7~5"
-    },
     {
      "nome": "Refrão",
      "deixa": "Santo Espírito…",
@@ -7875,11 +6370,6 @@
      "nome": "Primeira Parte",
      "deixa": "Não há…",
      "graus": "I9~8 ; _ IV5(7M)~8 ; _ I9~8 ; _ IV5(7M)~8"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Santo Espírito…",
-     "graus": "I9~8 ; _ IV5(7M)~4 IIm7~4 ; I9~8 ; _ IV5(7M)~5 IIm7~3"
     },
     {
      "nome": "Solo",
@@ -7892,12 +6382,7 @@
      "graus": "IV5(7M)~4 I/III~4 ; _ IIm7~4 I/III~4 ; IV5(7M)~4 I/III~4 ; _ IIm7~4 I/III~4 ; IV5(7M)~4 I/III~4 ; _ IIm7~4 I/III~4 ; IV5(7M)~4 I/III~4 ; _ IIm7~4 I/III~4"
     },
     {
-     "nome": "Parte 2",
-     "deixa": "Vamos provar…",
-     "graus": "IV5(7M)~4 I/III~4 ; _ IIm7~4 I/III~4 ; IV5(7M)~4 I/III~4 ; _ IIm7~4 I/III~4 ; IV5(7M)~4 I/III~4 ; _ IIm7~4 I/III~4 ; IV5(7M)~4 I/III~4 ; _ IIm7~2 I/III~2 IV5(7M)~4"
-    },
-    {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Santo Espírito…",
      "graus": "I9~8 ; _ IV5(7M)~4 IIm7~4 ; I9~8 ; _ IV5(7M)~3 IIm7~2 I9~3"
     }
@@ -7911,17 +6396,12 @@
    "artista": "fhop music",
    "tom": "D",
    "cifraclub": "florianopolis-house-of-prayer/tu-es-aguas-purificadoras",
-   "roteiro": "Intro → Primeira Parte → Pré-Refrão → Refrão → Parte 1 → Primeira Parte → Pré-Refrão → Refrão ×2 → Pré-Refrão → Refrão ×2 → Refrão - Águas Purificadoras ×2 → Refrão Final ×2 → Refrão",
    "secoes": [
     {
-     "nome": "Intro",
-     "graus": "VIm7 V/VII IV2",
-     "tab": true
-    },
-    {
-     "nome": "Primeira Parte",
+     "nome": "Intro / Primeira Parte",
      "deixa": "Junto ao…",
-     "graus": "VIm7~4 V/VII~4 ; IV2~8 ; _ VIm7~3 V/VII~2 IV2~3 ; VIm7~8 ; V/VII~2 IV2~6 ; _ VIm7~2 V/VII~3 IV2~3"
+     "graus": "VIm7~4 V/VII~4 ; IV2~8 ; _ VIm7~3 V/VII~2 IV2~3 ; VIm7~8 ; V/VII~2 IV2~6 ; _ VIm7~2 V/VII~3 IV2~3",
+     "tab": true
     },
     {
      "nome": "Pré-Refrão",
@@ -7943,12 +6423,12 @@
      "graus": "VIm7~4 V/VII~4 ; IV2~5 IIm7~3 ; _ VIm7~3 V/VII~2 IV2~3 ; VIm7~8 ; V/VII~2 IV2~3 IIm7~3 ; _ VIm7~2 V/VII~3 IV2~3"
     },
     {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão 2",
      "deixa": "Dá-me de…",
      "graus": "IIm7~5 I/III~3 ; _ IV~8 ; _ I/III~8 ; IIm7~5 I/III~3 ; _ IV~8 ; _ V~8"
     },
     {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão 3",
      "deixa": "Dá-me de…",
      "graus": "IIm7~5 I/III~3 ; _ IV~8 ; _ I/III~8 ; IIm7~5 I/III~3 ; _ IV~8 ; _ I/III~8"
     },
@@ -7961,11 +6441,6 @@
      "nome": "Refrão Final",
      "deixa": "Tu és…",
      "graus": "I~5 bVII~3 ; _ IV~8 ; _ IVm/bVI~3 V~5"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Tu és…",
-     "graus": "I~5 IV~3 ; _ IIm7~8 ; _ IV~3 V~2 I~3"
     }
    ],
    "apelidos": [
@@ -7978,7 +6453,6 @@
    "artista": "Diante do Trono",
    "tom": "D",
    "cifraclub": "diante-do-trono/aguas-purificadoras",
-   "roteiro": "Intro → Primeira Parte → Parte 1 → Refrão → Parte 2 → Primeira Parte → Parte 1 → Refrão → Parte 3",
    "secoes": [
     {
      "nome": "Intro",
@@ -8004,11 +6478,6 @@
      "graus": "IIm/I I IIm/I"
     },
     {
-     "nome": "Refrão",
-     "deixa": "Quero beber…",
-     "graus": "I~3 IV~1 I~1 I/III~3 ; IV~2 I/III~2 IIm7~1 V~3 ; _ VIm7~4 IV~1 V~3 ; _ VIm7~2 IIIm7~3 IV~3 ; _ V4~4 V~4"
-    },
-    {
      "nome": "Parte 3",
      "deixa": "Tu és…",
      "graus": "_ I~3 I4~5 ; _ I~3 I4~5 ; _ VIm~4 V~4 ; _ IV~3 V~5 ; _ I~3 I4~5 ; _ I~3 I4~5 ; _ VIm~4 V~4 ; _ IV~3 V~5 ; _ I~8"
@@ -8023,7 +6492,6 @@
    "artista": "Isadora Pompeo",
    "tom": "D",
    "cifraclub": "isadora-pompeo/toca-em-mim-de-novo",
-   "roteiro": "Intro → Primeira Parte → Pré-Refrão ×2 → Refrão → Interlúdio → Primeira Parte → Parte 1 → Pré-Refrão ×2 → Refrão → Pré-Refrão ×2 → Refrão → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -8049,16 +6517,6 @@
      "graus": "I/III I9 IV IV7M ; I/III I9 IV IV7M"
     },
     {
-     "nome": "Primeira Parte",
-     "deixa": "Lembro quando…",
-     "graus": "I/III~5 IV~3 ; _ I/III~8 ; _ IV~8"
-    },
-    {
-     "nome": "Parte 1",
-     "deixa": "Me fizeram…",
-     "graus": "_ VIm~8 ; _ IV~8 ; _ I/III~8 ; _ IV~8"
-    },
-    {
      "nome": "Final",
      "graus": "I/III I9 IV IV7M ; I/III I9 IV IV7M I"
     }
@@ -8072,21 +6530,16 @@
    "artista": "Isaías Saad part. Gabriela Rocha",
    "tom": "D",
    "cifraclub": "isaias-saad/enche-me",
-   "roteiro": "Intro → Primeira Parte → Refrão → Pós-Refrão → Primeira Parte → Refrão → Pós-Refrão ×4 → Parte 1 → Pós-Refrão ×4 → Parte 2 → Parte 3 → Pós-Refrão ×5 → Parte 4 → Pós-Refrão ×3",
    "secoes": [
     {
-     "nome": "Intro",
-     "graus": "I"
+     "nome": "Intro / Refrão",
+     "deixa": "Enche-me, Deus…",
+     "graus": "_ VIm~8 ; _ I~8 ; _ V~8"
     },
     {
      "nome": "Primeira Parte",
      "deixa": "Tu provês…",
      "graus": "_ VIm~4 I~4 ; _ VIm~5 I~3 ; _ VIm~4 I~4 ; _ IV~8"
-    },
-    {
-     "nome": "Refrão",
-     "deixa": "Enche-me, Deus…",
-     "graus": "_ VIm~8 ; _ I~8 ; _ V~8"
     },
     {
      "nome": "Pós-Refrão",
@@ -8096,21 +6549,11 @@
     {
      "nome": "Parte 1",
      "deixa": "Enche-me…",
-     "graus": "_ VIm~8 ; _ IV~8 ; _ I/V~8 ; _ V~8"
+     "graus": "_ VIm~8 ; _ IV~8 ; _ I/V~8 ; _ V~8 ; _ I/V~8 ; _ V/VII~8"
     },
     {
      "nome": "Parte 2",
-     "deixa": "Enche-me…",
-     "graus": "_ VIm~8"
-    },
-    {
-     "nome": "Parte 3",
      "graus": "IV I V ; VIm IV I V ; VIm IV I V"
-    },
-    {
-     "nome": "Parte 4",
-     "deixa": "Enche-me…",
-     "graus": "_ VIm~8 ; _ IV~8 ; _ I/V~8 ; _ V~8 ; _ I/V~8 ; _ V/VII~8"
     }
    ],
    "apelidos": [
@@ -8122,7 +6565,6 @@
    "artista": "MORADA",
    "tom": "C",
    "cifraclub": "ministerio-morada/so-tu-es-santo-pra-onde-eu-irei-e-tudo-sobre-voce-dia-e-noite",
-   "roteiro": "Parte 1 → Pré-Refrão → Parte 2 → Parte 3 → Parte 4 → Parte 5 → Primeira Parte → Refrão ×2 → Parte 6 → Parte 7 → Pré-Refrão → Refrão → Parte 8 → Pré-Refrão → Refrão → Parte 8 → Ponte ×2 → Pré-Refrão → Refrão → Parte 9 → Parte 10 ×2",
    "secoes": [
     {
      "nome": "Parte 1",
@@ -8141,18 +6583,8 @@
     },
     {
      "nome": "Parte 3",
-     "deixa": "Só tu…",
-     "graus": "_ I9~4 IV6(9)~4 ; _ I9/III~8 ; _ IIm7(11)~8 ; _ I9/III~8 ; _ IV6(9)~8"
-    },
-    {
-     "nome": "Parte 4",
      "deixa": "Ele abriu…",
      "graus": "_ I~8 ; _ III7~8 ; _ VIm7~3 V~2 IV9~3"
-    },
-    {
-     "nome": "Parte 5",
-     "deixa": "Ele me…",
-     "graus": "_ I~8 ; _ III7~8 ; _ VIm7~2 V~2 IV7M~4"
     },
     {
      "nome": "Primeira Parte",
@@ -8160,7 +6592,7 @@
      "graus": "_ IIm7(9)~8 ; _ I/III~8 ; _ IV9~4 I/III~4"
     },
     {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte 2",
      "deixa": "Pôs um…",
      "graus": "_ IIm7(9)~8 ; _ I/III~8 ; _ IV9~8 ; IV7M~8 ; VIm7~8 ; IV7M~3 V~1 V4~1 V~3 ; IV7M~8 ; VIm7~8 ; IV7M~3 V~1 V4~1 V~3"
     },
@@ -8170,37 +6602,32 @@
      "graus": "IV7M~8 ; VIm7~8 ; IIIm7~8"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Pra onde…",
      "graus": "IV7M~8 ; V~8 ; VIm7~8 ; IIIm7~8"
     },
     {
-     "nome": "Parte 6",
+     "nome": "Parte 4",
      "deixa": "A porta…",
      "graus": "VIm~4 V/VII~4 ; I~4 V/VII~4 ; VIm~5 V/VII~3 ; I~5 V~3 ; IIIm7~5 IV~3"
     },
     {
-     "nome": "Parte 7",
-     "deixa": "A nuvem…",
-     "graus": "VIm~5 V/VII~3 ; I~5 V/VII~3 ; VIm~5 V/VII~3 ; I~5 V~3 ; IIIm7~5 IV~3"
-    },
-    {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão 2",
      "deixa": "Mais perto…",
      "graus": "IV~4 VIm~1 V~3 ; _ VIm~8 ; I~1 V/VII~2 VIm~2 V~3 ; IV~8 ; V~8 ; VIm~5 IIIm7~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 3",
      "deixa": "Então me…",
      "graus": "_ IV~8 ; _ V/VII~2 VIm~6 ; _ IIIm7~8"
     },
     {
-     "nome": "Parte 8",
+     "nome": "Parte 5",
      "deixa": "Que a…",
      "graus": "IV~8 ; _ V~3 VIm~5 ; _ IIIm7~8 ; IV~8 ; _ V~3 VIm~5 ; _ IIIm7~8"
     },
     {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão 3",
      "deixa": "Mais perto…",
      "graus": "IV~4 VIm~1 V~3 ; V~8 ; VIm~8 ; I~1 V/VII~2 VIm~2 V~3 ; IV~8 ; V~8 ; VIm~5 IIIm7~3"
     },
@@ -8210,17 +6637,12 @@
      "graus": "IV~8 ; V~8 ; VIm~8 ; IIIm7~8"
     },
     {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão 4",
      "deixa": "Mais perto…",
      "graus": "IV~8 ; V~8 ; VIm~8 ; I~1 V/VII~2 VIm~1 V~1 VIm~3 ; IV~8 ; V~8 ; VIm~5 IIIm7~3"
     },
     {
-     "nome": "Parte 9",
-     "deixa": "Que a…",
-     "graus": "IV~8 ; _ V~3 VIm~5 ; _ IIIm7~8 ; IV~8 ; _ V~2 VIm~6 ; _ IIIm7~8"
-    },
-    {
-     "nome": "Parte 10",
+     "nome": "Parte 6",
      "deixa": "Dia e…",
      "graus": "IV~8 ; V4~8 ; VIm7~8 ; IIIm~8"
     }
@@ -8235,14 +6657,13 @@
    "tom": "D",
    "tomPelosAcordes": true,
    "cifraclub": "phil-wickham/battle-belongs",
-   "roteiro": "Intro → Primeira Parte → Refrão → Segunda Parte → Refrão → Ponte → Refrão",
    "secoes": [
     {
      "nome": "Intro",
      "graus": "I~8"
     },
     {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte / Segunda Parte",
      "deixa": "When all…",
      "graus": "I~5 IV2~3 ; VIm7~4 V4~1 IV2~3 ; I~5 IV2~3 ; VIm7~3 V4~1 I~4"
     },
@@ -8252,17 +6673,12 @@
      "graus": "_ IV2~1 I~1 V~2 VIm7~1 IV2~3 ; _ I~3 V~2 VIm7~3 ; _ IV2~1 I~1 V~1 VIm7~2 IV~3 ; _ I~3 V~2 I~3"
     },
     {
-     "nome": "Segunda Parte",
-     "deixa": "And if…",
-     "graus": "I~5 IV2~3 ; VIm7~3 V4~1 IV2~4 ; I~5 IV2~3 ; VIm7~4 V4~1 I~3"
-    },
-    {
      "nome": "Ponte",
      "deixa": "Almighty fortress…",
      "graus": "IV~2 I~3 V4~3 ; _ VIm7~3 V4~2 IV~3 ; IV~2 I~3 V4~3 ; _ VIm7~2 V4~2 IV~1 V~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "So when…",
      "graus": "_ IV2~1 I~1 V~2 VIm7~1 IV2~3 ; _ I~3 V~2 VIm7~3 ; _ IV2~1 I~1 V~1 VIm7~2 IV~3 ; _ I~3 V~2 VIm7~3 ; _ I~3 V~2 I~3"
     }
@@ -8277,7 +6693,6 @@
    "tom": "E",
    "tomPelosAcordes": true,
    "cifraclub": "get-worship/um-novo-dia",
-   "roteiro": "Intro → Parte 1 ×2 → Refrão → Parte 2 → Parte 3 → Segunda Parte → Parte 1 → Refrão 2 → Parte 2 → Parte 4 → Terceira Parte → Parte 5 → Refrão 2 → Parte 6",
    "secoes": [
     {
      "nome": "Intro",
@@ -8296,7 +6711,7 @@
     {
      "nome": "Parte 2",
      "deixa": "Sou grato…",
-     "graus": "_ I~4 V2~4 ; _ VIm7~4 IV~4"
+     "graus": "_ I~3 V2~5 ; _ VIm7~4 IV~4 ; _ I/V~2 IIIm7~2 VIm7~4 ; _ V/VII~2 VIm7~2 V~1 IV~1 I/III~2 ; IV~4 I/V~4 ; IV/VI~4 I/III~4 ; IV~3 IV/V~2 I~3"
     },
     {
      "nome": "Parte 3",
@@ -8307,11 +6722,6 @@
      "nome": "Segunda Parte",
      "deixa": "Quando a…",
      "graus": "I~8 ; VIm7~8 ; IV~8 ; _ I~8"
-    },
-    {
-     "nome": "Refrão 2",
-     "deixa": "Novo dia…",
-     "graus": "_ V/VII~2 VIm7~2 V~1 IV~1 I/III~2 ; _ IV~1 IV/V~2 I~5 ; _ V/VII~2 VIm7~2 V~1 IV~1 I/III~2 ; IV~2 V~2 VIm7~4 ; _ V/VII~1 VIm7~1 V~1 IV~1 I/III~4 ; _ IV~3 IV/V~5"
     },
     {
      "nome": "Parte 4",
@@ -8327,11 +6737,6 @@
      "nome": "Parte 5",
      "deixa": "Meu Senhor…",
      "graus": "IV~4 I~1 V2~3 ; _ IV~4 I~1 V2~3 ; IV~4 I~1 V2~3 ; _ IV~5 VIm7~3"
-    },
-    {
-     "nome": "Parte 6",
-     "deixa": "Sou grato…",
-     "graus": "_ I~3 V2~5 ; _ VIm7~4 IV~4 ; _ I/V~2 IIIm7~2 VIm7~4 ; _ V/VII~2 VIm7~2 V~1 IV~1 I/III~2 ; IV~4 I/V~4 ; IV/VI~4 I/III~4 ; IV~3 IV/V~2 I~3"
     }
    ],
    "apelidos": [
@@ -8343,7 +6748,6 @@
    "artista": "Felipe Rodrigues",
    "tom": "E",
    "cifraclub": "felipe-rodrigues/digno-e-o-senhor",
-   "roteiro": "Intro → Primeira Parte → Segunda Parte → Refrão → Parte 1 → Segunda Parte → Refrão → Parte 2 → Refrão Final → Parte 3 → Refrão → Parte 4",
    "secoes": [
     {
      "nome": "Intro",
@@ -8367,17 +6771,12 @@
     {
      "nome": "Parte 1",
      "deixa": "Elevo minhas…",
-     "graus": "I~4 I7M~4 ; _ IIm7(11)~2 IIIm7(5+)~3 IV2~3 ; _ V4~4 IV2~4 ; _ I/III~3 IV2~2 V4~3 ; _ IIm7(11)~3 VIm7~2 V4~3"
+     "graus": "I~4 I7M~4 ; _ IIm7(11)~2 IIIm7(5+)~3 IV2~3 ; _ V4~4 IV2~4 ; _ I/III~3 IV2~2 V4~3 ; _ IIm7(11)~3 VIm7~2 V4~3 ; _ IIm7(11)~3 VIm7~2 V4~3 ; _ IIm7(11)~3 VIm7~2 V4~3 ; _ IIm7(11)~3 VIm7~2 V4~3"
     },
     {
-     "nome": "Segunda Parte",
+     "nome": "Segunda Parte 2",
      "deixa": "Pelos cravos…",
      "graus": "_ IV2~4 I/III~4 ; _ IV2~1 V4~3 I~4 ; _ VIm7~8 ; _ V4~4 IV2~4 ; _ IIm7(11)~3 VIm7~2 V4~3"
-    },
-    {
-     "nome": "Parte 2",
-     "deixa": "Elevo minhas…",
-     "graus": "I~4 I7M~4 ; _ IIm7(11)~2 IIIm7(5+)~3 IV2~3 ; _ V4~4 IV2~4 ; _ I/III~3 IV2~2 V4~3 ; _ IIm7(11)~3 VIm7~2 V4~3 ; _ IIm7(11)~3 VIm7~2 V4~3 ; _ IIm7(11)~3 VIm7~2 V4~3 ; _ IIm7(11)~3 VIm7~2 V4~3"
     },
     {
      "nome": "Refrão Final",
@@ -8385,17 +6784,12 @@
      "graus": "_ I~3 I7M~5 ; IIm7(11)~3 I/III~2 IV2~3 ; V4~1 IV2~2 I/III~2 IV2~3 ; _ IIm7(11)~3 VIm7~2 V4~3"
     },
     {
-     "nome": "Parte 3",
-     "deixa": "Elevo minhas…",
-     "graus": "I~4 I7M~4 ; _ IIm7(11)~3 I/III~2 IV2~3 ; _ V4~4 IV2~4 ; _ I/III~3 IV2~2 V4~3 ; _ IIm7(11)~3 VIm7~2 V4~3 ; _ IIm7(11)~3 VIm7~2 V4~3 ; _ IIm7(11)~3 VIm7~2 V4~3 ; _ IIm7(11)~3 VIm7~2 V4~3"
-    },
-    {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Digno é…",
      "graus": "I~4 I7M~4 ; IIm~3 I/III~2 IV~3 ; V~1 IV~2 I/III~2 IV~3 ; _ IIm~3 VIm~2 V~3"
     },
     {
-     "nome": "Parte 4",
+     "nome": "Parte 2",
      "deixa": "Elevo minhas…",
      "graus": "I~4 I7M~4 ; _ IIm~3 I/III~2 IV~3 ; _ V~4 IV~4 ; _ I/III~4 IV~1 V~3 ; _ IIm~2 VIm~3 V~3 ; _ IIm~3 VIm~2 V~3 ; _ IIm~2 VIm~3 V~3 ; _ IIm~2 VIm~2 V~1 I~3"
     }
@@ -8410,7 +6804,6 @@
    "artista": "Hillsong",
    "tom": "A",
    "cifraclub": "hillsong-brasil/me-rendo-ti",
-   "roteiro": "Parte 1 → Parte 2 → Pré-Refrão → Parte 3 → Pré-Refrão → Parte 4 → Parte 5 → Parte 6 ×3 → Parte 7 → Parte 8",
    "secoes": [
     {
      "nome": "Parte 1",
@@ -8418,43 +6811,19 @@
      "graus": "I~8 ; IV~8 ; IIIm~4 VIm~4 ; _ IV~8"
     },
     {
-     "nome": "Parte 2",
-     "deixa": "Antes que…",
-     "graus": "I~8 ; IV~8 ; _ IIIm~5 VIm~3 ; _ IV~8"
-    },
-    {
      "nome": "Pré-Refrão",
      "deixa": "O que…",
      "graus": "_ IV~3 IIm~5 ; _ VIm~8 ; _ IV~5 V~3 ; _ VIm~8"
     },
     {
-     "nome": "Parte 3",
-     "deixa": "Na salvação…",
-     "graus": "I~8 ; _ IV~8 ; _ IIIm~4 VIm~4 ; _ IV~8"
-    },
-    {
-     "nome": "Parte 4",
+     "nome": "Parte 2",
      "deixa": "Que posso…",
      "graus": "_ IV~3 IIm~5 ; _ VIm~4 I~4 ; _ IIm~5 V~3 ; _ IV~2 I~1 V~1 VIm~4"
     },
     {
-     "nome": "Parte 5",
-     "graus": "IV I V VIm"
-    },
-    {
-     "nome": "Parte 6",
+     "nome": "Parte 3",
      "deixa": "Estarei com…",
      "graus": "IV~1 I~1 V~2 VIm~2 IV~2 ; _ I~3 V~1 VIm~1 IV~3 ; _ I~1 V~2 VIm~2 IV~3 ; IV~2 I~3 V~3"
-    },
-    {
-     "nome": "Parte 7",
-     "deixa": "Estarei com…",
-     "graus": "IV~1 I~1 V~2 VIm~2 IV~2 ; _ I~3 V~1 VIm~1 IV~3 ; _ I~1 V~2 VIm~2 IV~3 ; IV~3 I~2 V~3"
-    },
-    {
-     "nome": "Parte 8",
-     "deixa": "Que posso…",
-     "graus": "_ IV~3 IIm~5 ; _ VIm~4 I~4 ; _ IIm~5 V~3"
     }
    ],
    "apelidos": [
@@ -8466,14 +6835,13 @@
    "artista": "PG",
    "tom": "G",
    "cifraclub": "pg/meu-universo",
-   "roteiro": "Intro → Refrão → Segunda Parte → Refrão → Solo → Refrão",
    "secoes": [
     {
      "nome": "Intro",
      "graus": "I IV9 I IV9 V"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão / Segunda Parte",
      "deixa": "Que sejas…",
      "graus": "_ I~8 ; _ IV9~8 ; _ V4/VII~4 I~4 ; _ IIm7~8 ; _ IIm7/I~4 V~4"
     },
@@ -8483,22 +6851,12 @@
      "graus": "_ I~8 ; _ IV9~8 ; _ V4/VII~4 I~4 ; _ IIm7~8 ; _ IIm7/I~8 ; _ V~8"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 2",
      "deixa": "Que sejas…",
      "graus": "V4/VI~3 V4/VII~1 I~4 ; _ IV9~8 ; V4/VII~4 I~4 ; _ IV9~8 ; _ IIm7~8 ; _ IIm7/I~4 V~4"
     },
     {
-     "nome": "Refrão",
-     "deixa": "Que sejas…",
-     "graus": "V4/VI~3 V4/VII~1 I~4 ; _ IV9~8 ; _ V4/VII~3 I~5 ; _ IV9~8 ; _ IIm7~8 ; _ IIm7/I~3 V~1 V/VII~4"
-    },
-    {
-     "nome": "Segunda Parte",
-     "deixa": "Que sejas…",
-     "graus": "_ I~8 ; _ IV9~8 ; _ V4/VII~4 I~4 ; _ IIm7~8 ; IIm7/I~4 V~4"
-    },
-    {
-     "nome": "Refrão",
+     "nome": "Refrão 3",
      "deixa": "Que sejas…",
      "graus": "_ I~8 ; _ IV9~8 ; _ V4/VII~3 I~5 ; _ IIm7~4 IIm7/I~4 ; _ V~8"
     },
@@ -8507,17 +6865,12 @@
      "graus": "I IIm I/III ; IV9 V4/VII ; I IIm I/III ; IV9 IIm7 IIm7/I V"
     },
     {
-     "nome": "Refrão",
-     "deixa": "Que sejas…",
-     "graus": "V4/VI~3 V4/VII~1 I~4 ; _ IV9~8 ; V4/VII~4 I~4 ; _ IV9~8 ; _ IIm7~8"
-    },
-    {
-     "nome": "Refrão",
+     "nome": "Refrão 4",
      "deixa": "Que sejas…",
      "graus": "V4/VI~2 V4/VII~1 I~1 IIm~1 I/III~3 ; _ IV9~8 ; _ V4/VII~2 I~2 IIm~1 I/III~3 ; _ IV9~8 ; _ IIm7~8 ; _ IIm7/I~3 V~2 IV9~3"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão 5",
      "deixa": "Que sejas…",
      "graus": "_ I~4 IV9~4 ; _ V4/VII~4 I~1 IV9~3 ; _ V4/VII~2 I~1 IV9~1 V4/VII~1 I~3"
     }
@@ -8532,7 +6885,6 @@
    "tom": "Bm",
    "tomPelosAcordes": true,
    "cifraclub": "florianopolis-house-of-prayer/doce-presenca",
-   "roteiro": "Intro → Primeira Parte → Segunda Parte → Refrão 1 → Refrão 2",
    "secoes": [
     {
      "nome": "Intro",
@@ -8549,7 +6901,7 @@
      "graus": "bVI~3 bVII~5 ; Im~3 bVII~5 ; bVI~3 bVII~5 ; Im~4 bVII~4 ; bVI~3 bVII~5 ; Im~3 bVII~5 ; bVI~3 bVII~5 ; Im~5 bVII~3"
     },
     {
-     "nome": "Refrão 1",
+     "nome": "Refrão",
      "deixa": "Doce presença…",
      "graus": "bVI~3 bVII~5 ; _ Im~8 ; Vm~8"
     },
@@ -8569,21 +6921,15 @@
    "artista": "Fernandinho",
    "tom": "C",
    "cifraclub": "fernandinho/pra-sempre",
-   "roteiro": "Intro → Primeira Parte → Segunda Parte → Pré-Refrão → Refrão → Pré-Refrão → Refrão → Solo → Segunda Parte → Parte 1 → Parte 2 → Refrão → Solo → Final",
    "secoes": [
     {
      "nome": "Intro",
      "graus": "I V VIm IV ; I V VIm IV"
     },
     {
-     "nome": "Primeira Parte",
+     "nome": "Primeira Parte / Segunda Parte",
      "deixa": "O universo…",
      "graus": "I~2 V~3 VIm7~3 ; _ IV~5 I~3 ; _ V~5 VIm7~3 ; _ IV~5 I~3 ; V~3 VIm7~2 IV~3"
-    },
-    {
-     "nome": "Segunda Parte",
-     "deixa": "Deus pai…",
-     "graus": "I~2 V~3 VIm7~3 ; _ IV~5 I~3 ; _ V~5 VIm7~3 ; _ IV~5 I~3"
     },
     {
      "nome": "Pré-Refrão",
@@ -8596,27 +6942,18 @@
      "graus": "_ I~4 V~4 ; _ VIm7~4 IV~4 ; _ I~4 V~4 ; _ VIm7~5 IV~3"
     },
     {
-     "nome": "Pré-Refrão",
+     "nome": "Pré-Refrão 2",
      "deixa": "A terra…",
      "graus": "I~2 V~3 VIm7~3 ; _ IV~5 I~3 ; _ V~8 ; _ VIm7~8 ; _ IV~8"
     },
     {
-     "nome": "Solo",
+     "nome": "Solo / Final",
      "graus": "I V VIm7 IV ; I V VIm7 IV"
     },
     {
      "nome": "Parte 1",
      "deixa": "Cantamos aleluia…",
      "graus": "_ V~5 VIm7~3 ; _ IV~5 I~3 ; _ V~5 VIm7~3 ; _ IV~5 I~3"
-    },
-    {
-     "nome": "Parte 2",
-     "deixa": "Cantamos aleluia…",
-     "graus": "_ V~5 VIm7~3 ; _ IV~5 I~3 ; _ V~5 VIm7~3 ; _ IV~8"
-    },
-    {
-     "nome": "Final",
-     "graus": "I V VIm7 IV"
     }
    ],
    "apelidos": [
@@ -8636,7 +6973,6 @@
    "artista": "Davi Silva",
    "tom": "A",
    "cifraclub": "davi-silva/nome-sobre-todo-nome",
-   "roteiro": "Parte 1 → Parte 2 → Parte 3 → Parte 4 → Parte 5",
    "secoes": [
     {
      "nome": "Parte 1",
@@ -8674,7 +7010,6 @@
    "tom": "C",
    "tomPelosAcordes": true,
    "cifraclub": "gabriel-guedes/santo-pra-sempre",
-   "roteiro": "Intro → Parte 1 → Pré-Refrão → Refrão → Segunda Parte → Refrão ×2 → Pré-Refrão → Refrão → Parte 2",
    "secoes": [
     {
      "nome": "Intro",
@@ -8692,23 +7027,13 @@
     },
     {
      "nome": "Refrão",
-     "deixa": "E os…",
-     "graus": "_ IV9~3 VIm7~2 V~3 ; _ IIIm7~4 VIm7~4 ; _ IIm7~5 V~3 ; _ I~8"
+     "deixa": "O Teu…",
+     "graus": "_ IV9~3 VIm7~2 V~3 ; _ IIIm7~4 VIm7~4 ; _ IIm7~5 V~3 ; _ I~8 ; _ IIm7~5 V~3 ; _ I~2 I4~2 I~4"
     },
     {
      "nome": "Segunda Parte",
      "deixa": "Quem foi…",
      "graus": "I~3 IV9~2 I~3 ; VIm7~2 V~3 IV9~3 ; I~3 IV9~2 I~3 ; VIm7~2 V~3 IV9~3 ; _ VIm7~3 V~2 IV9~3"
-    },
-    {
-     "nome": "Pré-Refrão",
-     "deixa": "Teu nome…",
-     "graus": "_ IV9~5 VIm7~3 ; _ V~8 ; _ VIm7~5 IV9~3 ; _ IV9~5 VIm7~3 ; V~8 ; _ VIm7~5 IV9~3"
-    },
-    {
-     "nome": "Parte 2",
-     "deixa": "O Teu…",
-     "graus": "_ IV9~3 VIm7~2 V~3 ; _ IIIm7~4 VIm7~4 ; _ IIm7~5 V~3 ; _ I~8 ; _ IIm7~5 V~3 ; _ I~2 I4~2 I~4"
     }
    ],
    "apelidos": [
@@ -8720,7 +7045,6 @@
    "artista": "Fernandinho",
    "tom": "Bb",
    "cifraclub": "fernandinho/eu-jamais-serei-o-mesmo",
-   "roteiro": "Parte 1 → Parte 2 → Parte 3 → Parte 4 ×2 → Parte 3 → Parte 5 → Parte 6",
    "secoes": [
     {
      "nome": "Parte 1",
@@ -8734,21 +7058,11 @@
     },
     {
      "nome": "Parte 3",
-     "deixa": "Eu jamais…",
-     "graus": "_ I~5 IIm~3 ; _ I/III~5 IV~3 ; _ I~5 V/VII~3 ; _ VIm7~3 V~2 IV~3"
-    },
-    {
-     "nome": "Parte 4",
      "deixa": "Sonda o…",
      "graus": "I~8 ; V/VII~4 VIm7~1 IV~3 ; I~8 ; V/VII~4 VIm7~1 IV~3"
     },
     {
-     "nome": "Parte 5",
-     "deixa": "Eu jamais…",
-     "graus": "I~1 I/III~1 I/V~2 IIm~4 ; _ I/III~5 IV~3 ; _ I~5 V/VII~3 ; _ VIm7~2 V~2 IV~4"
-    },
-    {
-     "nome": "Parte 6",
+     "nome": "Parte 4",
      "deixa": "Oh, meu…",
      "graus": "VIm7~3 V~2 IV~3 ; _ I~8 ; VIm7~2 V~3 IV~3 ; _ I~8"
     }
@@ -8792,7 +7106,6 @@
    "artista": "Voz de Muitas Águas",
    "tom": "D",
    "cifraclub": "voz-de-muitas-aguas/como-prometeste",
-   "roteiro": "Intro → Primeira Parte → Refrão ×4 → Segunda Parte → Refrão ×4 → Ponte ×2 → Refrão ×4 → Ponte ×2 → Refrão ×4 → Final",
    "secoes": [
     {
      "nome": "Intro",
@@ -8804,19 +7117,14 @@
      "graus": "VIm7~2 V11/VII~1 I~1 I7M~1 I~1 I7M~2 ; VIm7~2 V11/VII~1 I~1 I7M~1 I~1 I7M~2 ; VIm7~4 V11/VII~4 ; _ I~1 V11/VII~2 IIm7(11)~5 ; _ I/III~4 V11~4"
     },
     {
-     "nome": "Refrão",
-     "deixa": "Então vem…",
-     "graus": "_ IV9~4 V11~4 ; _ VIm7~8 ; _ I/III~8"
+     "nome": "Refrão / Ponte",
+     "deixa": "Teu amor…",
+     "graus": "IV9~3 V11~5 ; _ VIm7~8 ; _ I/III~8 ; IV9~3 V11~5 ; _ VIm7~4 I/III~4"
     },
     {
      "nome": "Segunda Parte",
      "deixa": "Invade minha…",
      "graus": "VIm7~4 V11/VII~4 ; _ I~2 I7M~2 I~1 I7M~3 ; VIm7~5 V11/VII~3 ; _ I~2 I7M~2 I~1 I7M~3 ; VIm7~5 V11/VII~3 ; _ I~1 V11/VII~2 IV9~5 ; _ I/III~2 V11~1 V4~1 V11~1 V4~1 V11~2"
-    },
-    {
-     "nome": "Ponte",
-     "deixa": "Teu amor…",
-     "graus": "IV9~3 V11~5 ; _ VIm7~8 ; _ I/III~8 ; IV9~3 V11~5 ; _ VIm7~4 I/III~4"
     },
     {
      "nome": "Final",
@@ -8833,7 +7141,6 @@
    "tom": "E",
    "sustenidos": true,
    "cifraclub": "bruna-olly/vem-espirito-de-deus",
-   "roteiro": "Verso → Refrão → Verso 2 → Interlúdio → Ponte → Refrão (+1 tom) → Passagem → Final",
    "secoes": [
     {
      "nome": "Verso",
@@ -8884,7 +7191,6 @@
    "artista": "Corinhos Evangélicos",
    "tom": "C",
    "cifraclub": "corinhos-evangelicos/maravilhoso-quao-formoso-es",
-   "roteiro": "Parte 1 → Parte 2 → Parte 3 → Parte 4 → Parte 5",
    "secoes": [
     {
      "nome": "Parte 1",
@@ -8893,23 +7199,8 @@
     },
     {
      "nome": "Parte 2",
-     "deixa": "Quão formoso…",
-     "graus": "I~2 V~3 I~3 ; _ IV~2 IIm~3 V~3 ; _ IV~2 V~1 IIIm~2 VIm~3 ; _ IV~3 V~1 I~1 V~3"
-    },
-    {
-     "nome": "Parte 3",
      "deixa": "Maravilhoso é…",
      "graus": "_ I~2 V~3 IV~3 ; _ IIm~2 IV~3 V~3 ; _ IIIm~5 VIm~3 ; _ IV~2 V~3 I~3"
-    },
-    {
-     "nome": "Parte 4",
-     "deixa": "Tua glória…",
-     "graus": "_ IV~2 V~1 IIIm~2 VIm~3 ; _ IV~3 V~1 I~1 V~3"
-    },
-    {
-     "nome": "Parte 5",
-     "deixa": "Maravilhoso é…",
-     "graus": "_ I~2 V~3 IV~3 ; _ IIm~2 IV~3 V~3 ; _ IIIm~5 VIm~3 ; _ IV~2 V~2 I~4"
     }
    ],
    "apelidos": [
@@ -8921,7 +7212,6 @@
    "artista": "Marcos Freire part. Julliany Souza e Léo Brandão",
    "tom": "Em",
    "cifraclub": "marcos-freire/yahweh-se-manifestara-part-julliany-souza-e-leo-brandao",
-   "roteiro": "Refrão → Primeira Parte ×2 → Refrão → Refrão Final → Primeira Parte → Refrão → Refrão Final → Ponte 1 → Parte 1 → Parte 2 ×3 → Parte 3 → Ponte 2 → Refrão Final ×2",
    "secoes": [
     {
      "nome": "Refrão",
@@ -8934,22 +7224,12 @@
      "graus": "_ Im~5 bVII6~3 ; _ bVI~8 ; _ bVII~8"
     },
     {
-     "nome": "Refrão",
+     "nome": "Refrão / Refrão Final",
      "deixa": "Yahweh, Rafah…",
      "graus": "_ bVI~4 bVII~4 ; _ V/VII~3 Im~1 bIII/V~4 ; bVI~4 bVII~4 ; _ bIII/V~3 Im~1 bIII7M~4"
     },
     {
-     "nome": "Refrão Final",
-     "deixa": "Yahweh, Rafah…",
-     "graus": "_ bVI~4 bVII~4 ; _ V/VII~3 Im~1 bIII/V~4 ; bVI~4 bVII~4 ; _ bIII/V~5 Im~3"
-    },
-    {
-     "nome": "Primeira Parte",
-     "deixa": "Sentimos Tua…",
-     "graus": "_ Im~5 bVII6~3 ; _ bVI~8 ; _ bVII~1 bIII/V~2 bIII~1 bVII~4"
-    },
-    {
-     "nome": "Ponte 1",
+     "nome": "Ponte",
      "deixa": "Ele é…",
      "graus": "_ Im~5 bVII6~3 ; _ bVI~8 ; _ Vm~8 ; _ Im~8 ; _ bVII6~5 bVI~3 ; _ V/VII~4 Im~4 ; _ bVII6~8 ; _ bVI~8 ; _ Vm~8"
     },
@@ -8963,22 +7243,17 @@
      "graus": "Im~8 ; bVII6~8 ; bVI~5 Vm~3"
     },
     {
-     "nome": "Parte 3",
-     "deixa": "Se adorarmos…",
-     "graus": "Im~8 ; bVII6~8 ; bVI~8"
-    },
-    {
      "nome": "Ponte 2",
      "deixa": "Yahweh se…",
      "graus": "_ Im~8 ; bVII6~8 ; bVI~8 ; _ Vm~8 ; _ Im~8 ; bVII6~8 ; bVI~8 ; _ Vm~8"
     },
     {
-     "nome": "Ponte 2",
+     "nome": "Ponte 3",
      "deixa": "Yahweh se…",
      "graus": "_ Im~8 ; bVII6/I~8 ; bVI/I~8 ; _ bVI~3 Vm~5"
     },
     {
-     "nome": "Ponte 2",
+     "nome": "Ponte 4",
      "deixa": "Yahweh se…",
      "graus": "_ Im~8 ; bVII6~8 ; _ bVI~8 ; _ IVm~3 bIII~2 bVII~3"
     }
@@ -8992,7 +7267,6 @@
    "artista": "José Jr (Five Music)",
    "tom": "Eb",
    "cifraclub": "jose-augusto-five-music/yeshua",
-   "roteiro": "Primeira Parte → Segunda Parte → Pré-Refrão ×3 → Refrão → Pré-Refrão → Refrão → Ponte ×4 → Refrão → Ponte ×2",
    "secoes": [
     {
      "nome": "Primeira Parte",
@@ -9013,11 +7287,6 @@
      "nome": "Refrão",
      "deixa": "Yeshua…",
      "graus": "_ IV~3 I~5 ; _ VIm~3 V~5 ; _ IV~3 I~5 ; _ VIm~3 V~5"
-    },
-    {
-     "nome": "Pré-Refrão",
-     "deixa": "E eu…",
-     "graus": "_ IV~8 ; _ I~8 ; _ VIm~4 V~4 ; _ IV~8 ; _ I~4 VIm~4 ; _ V~8"
     },
     {
      "nome": "Ponte",
