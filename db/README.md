@@ -41,6 +41,7 @@ Para mudar um repertório ou corrigir uma música, edite o JSON e faça o commit
   - `sustenidos`: força a grafia com sustenidos.
   - `tomPelosAcordes`: o tom foi deduzido pelos acordes.
   - `tab: true` numa seção: mostra o link da tab.
+  - `nota` numa seção: aviso curto que aparece embaixo do nome da seção (ex.: `"só voz e teclado"`).
   - `aConfirmar` e `obs`: versão ainda não confirmada.
   - `semCifra`: ainda não tem mapa de acordes.
 - `apelidos` serve para a busca. Escreva em minúsculas e sem acento.
@@ -66,4 +67,11 @@ Para mudar um repertório ou corrigir uma música, edite o JSON e faça o commit
 
 - `sala`: `Quarta`, `Sexta` ou `Geral`.
 - `tom`: o tom tocado naquele dia. Sem `tom`, a música fica no tom original.
+- `obs` (opcional): dinâmica daquela música naquele dia (ex.: `"começa só teclado, sobe no 2º refrão"`). Aparece em destaque em cima do mapa.
 - A ordem das músicas no arquivo é a ordem no culto.
+
+## Mudanças feitas no próprio app
+
+- **+ Música**, **Emendar** e **Editar** guardam a mudança só no aparelho (o repertório aparece como "editado"). **Desfazer edições** volta ao que está no arquivo.
+- **Novo** cria um repertório no aparelho ("criado aqui"). **Enviar** manda a lista no WhatsApp com um link que abre o mesmo repertório em outro aparelho.
+- Para tornar oficial: em **Editar**, toque em **Copiar para o banco** e cole o bloco em `repertorios.json`.

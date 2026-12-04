@@ -33,6 +33,35 @@ header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px so
 .card i{font-style:normal;font-size:13px;color:var(--mut)}.card i.k{font:700 16px "Archivo Narrow";color:var(--ch);background:var(--chbg);border-radius:6px;padding:0 8px}
 .played{margin-top:18px}.played h3{font:700 15px Archivo;color:var(--mut);margin:0 0 6px}.chips2{display:flex;flex-wrap:wrap;gap:6px}.chips2 button{font-size:14px;min-height:40px}.chips2 b{color:var(--ch)}
 .x.rp{color:var(--mut);margin:0 6px;font-size:calc(20px*var(--fs))}
+.capo{display:inline-block;margin-left:6px;font:700 13px/1.15 Archivo;color:var(--acc);vertical-align:middle}.capo small{font-weight:400;color:var(--mut)}
+.fb{font-size:14px;min-height:40px;color:var(--mut);align-self:center}
+.dyn{background:var(--chbg);border-left:4px solid var(--ch);border-radius:8px;padding:8px 12px;margin:0 0 14px;font-size:calc(16px*var(--fs))}
+.nota{color:var(--acc);font:600 calc(14px*var(--fs)) Archivo;margin:-2px 0 6px}
+.sec.now{border-color:var(--ch);box-shadow:0 0 0 3px var(--ch)}
+.emenda{margin-top:18px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--card)}.emenda summary{cursor:pointer;font:700 15px Archivo;min-height:32px}.emenda summary span{color:var(--mut);font-weight:400}.emenda .chips2{margin-top:8px}
+.sub{flex-wrap:wrap;align-items:center}.sub .nc{display:flex;gap:6px;flex-wrap:wrap}.sub>button{min-height:44px}
+#addB{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+.ctl button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+dialog{border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);padding:18px;width:min(640px,94vw);max-height:88vh;overflow:auto}
+dialog::backdrop{background:#0008}
+dialog h3{margin:0 40px 10px 0;font:800 20px/1.2 Archivo}
+dialog .x0{position:absolute;top:10px;right:10px;font-size:22px}
+dialog .lb{display:block;margin-top:12px;font:600 14px Archivo;color:var(--mut)}dialog .lb .inp{margin-top:4px;color:var(--ink)}
+dialog textarea.inp{font:16px/1.4 Archivo;resize:vertical}
+dialog .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+dialog .go,.go{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+dialog .chips2 button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.danger{color:#c62828;border-color:#c62828}
+.srch{display:flex;gap:8px}.srch button.on{background:#c62828;color:#fff}
+.plist{display:flex;flex-direction:column;gap:6px;margin-top:10px}.plist button{display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:8px 12px;font-weight:400}.plist b{font:700 17px Archivo}.plist small{color:var(--mut)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ed{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-direction:column;gap:8px}.ed li{border:1px solid var(--line);border-radius:12px;padding:8px 10px;background:var(--bg)}
+.ed .et{display:flex;align-items:center;gap:8px}.ed .et b{flex:1}.ed .et span{display:flex;gap:4px}.ed .et button{min-height:38px;min-width:38px;padding:0 8px}
+.ed .ef{display:grid;grid-template-columns:150px 1fr;gap:6px;margin-top:6px}.ed .ef .inp{min-height:40px;font-size:15px;padding:4px 8px}.ed .ef .wide{grid-column:1/-1}
+body.culto .grid{grid-template-columns:1fr}
+body.culto #tabs,body.culto .sub .nc,body.culto .riff,body.culto .foot,body.culto .played,body.culto .meta,body.culto .fb,body.culto .road,body.culto #tDn,body.culto #tUp,body.culto #fDn,body.culto #fUp,body.culto #capoB{display:none}
+body.culto .emenda .meta{display:block}
+body.culto .top h1::after{content:" · culto";color:var(--ch);font-weight:600}
 
 .top h1 span{font-weight:400;color:var(--mut)}
 .ctl{display:flex;gap:6px;flex-wrap:wrap}
@@ -94,6 +123,9 @@ nav.pg button{pointer-events:auto;min-height:52px;font-size:17px;max-width:46%;o
 @media(max-width:600px){.c{font-size:calc(22px*var(--fs))}.top h1{font-size:17px}}
 @media(prefers-reduced-motion:no-preference){main.in{animation:f .25s ease-out}@keyframes f{from{opacity:0;transform:translateY(6px)}}}
 </style>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
 </head>
 <body>
 <header>
@@ -106,6 +138,8 @@ nav.pg button{pointer-events:auto;min-height:52px;font-size:17px;max-width:46%;o
       <button id="tUp" aria-label="Meio tom acima">+½</button>
       <button id="fDn" aria-label="Diminuir fonte">A−</button>
       <button id="fUp" aria-label="Aumentar fonte">A+</button>
+      <button id="capoB" aria-label="Capotraste">Capo</button>
+      <button id="culto" aria-label="Modo Culto">Modo Culto</button>
     </div>
   </div>
   <div class="sub" id="sub"></div>
@@ -136,14 +170,18 @@ const GL={Quarta:"Sala de Quarta",Sexta:"Sala de Sexta",Geral:"Sala de Oração 
 function load(M,Rp){
  for(const [id,x] of Object.entries(M.musicas)){const tom=x.tom||"",mi=/m$/.test(tom);
   BANK[id]={t:x.titulo,n:x.nomeOficial,a:x.artista,o:tom?tom.replace(/m$/,""):null,mi:mi?1:0,od:x.tomPelosAcordes,sp:x.sustenidos,u:x.cifraclub,road:x.roteiro,
-   s:x.secoes?x.secoes.map(c=>[c.nome,c.deixa||"",c.graus.replace(/\s*;\s*/g,";").replace(/\s*\|\s*/g,"|"),c.repete]):null,
+   s:x.secoes?x.secoes.map(c=>[c.nome,c.deixa||"",c.graus.replace(/\s*;\s*/g,";").replace(/\s*\|\s*/g,"|"),c.repete,c.nota||""]):null,
    tb:(x.secoes||[]).filter(c=>c.tab).map(c=>c.nome),nc:x.semCifra,p:x.aConfirmar,pn:x.obs,al:x.apelidos||[]}}
  SETS=Rp.repertorios.slice().sort((a,b)=>b.data.localeCompare(a.data)).map(r=>{const[y,mo,da]=r.data.split("-");
-  return{id:r.id,g:r.sala,d:da+"/"+mo+"/"+y.slice(2),S:r.musicas.filter(i=>BANK[i.musica]).map(i=>({b:i.musica,k:i.tom||null,g:i.bloco||""}))}});
- SETS.forEach((L,li)=>L.S.forEach((x,i)=>(PLAYED[x.b]=PLAYED[x.b]||[]).push({li,i,k:x.k})));
+  return{id:r.id,g:r.sala,iso:r.data,d:da+"/"+mo+"/"+y.slice(2),S:r.musicas.filter(i=>BANK[i.musica]).map(i=>({b:i.musica,k:i.tom||null,g:i.bloco||"",o:i.obs||""}))}});
+ // edições feitas no aparelho (músicas puxadas na hora) e repertórios criados no app
+ SETS.forEach(L=>{L.S0=L.S.map(x=>({...x}));try{const ov=localStorage.getItem("ss-ov-"+L.id);if(ov){L.S=JSON.parse(ov).filter(x=>BANK[x.b]);L.ov=1}}catch(e){}});
+ try{JSON.parse(localStorage.getItem("ss-sets")||"[]").forEach(L=>{L.S=L.S.filter(x=>BANK[x.b]);L.loc=1;SETS.push(L)})}catch(e){}
+ reindex();
  ORDER=Object.keys(BANK).sort((a,b)=>BANK[a].t.localeCompare(BANK[b].t,"pt"))}
-let view="set",li=0,cur=0,bid=null,q="",bl=[],off=0,fs=1,mode=0;
-try{off=+localStorage.getItem("ss-off")||0;fs=+localStorage.getItem("ss-fs")||1;mode=+localStorage.getItem("ss-mode")||0}catch(e){}
+function reindex(){SETS.sort((a,b)=>b.iso.localeCompare(a.iso)||(b.loc?1:0)-(a.loc?1:0));PLAYED={};SETS.forEach((L,li)=>L.S.forEach((x,i)=>(PLAYED[x.b]=PLAYED[x.b]||[]).push({li,i,k:x.k})))}
+let view="set",li=0,cur=0,secI=-1,capo=0,bid=null,q="",bl=[],off=0,fs=1,mode=0;
+try{off=+localStorage.getItem("ss-off")||0;capo=+localStorage.getItem("ss-capo")||0;fs=+localStorage.getItem("ss-fs")||1;mode=+localStorage.getItem("ss-mode")||0}catch(e){}
 const m=document.getElementById("m"),set=document.getElementById("set"),sub=document.getElementById("sub");
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const sharpOf=(s,d)=>s.sp?true:[7,2,9,4,11,6,1].includes(md(I[s.o]+d+(s.mi?3:0)));
@@ -151,7 +189,7 @@ const sharpOf=(s,d)=>s.sp?true:[7,2,9,4,11,6,1].includes(md(I[s.o]+d+(s.mi?3:0))
 function shOf(s,key){if(!key||!s.o)return 0;const r=key.match(/^([A-G][#b]?)/);if(!r||I[r[1]]==null)return 0;let d=md(I[r[1]]-I[s.o]);if(d>6)d-=12;return d}
 const kn=(s,d)=>s.o?tn(s.o,d,sharpOf(s,d))+(s.mi?"m":""):"–";
 // música em foco (repertório ou banco)
-function CS(){if(view=="bank"||view=="song"){return{s:BANK[bid],sh:0,key:null}}const L=SETS[li],x=L.S[cur],s=BANK[x.b];return{s,sh:shOf(s,x.k),key:x.k,g:x.g}}
+function CS(){if(view=="bank"||view=="song"){return{s:BANK[bid],sh:0,key:null}}const L=SETS[li],x=L.S[cur],s=BANK[x.b];return{s,sh:shOf(s,x.k),key:x.k,g:x.g,o:x.o}}
 // grau simples para o dia a dia: só o número (b7, #4 quando é emprestado), sem baixo nem qualidade
 const NUM={I:1,II:2,III:3,IV:4,V:5,VI:6,VII:7};
 const simple=w=>{const r=w.match(/^(b|#)?(VII|VI|V|IV|III|II|I)/);return r?(r[1]||"")+NUM[r[2]]:w};
@@ -165,18 +203,20 @@ const dedup=ws=>mode==1?ws.filter((w,i)=>!(isCh(w)&&i>0&&isCh(ws[i-1])&&simple(w
 function line(l,d,s,sh){if(/~\d/.test(l))l=bars(l);
  return '<div class="ln">'+l.split("|").map(b=>'<span class="bar">'+dedup(b.trim().split(/\s+/)).map(w=>isCh(w)?chip(w,s,d,sh):w=="%"?'<span class="x rp" title="repete o acorde anterior">%</span>':'<span class="x">'+esc(w)+'</span>').join("")+'</span>').join("")+'</div>'}
 const pname=L=>L.g+" "+L.d.slice(0,5);
-function song(s,base){
- const d=base+off,sh=s.o?sharpOf(s,d):false,key=kn(s,d);
+function song(s,base,it){
+ const d0=base+off,key=kn(s,d0),cp=mode!=1&&s.o?capo:0,d=d0-cp,sh=s.o?sharpOf(s,d):false;
  const pend=s.p?'<span class="pill warn" title="'+esc(s.pn||"Versão ainda não confirmada")+'">a confirmar</span>':'';
- let h='<div class="head"><div style="flex:1 1 300px"><h2>'+esc(s.t)+' '+pend+'</h2><div class="meta">'+esc([s.n?"“"+s.n+"”":"",s.a].filter(Boolean).join(" · "))+(s.o?' · original em '+s.o+(s.mi?"m":"")+(s.od?' (pelos acordes)':''):'')+'</div></div>'+(s.o?'<div class="tom">Tom <b>'+key+'</b></div>':'')+'</div>';
+ let h='<div class="head"><div style="flex:1 1 300px"><h2>'+esc(s.t)+' '+pend+'</h2><div class="meta">'+esc([s.n?"“"+s.n+"”":"",s.a].filter(Boolean).join(" · "))+(s.o?' · original em '+s.o+(s.mi?"m":"")+(s.od?' (pelos acordes)':''):'')+'</div></div>'+(s.o?'<div class="tom">Tom <b>'+key+'</b>'+(cp?'<span class="capo">capo '+cp+'<br><small>formas de '+kn(s,d)+'</small></span>':'')+'</div>':'')+'<button class="fb" id="fbBtn" title="Avisar erro nesta música">Algo errado?</button></div>';
+ if(it&&it.o)h+='<p class="dyn"><b>Dinâmica:</b> '+esc(it.o)+'</p>';
  if(s.pn)h+='<p class="note warnt">'+esc(s.pn)+'</p>';
  if(!s.s){h+='<p class="note">Ainda não tenho o mapa de acordes desta música.</p><div class="foot">'+(s.u?'<a href="https://www.cifraclub.com.br/'+s.u+'/" target="_blank" rel="noopener">Abrir no Cifra Club ↗</a>':'<a href="https://www.cifraclub.com.br/?q='+encodeURIComponent(s.n||s.t)+'" target="_blank" rel="noopener">Procurar no Cifra Club ↗</a>')+'<a href="https://www.youtube.com/results?search_query='+encodeURIComponent((s.n||s.t)+" "+(s.a||""))+'" target="_blank" rel="noopener">Procurar no YouTube ↗</a></div>'}
  else{
  h+=(s.road?'<p class="road"><strong>Roteiro:</strong> '+esc(s.road)+'</p>':'')+'<div class="grid">'+
- s.s.map(([lb,cue,ls,x])=>'<section class="sec"><h3>'+esc(lb)+(cue?' <i>'+esc(cue)+'</i>':'')+(x?'<em>'+x+'</em>':'')+((s.tb||[]).includes(lb)?'<a class="tb" href="https://www.cifraclub.com.br/'+s.u+'/" target="_blank" rel="noopener" title="Tab no tom original ('+s.o+')">TAB ↗</a>':'')+'</h3>'+
+ s.s.map(([lb,cue,ls,x,nt])=>'<section class="sec"><h3>'+esc(lb)+(cue?' <i>'+esc(cue)+'</i>':'')+(x?'<em>'+x+'</em>':'')+((s.tb||[]).includes(lb)?'<a class="tb" href="https://www.cifraclub.com.br/'+s.u+'/" target="_blank" rel="noopener" title="Tab no tom original ('+s.o+')">TAB ↗</a>':'')+'</h3>'+(nt?'<div class="nota">'+esc(nt)+'</div>':'')+
    (/→/.test(ls)?'<div class="note" style="margin:0">'+esc(ls.replace(/(\S+)$/,w=>isCh(w)&&mode!=1?fromDeg(w,s.o,d,sh):w))+'</div>':ls.split(";").map(l=>line(l,d,s,sh)).join(""))+'</section>').join("")+'</div>'+
  '<div class="riff"><h3>Meus riffs e anotações <span>Escreva ou cole a sua tab aqui; fica salvo neste aparelho.'+(s.tb&&s.tb.length?' A tab do Cifra Club está no tom original ('+s.o+(s.mi?'m':'')+').':'')+'</span><button id="cp">Copiar</button></h3><textarea id="nt" spellcheck="false" autocapitalize="off" autocorrect="off" placeholder="e|----------------|&#10;B|----------------|&#10;G|----------------|&#10;D|----------------|&#10;A|----------------|&#10;E|----------------|"></textarea></div>'+
  '<div class="foot"><a href="https://www.cifraclub.com.br/'+s.u+'/#key='+md(I[s.o]+d-9)+'" target="_blank" rel="noopener">Abrir cifra completa com letra no Cifra Club ('+esc(key)+') ↗</a></div>'}
+ if(s.o)h+=emenda(s,d0);
  const pl=PLAYED[idOf(s)]||[];
  if(pl.length)h+='<div class="played"><h3>Tocada em</h3><div class="chips2">'+pl.map(p=>'<button data-li="'+p.li+'" data-i="'+p.i+'">'+esc(pname(SETS[p.li]))+(p.k?' · <b>'+esc(p.k)+'</b>':'')+'</button>').join("")+'</div></div>';
  if(off)h+='<p class="note">Transposição extra ativa: '+(off>0?"+":"")+off*0.5+' tom. <button id="rst">Zerar</button></p>';
@@ -188,20 +228,26 @@ function after(s){
  document.getElementById("cp").onclick=async e=>{try{await navigator.clipboard.writeText(nt.value);e.target.textContent="Copiado"}catch(_){nt.select()}}}
  const r=document.getElementById("rst");if(r)r.onclick=()=>{off=0;save();render()};
  m.querySelectorAll(".played button").forEach(b=>b.onclick=()=>{view="set";li=+b.dataset.li;cur=+b.dataset.i;render();scrollTo(0,0)});
+ const fb=document.getElementById("fbBtn");if(fb)fb.onclick=()=>fbDlg(s);
+ m.querySelectorAll(".emenda button").forEach(b=>b.onclick=()=>emendar(b.dataset.b,b.dataset.k));
+ secI=-1;
  m.classList.remove("in");void m.offsetWidth;m.classList.add("in")}
 function tabs(){document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.v==(view=="song"?"bank":view)))}
 function render(){
- document.documentElement.style.setProperty("--fs",fs);
- document.getElementById("mode").textContent=MODES[mode];tabs();
+ document.documentElement.style.setProperty("--fs",fs*(culto?1.35:1));
+ document.getElementById("mode").textContent=MODES[mode];tabs();updCtl();
  const p=document.getElementById("prev"),n=document.getElementById("next");
  if(view=="set"){
-  const L=SETS[li],S=L.S;if(cur>=S.length)cur=0;const{s,sh}=CS();
-  sub.innerHTML='<select id="pick" class="inp sel" aria-label="Escolher repertório">'+SETS.map((x,i)=>'<option value="'+i+'"'+(i==li?" selected":"")+'>'+esc(x.d+" · "+GL[x.g])+'</option>').join("")+'</select>';
+  const L=SETS[li],S=L.S;if(cur>=S.length)cur=0;
+  sub.innerHTML='<select id="pick" class="inp sel" aria-label="Escolher repertório">'+SETS.map((x,i)=>'<option value="'+i+'"'+(i==li?" selected":"")+'>'+esc(x.d+" · "+(GL[x.g]||x.g)+(x.loc?" · criado aqui":x.ov?" · editado":""))+'</option>').join("")+'</select>'+
+   '<button id="addB" title="Puxar uma música agora">+ Música</button><span class="nc"><button id="edB">Editar</button><button id="newB">Novo</button><button id="shB">Enviar</button><button id="cfB">Como foi?</button></span>';
   document.getElementById("pick").onchange=e=>{li=+e.target.value;cur=0;render();scrollTo(0,0)};
+  bindSetBar();
   let lg="";set.innerHTML=S.map((x,i)=>{let h="";if(x.g&&x.g!=lg){h+='<span class="grp">'+esc(x.g)+'</span>';lg=x.g}
    return h+'<button role="tab" aria-selected="'+(i==cur)+'" class="'+(i==cur?"on":"")+'" data-i="'+i+'">'+(i+1)+'. '+esc(BANK[x.b].t)+(x.k?' <small>'+esc(x.k)+'</small>':'')+'</button>'}).join("");
-  set.hidden=false;
-  m.innerHTML=song(s,sh);after(s);
+  if(!S.length){set.innerHTML="";set.hidden=true;document.querySelector("nav.pg").hidden=true;m.innerHTML='<p class="note">Repertório vazio. Toque em “+ Música” para puxar a primeira.</p>';hs("#r/"+L.id+"/1");return}
+  const{s,sh}=CS();set.hidden=false;
+  m.innerHTML=song(s,sh,S[cur]);after(s);
   p.textContent=cur>0?"‹ "+BANK[S[cur-1].b].t:"‹";p.disabled=cur==0;
   n.textContent=cur<S.length-1?BANK[S[cur+1].b].t+" ›":"Fim";n.disabled=cur==S.length-1;
   document.querySelector("nav.pg").hidden=false;
@@ -243,16 +289,147 @@ document.getElementById("tUp").onclick=()=>{off++;save();render()};
 document.getElementById("tDn").onclick=()=>{off--;save();render()};
 document.getElementById("fUp").onclick=()=>{fs=Math.min(1.8,+(fs+0.1).toFixed(1));save();render()};
 document.getElementById("fDn").onclick=()=>{fs=Math.max(0.7,+(fs-0.1).toFixed(1));save();render()};
-addEventListener("keydown",e=>{if(kOn||e.target.closest("textarea,input,select"))return;if(e.key=="ArrowRight")go(cur+1);if(e.key=="ArrowLeft")go(cur-1)});
+// teclado e pedal Bluetooth (AirTurn, PageFlip etc. mandam setas ou Page Up/Down)
+addEventListener("keydown",e=>{if(kOn||e.target.closest("textarea,input,select")||dlg.open)return;const k=e.key;
+ if(k=="ArrowRight"){e.preventDefault();go(cur+1)}else if(k=="ArrowLeft"){e.preventDefault();go(cur-1)}
+ else if(k=="PageDown"||k=="ArrowDown"||k==" "){e.preventDefault();step(1)}else if(k=="PageUp"||k=="ArrowUp"){e.preventDefault();step(-1)}});
 let sx=0,sy=0;
 addEventListener("touchstart",e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
-addEventListener("touchend",e=>{if(kOn||view=="bank"||e.target.closest("textarea,input,select,.set"))return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>80&&Math.abs(dx)>Math.abs(dy)*1.5)go(cur+(dx<0?1:-1))},{passive:true});
+addEventListener("touchend",e=>{if(kOn||view=="bank"||dlg.open||e.target.closest("textarea,input,select,.set,dialog"))return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>80&&Math.abs(dx)>Math.abs(dy)*1.5)go(cur+(dx<0?1:-1))},{passive:true});
 const fromHash=()=>{const h=decodeURIComponent(location.hash);let r;
  if(r=h.match(/^#r\/([\w-]+)\/(\d+)$/)){const i=SETS.findIndex(x=>x.id==r[1]);if(i>=0){view="set";li=i;cur=Math.max(0,+r[2]-1)}}
  else if(r=h.match(/^#(quarta|sexta)-(\d+)$/)){const i=SETS.findIndex(x=>x.g.toLowerCase()==r[1]);if(i>=0){view="set";li=i;cur=Math.max(0,+r[2]-1)}}
  else if(r=h.match(/^#m\/([\w-]+)$/)){if(BANK[r[1]]){view="song";bid=r[1]}}
- else if(r=h.match(/^#banco(?:\?q=(.*))?$/)){view="bank";q=r[1]||""}};
+ else if(r=h.match(/^#banco(?:\?q=(.*))?$/)){view="bank";q=r[1]||""}
+ else if(r=location.hash.match(/^#s=([\w-]+)$/)){const i=importSet(r[1]);if(i>=0){view="set";li=i;cur=0}}};
 addEventListener("hashchange",()=>{fromHash();if(kOn)toggleK(false,true);render()});
+
+// ---------- Culto: pedal, emenda, ajustes ao vivo, editor de repertório, capo, PWA ----------
+const SITE="https://jhonstrider.github.io/study-musics/";
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+const dlg=document.createElement("dialog");dlg.id="dlg";document.body.appendChild(dlg);
+dlg.addEventListener("click",e=>{if(e.target===dlg)closeDlg()});
+function closeDlg(){if(dlg.close)dlg.close();else dlg.removeAttribute("open")}
+function openDlg(h,bind){dlg.innerHTML='<button type="button" class="x0" aria-label="Fechar">×</button>'+h;dlg.querySelector(".x0").onclick=closeDlg;
+ if(!dlg.hasAttribute("open")){if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}bind&&bind(dlg)}
+const wa=t=>window.open("https://wa.me/?text="+encodeURIComponent(t),"_blank","noopener");
+const dOf=iso=>iso.slice(8,10)+"/"+iso.slice(5,7)+"/"+iso.slice(2,4);
+const salaN=g=>GL[g]||g;
+const okey=t=>t.o?t.o+(t.mi?"m":""):"";
+const KEYS=NF.map(n=>n=="Gb"?"F#":n);
+
+// pedal / setas para baixo: passa de seção em seção; depois da última, vai para a próxima música
+function step(dir){const ss=[...m.querySelectorAll(".sec")];
+ if(!ss.length){go(cur+dir);return}
+ const n=secI+dir;
+ if(n>=ss.length){if(view=="set"&&cur<SETS[li].S.length-1||view=="song")go(cur+1);return}
+ if(n<0){if(secI<0)go(cur-1);else{secI=-1;ss.forEach(x=>x.classList.remove("now"));scrollTo({top:0,behavior:"smooth"})}return}
+ secI=n;ss.forEach((x,i)=>x.classList.toggle("now",i==n));if(ss[n].scrollIntoView)ss[n].scrollIntoView({block:"center",behavior:"smooth"})}
+
+// músicas que emendam no tom atual (mesmo tom ou relativo), as mais tocadas primeiro
+const kIdx=k=>{const r=(k||"").match(/^([A-G][#b]?)(m?)/);return r&&I[r[1]]!=null?{i:I[r[1]],mi:r[2]?1:0}:null};
+function emenda(s,d0){const kk=md(I[s.o]+d0),me=idOf(s),here=new Set(view=="set"?SETS[li].S.map(x=>x.b):[]);
+ const fit=(i,mi)=>mi==s.mi?i==kk:mi?i==md(kk-3):i==md(kk+3);
+ const R=[];
+ for(const id of ORDER){if(id==me||here.has(id))continue;const t=BANK[id];if(!t.o||!t.s)continue;let k=null;
+  if(fit(I[t.o],t.mi))k=okey(t);else{const p=(PLAYED[id]||[]).find(p=>{const x=kIdx(p.k);return x&&x.mi==t.mi&&fit(x.i,x.mi)});if(p)k=p.k}
+  if(k)R.push({id,k,n:(PLAYED[id]||[]).length})}
+ if(!R.length)return"";
+ R.sort((a,b)=>b.n-a.n||BANK[a.id].t.localeCompare(BANK[b.id].t,"pt"));
+ return '<details class="emenda"><summary>Emendar: músicas que cabem em <b>'+esc(kn(s,d0))+'</b> <span>('+R.length+')</span></summary><div class="chips2">'+
+  R.slice(0,10).map(x=>'<button data-b="'+x.id+'" data-k="'+esc(x.k)+'">'+esc(BANK[x.id].t)+' · <b>'+esc(x.k)+'</b></button>').join("")+'</div>'+
+  '<p class="meta">'+(view=="set"?'Toque para colocar logo depois desta música.':'Toque para abrir.')+'</p></details>'}
+function emendar(b,k){if(view!="set"){bid=b;view="song";render();scrollTo(0,0);return}addToSet(b,k)}
+
+// guardar mudanças feitas no aparelho
+function saveSet(L){try{if(L.loc)localStorage.setItem("ss-sets",JSON.stringify(SETS.filter(x=>x.loc).map(x=>({id:x.id,g:x.g,iso:x.iso,d:x.d,S:x.S}))));
+ else{localStorage.setItem("ss-ov-"+L.id,JSON.stringify(L.S));L.ov=1}}catch(e){}}
+function addToSet(b,k){const L=SETS[li],t=BANK[b],at=L.S.length?cur+1:0;if(k==okey(t))k=null;
+ L.S.splice(at,0,{b,k,g:L.S[cur]?.g||"",o:""});saveSet(L);reindex();li=SETS.indexOf(L);cur=at;closeDlg();render();scrollTo(0,0)}
+
+// puxar música: busca por texto ou voz, depois escolhe o tom
+function picker(cb){openDlg('<h3>Puxar música</h3><div class="srch"><input id="pq" class="inp" type="search" placeholder="Nome, trecho ou cantor…" autocomplete="off" autocorrect="off" spellcheck="false">'+(SR?'<button type="button" id="mic" title="Falar o nome da música">🎤</button>':'')+'</div><div id="pl" class="plist"></div>',d=>{
+ const pq=d.querySelector("#pq"),pl=d.querySelector("#pl");
+ const draw=()=>{const t=nrm(pq.value).trim().split(/\s+/).filter(Boolean);
+  const r=ORDER.filter(k=>{const s=BANK[k],h=nrm([s.t,s.n,s.a,(s.al||[]).join(" ")].join(" "));return t.every(w=>h.includes(w))}).slice(0,40);
+  pl.innerHTML=r.map(k=>{const s=BANK[k];return '<button type="button" data-b="'+k+'"><b>'+esc(s.t)+'</b><small>'+esc([s.a,okey(s)].filter(Boolean).join(" · "))+'</small></button>'}).join("")||'<p class="meta">Nada encontrado.</p>';
+  pl.querySelectorAll("button").forEach(b=>b.onclick=()=>keyPick(b.dataset.b,cb))};
+ pq.oninput=draw;draw();setTimeout(()=>pq.focus(),60);
+ const mic=d.querySelector("#mic");if(mic)mic.onclick=()=>{try{const r=new SR();r.lang="pt-BR";r.interimResults=false;mic.classList.add("on");
+  r.onresult=e=>{pq.value=e.results[0][0].transcript;draw()};r.onend=()=>mic.classList.remove("on");r.onerror=()=>mic.classList.remove("on");r.start()}catch(e){mic.classList.remove("on")}}})}
+function keyPick(b,cb){const t=BANK[b];if(!t.o){closeDlg();cb(b,null);return}
+ const ok=okey(t),cand=[[ok,"Original"]];
+ if(view=="set"&&SETS[li].S[cur]){const c=CS();if(c.s.o){const ci=md(I[c.s.o]+c.sh+off),ki=c.s.mi==t.mi?ci:t.mi?md(ci-3):md(ci+3),ck=tn("C",ki,false)+(t.mi?"m":"");if(ck!=ok)cand.push([ck,"No tom da atual"])}}
+ openDlg('<h3>'+esc(t.t)+'</h3><p class="meta">Em qual tom?</p><div class="chips2 kp">'+cand.map(([k,l])=>'<button type="button" data-k="'+k+'">'+l+': <b>'+k+'</b></button>').join("")+'</div>'+
+  '<label class="lb">Outro tom<select id="ko" class="inp"><option value="">—</option>'+KEYS.map(n=>n+(t.mi?"m":"")).map(k=>'<option>'+k+'</option>').join("")+'</select></label>',d=>{
+  const pick=k=>{closeDlg();cb(b,k==ok?null:k)};
+  d.querySelectorAll(".kp button").forEach(x=>x.onclick=()=>pick(x.dataset.k));
+  d.querySelector("#ko").onchange=e=>{if(e.target.value)pick(e.target.value)}})}
+
+// "Algo errado?" — manda o aviso pronto no WhatsApp do ministério
+function fbDlg(s){const id=idOf(s),tipos=["Acorde errado","Tom errado","Outra versão","Falta parte","Outro"];
+ openDlg('<h3>Algo errado em “'+esc(s.t)+'”?</h3><div class="chips2 tp">'+tipos.map((t,i)=>'<button type="button" data-t="'+t+'"'+(i?'':' class="on"')+'>'+t+'</button>').join("")+'</div>'+
+ (s.s?'<label class="lb">Onde<select id="fbS" class="inp"><option value="">Música toda</option>'+s.s.map(x=>'<option>'+esc(x[0])+'</option>').join("")+'</select></label>':'')+
+ '<label class="lb">O que está errado<textarea id="fbT" class="inp" rows="3" placeholder="Ex.: no refrão o 3º compasso é 6, não 4"></textarea></label><div class="acts"><button type="button" class="go" id="fbGo">Enviar no WhatsApp</button></div>',d=>{
+  d.querySelectorAll(".tp button").forEach(b=>b.onclick=()=>d.querySelectorAll(".tp button").forEach(x=>x.classList.toggle("on",x==b)));
+  d.querySelector("#fbGo").onclick=()=>{const t=d.querySelector(".tp .on").dataset.t,se=d.querySelector("#fbS")?.value,tx=d.querySelector("#fbT").value.trim(),base=view=="set"?CS().sh:0;
+   wa("⚠️ "+t+": "+s.t+(se?" ("+se+")":"")+(s.o?"\nTom: "+kn(s,base+off):"")+(tx?"\n"+tx:"")+"\n"+SITE+"#m/"+id);closeDlg()}})}
+
+// "Como foi?" — retorno rápido depois do culto
+function comoFoi(){const L=SETS[li];let nota=0;
+ openDlg('<h3>Como foi? '+esc(L.d+" · "+salaN(L.g))+'</h3><p class="meta">Nota do louvor</p><div class="chips2 sc">'+[1,2,3,4,5].map(n=>'<button type="button" data-n="'+n+'">'+n+'</button>').join("")+'</div>'+
+ '<label class="lb">O que funcionou<textarea id="cfA" class="inp" rows="2"></textarea></label><label class="lb">O que ajustar na próxima<textarea id="cfB2" class="inp" rows="2"></textarea></label><div class="acts"><button type="button" class="go" id="cfGo">Enviar no WhatsApp</button></div>',d=>{
+  d.querySelectorAll(".sc button").forEach(b=>b.onclick=()=>{nota=+b.dataset.n;d.querySelectorAll(".sc button").forEach(x=>x.classList.toggle("on",+x.dataset.n<=nota))});
+  d.querySelector("#cfGo").onclick=()=>{const a=d.querySelector("#cfA").value.trim(),b=d.querySelector("#cfB2").value.trim();
+   wa("📋 Como foi: "+salaN(L.g)+" "+L.d+(nota?"\nNota: "+nota+"/5":"")+(a?"\n✅ "+a:"")+(b?"\n🔧 "+b:""));closeDlg()}})}
+
+// repertório compartilhável por link (#s=...)
+const b64e=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+const b64d=c=>JSON.parse(decodeURIComponent(escape(atob(c.replace(/-/g,"+").replace(/_/g,"/")))));
+const encSet=L=>b64e({g:L.g,d:L.iso,S:L.S.map(x=>[x.b,x.k||"",x.g||"",x.o||""])});
+function importSet(code){try{const o=b64d(code);if(!o||!/^\d{4}-\d\d-\d\d$/.test(o.d)||!Array.isArray(o.S))return -1;
+ const S=o.S.filter(x=>BANK[x[0]]).map(x=>({b:x[0],k:x[1]||null,g:x[2]||"",o:x[3]||""}));
+ const same=SETS.findIndex(L=>L.loc&&L.iso==o.d&&L.g==o.g&&JSON.stringify(L.S)==JSON.stringify(S));if(same>=0)return same;
+ const L={id:"local-"+Date.now().toString(36),g:o.g,iso:o.d,d:dOf(o.d),S,loc:1};SETS.push(L);saveSet(L);reindex();return SETS.indexOf(L)}catch(e){return -1}}
+function enviar(){const L=SETS[li];let lg=null,t="🎵 Repertório "+salaN(L.g)+" · "+L.d+"\n";
+ L.S.forEach((x,i)=>{const s=BANK[x.b];if(x.g&&x.g!=lg){t+="\n*"+x.g+"*\n";lg=x.g}t+=(i+1)+". "+s.t+((x.k||okey(s))?" ("+(x.k||okey(s))+")":"")+(x.o?" · "+x.o:"")+"\n"});
+ t+="\n"+SITE+(L.loc||L.ov?"#s="+encSet(L):"#r/"+L.id+"/1");wa(t)}
+function repJSON(L){return{id:L.loc?L.iso+"-"+String(L.g).toLowerCase():L.id,sala:L.g,data:L.iso,musicas:L.S.map(x=>{const o={musica:x.b};if(x.k)o.tom=x.k;if(x.g)o.bloco=x.g;if(x.o)o.obs=x.o;return o})}}
+
+// criar e editar repertório no próprio app
+function novo(){const td=new Date(),iso=new Date(td-td.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+ openDlg('<h3>Novo repertório</h3><div class="row2"><label class="lb">Data<input type="date" id="nD" class="inp" value="'+iso+'"></label><label class="lb">Sala<select id="nG" class="inp">'+Object.keys(GL).map(g=>'<option value="'+g+'">'+GL[g]+'</option>').join("")+'</select></label></div><p class="meta">Fica salvo neste aparelho. Depois use “Enviar” para mandar ao grupo com o link.</p><div class="acts"><button type="button" class="go" id="nGo">Criar e puxar a primeira música</button></div>',d=>{
+  d.querySelector("#nGo").onclick=()=>{const v=d.querySelector("#nD").value||iso,L={id:"local-"+Date.now().toString(36),g:d.querySelector("#nG").value,iso:v,d:dOf(v),S:[],loc:1};
+   SETS.push(L);saveSet(L);reindex();li=SETS.indexOf(L);cur=0;view="set";render();picker(addToSet)}})}
+function editor(){const L=SETS[li],W=L.S.map(x=>({...x}));let delArm=false;
+ const draw=()=>openDlg('<h3>Editar repertório</h3>'+(L.loc?'<div class="row2"><label class="lb">Data<input type="date" id="eD" class="inp" value="'+L.iso+'"></label><label class="lb">Sala<select id="eG" class="inp">'+Object.keys(GL).map(g=>'<option value="'+g+'"'+(g==L.g?' selected':'')+'>'+GL[g]+'</option>').join("")+'</select></label></div>':'<p class="meta">'+esc(L.d+" · "+salaN(L.g))+'. As mudanças ficam neste aparelho; use “Enviar” para mandar ao grupo.</p>')+
+  '<ol class="ed">'+W.map((x,i)=>{const t=BANK[x.b];return '<li data-i="'+i+'"><div class="et"><b>'+esc(t.t)+'</b><span><button type="button" data-a="up"'+(i?'':' disabled')+' aria-label="Subir">↑</button><button type="button" data-a="dn"'+(i<W.length-1?'':' disabled')+' aria-label="Descer">↓</button><button type="button" data-a="rm" aria-label="Tirar">×</button></span></div>'+
+   '<div class="ef"><select data-f="k" class="inp" title="Tom">'+["",...KEYS.flatMap(n=>[n,n+"m"])].map(k=>'<option value="'+k+'"'+(k==(x.k||"")?' selected':'')+'>'+(k||"Original"+(t.o?" ("+okey(t)+")":""))+'</option>').join("")+'</select>'+
+   '<input data-f="g" class="inp" placeholder="Bloco" value="'+esc(x.g||"")+'"><input data-f="o" class="inp wide" placeholder="Dinâmica (ex.: só teclado no início, sobe no 2º refrão)" value="'+esc(x.o||"")+'"></div></li>'}).join("")+'</ol>'+
+  '<div class="acts"><button type="button" id="eAdd">+ Música</button><button type="button" class="go" id="eSv">Salvar</button>'+(L.ov?'<button type="button" id="eUn">Desfazer edições</button>':'')+(L.loc?'<button type="button" id="eDel" class="danger">Apagar</button>':'')+'<button type="button" id="eCp">Copiar para o banco</button></div>',d=>{
+   const sync=()=>d.querySelectorAll(".ed li").forEach(n=>{const x=W[+n.dataset.i];n.querySelectorAll("[data-f]").forEach(f=>{const v=f.value.trim();x[f.dataset.f]=f.dataset.f=="k"?(v&&v!=okey(BANK[x.b])?v:null):v})});
+   d.querySelectorAll(".ed [data-a]").forEach(b=>b.onclick=()=>{sync();const i=+b.closest("li").dataset.i,a=b.dataset.a;
+    if(a=="rm")W.splice(i,1);else{const j=a=="up"?i-1:i+1;[W[i],W[j]]=[W[j],W[i]]}draw()});
+   d.querySelector("#eAdd").onclick=()=>{sync();picker((b,k)=>{W.push({b,k,g:W.at(-1)?.g||"",o:""});draw()})};
+   d.querySelector("#eSv").onclick=()=>{sync();if(L.loc){L.iso=d.querySelector("#eD").value||L.iso;L.d=dOf(L.iso);L.g=d.querySelector("#eG").value}
+    L.S=W;saveSet(L);reindex();li=SETS.indexOf(L);cur=Math.min(cur,Math.max(0,W.length-1));closeDlg();render()};
+   const un=d.querySelector("#eUn");if(un)un.onclick=()=>{try{localStorage.removeItem("ss-ov-"+L.id)}catch(e){}L.S=L.S0.map(x=>({...x}));delete L.ov;reindex();li=SETS.indexOf(L);cur=0;closeDlg();render()};
+   const dl=d.querySelector("#eDel");if(dl)dl.onclick=()=>{if(!delArm){delArm=true;dl.textContent="Toque de novo para apagar";return}
+    SETS.splice(SETS.indexOf(L),1);try{localStorage.setItem("ss-sets",JSON.stringify(SETS.filter(x=>x.loc)))}catch(e){}reindex();li=0;cur=0;closeDlg();render()};
+   d.querySelector("#eCp").onclick=async e=>{sync();const j=JSON.stringify(repJSON({...L,S:W}),null,2);try{await navigator.clipboard.writeText(j);e.target.textContent="Copiado ✓"}catch(_){e.target.textContent="Não deu para copiar"}}});
+ draw()}
+function bindSetBar(){const $=i=>document.getElementById(i);$("addB").onclick=()=>picker(addToSet);$("edB").onclick=editor;$("newB").onclick=novo;$("shB").onclick=enviar;$("cfB").onclick=comoFoi}
+
+// Modo Culto e capo
+let culto=false;try{culto=localStorage.getItem("ss-culto")=="1"}catch(e){}
+function updCtl(){const cb=document.getElementById("capoB");if(cb){cb.textContent=capo?"Capo "+capo:"Capo";cb.hidden=mode==1;cb.classList.toggle("on",!!capo)}
+ document.body.classList.toggle("culto",culto);if(culto)document.documentElement.dataset.theme="dark";else delete document.documentElement.dataset.theme;
+ const cu=document.getElementById("culto");if(cu){cu.textContent=culto?"Sair":"Modo Culto";cu.classList.toggle("on",culto)}}
+document.getElementById("capoB").onclick=()=>{capo=(capo+1)%8;try{localStorage.setItem("ss-capo",capo)}catch(e){}render()};
+document.getElementById("culto").onclick=()=>{culto=!culto;try{localStorage.setItem("ss-culto",culto?"1":"0")}catch(e){}if(culto){wakeOn();if(kOn)toggleK(false,true);if(view=="bank")view="set"}render();scrollTo(0,0)};
+
+// funciona sem internet depois da primeira visita (GitHub Pages)
+if("serviceWorker" in navigator&&location.protocol=="https:"&&/github\.io$/.test(location.hostname))addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
 // ---------- Identificador de tom ----------
 const K=document.getElementById("k");let kOn=false,kCh=[],kMin=false;
 const KN=i=>NF[md(i)]=="Gb"?"F#":NF[md(i)];
