@@ -203,6 +203,8 @@ nav.pg{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:space
 nav.pg button{pointer-events:auto;min-height:52px;font-size:17px;max-width:46%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:var(--card)}
 @media(max-width:600px){.c{font-size:calc(22px*var(--fs))}.top h1{font-size:17px}}
 @media(prefers-reduced-motion:no-preference){main.in{animation:f .25s ease-out}@keyframes f{from{opacity:0;transform:translateY(6px)}}}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(90px + env(safe-area-inset-bottom));z-index:20;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;font:500 15px Archivo;box-shadow:0 6px 24px #0004;max-width:92vw;cursor:pointer}#toast[hidden]{display:none}
+
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -228,6 +230,7 @@ nav.pg button{pointer-events:auto;min-height:52px;font-size:17px;max-width:46%;o
 <nav class="pg"><button id="prev">‹</button><button id="next">›</button></nav>
 <script>
 {
+const APP_VERSION="c077b8f3";
 // Os dados ficam em db/musicas.json (banco, acordes em graus) e db/repertorios.json (repertórios por data).
 // A aplicação só lê esses arquivos; para editar o repertório, edite o JSON.
 const DB_MUSICAS="db/musicas.json",DB_REPERTORIOS="db/repertorios.json";
@@ -518,7 +521,12 @@ document.getElementById("capoB").onclick=()=>{capo=(capo+1)%8;try{localStorage.s
 document.getElementById("culto").onclick=()=>{culto=!culto;try{localStorage.setItem("ss-culto",culto?"1":"0")}catch(e){}if(culto){wakeOn();if(kOn)toggleK(false,true);if(view=="bank")view="set"}render();scrollTo(0,0)};
 
 // funciona sem internet depois da primeira visita (GitHub Pages)
-if("serviceWorker" in navigator&&location.protocol=="https:"&&/github\.io$/.test(location.hostname))addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
+// nova versão: o service worker novo assume sozinho; o app só avisa (nunca recarrega no meio do culto)
+function toast(h,onTap){let t=document.getElementById("toast");if(!t){t=document.createElement("div");t.id="toast";t.setAttribute("role","status");document.body.appendChild(t)}
+ t.innerHTML=h;t.hidden=false;t.onclick=()=>{t.hidden=true;onTap&&onTap()};clearTimeout(t.tm);if(!onTap)t.tm=setTimeout(()=>t.hidden=true,4000)}
+if("serviceWorker" in navigator&&location.protocol=="https:"&&/github\.io$/.test(location.hostname))addEventListener("load",()=>{
+ const had=!!navigator.serviceWorker.controller;navigator.serviceWorker.register("sw.js").catch(()=>{});
+ navigator.serviceWorker.addEventListener("controllerchange",()=>{if(had)toast('<b>Nova versão do app.</b> Toque para atualizar.',()=>location.reload())})});
 
 // ---------- Achar música por um trecho ----------
 // A letra não fica no banco: o app manda o trecho para a busca do Cifra Club ou do Google.
@@ -695,9 +703,6 @@ async function ajStart(){if(!navigator.mediaDevices?.getUserMedia){document.getE
   if(aj.mode=="corrido"&&(!aj.last||aj.last!=d.label)){aj.last=d.label;ajPut(d.dg,false);
    if(aj.S[aj.sec].rw){ajView();return}const n=ajFlat(aj.sec).length;if(aj.tok<n-1)aj.tok++;else if(aj.sec<aj.S.length-1){aj.sec++;aj.tok=0}ajView()}},100)}
 function ajStop(re){if(!aj)return;aj.on=false;clearInterval(aj.tm);aj.st?.getTracks().forEach(t=>t.stop());try{aj.ac?.close()}catch(e){}if(re)ajView()}
-
-
-
 
 // ---------- Estúdio: análise do áudio (BPM, tempos, tom, acordes) ----------
 // Tudo roda no aparelho, sobre o arquivo que a pessoa escolheu. Nada é enviado.
@@ -1066,6 +1071,7 @@ function pmKey(e){if(!PR||PR.done)return;const k=e.key,q=PR.qs[PR.i];
 {const tb=document.getElementById("tabs"),top=document.querySelector("header .top"),mq=window.matchMedia?matchMedia("(max-width:700px)"):{matches:false,addListener(){}};
  const place=()=>{if(mq.matches){if(tb.parentNode!==document.body)document.body.appendChild(tb)}else if(tb.parentNode!==top)top.insertBefore(tb,top.querySelector(".ctl"))};
  place();mq.addEventListener?mq.addEventListener("change",place):mq.addListener(place)}
+
 // ---------- Identificador de tom ----------
 const K=document.getElementById("k");let kOn=false,kCh=[],kMin=false;
 const KN=i=>NF[md(i)]=="Gb"?"F#":NF[md(i)];
@@ -1158,6 +1164,7 @@ m.innerHTML='<p class="note">Carregando o banco de músicas…</p>';
 Promise.all([DB_MUSICAS,DB_REPERTORIOS].map(u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(u+" "+r.status);return r.json()})))
  .then(([M,Rp])=>{load(M,Rp);bl=ORDER;fromHash();render()})
  .catch(e=>{m.innerHTML='<p class="note warnt">Não consegui ler o banco de dados ('+esc(e.message)+'). Abra pelo endereço do GitHub Pages; aberto direto do arquivo o navegador bloqueia a leitura do JSON.</p>'});
+
 }
 </script>
 </body>

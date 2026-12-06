@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meu Repertório</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Repertório">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Archivo+Narrow:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/*@CSS*/
+</style>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1>Meu Repertório</h1>
+    <nav class="lists" id="tabs"><button data-v="set"><i>📋</i><span>Repertórios</span></button><button data-v="bank"><i>🎼</i><span>Banco</span></button><button data-v="studio"><i>🎧</i><span>Estúdio</span></button><button data-v="treino"><i>👂</i><span>Percepção</span></button><button data-v="k"><i>🎤</i><span class="lg">Qual o tom?</span><span class="sm">Tom</span></button></nav>
+    <div class="ctl">
+      <button id="mode" aria-label="Alternar acordes e graus">Acordes</button>
+      <button id="culto" aria-label="Modo Culto">Modo Culto</button>
+      <button id="cfgB" aria-expanded="false" aria-label="Mais ajustes">Ajustes ▾</button>
+      <div class="xtra"><span class="xl">Tom</span><button id="tDn" aria-label="Meio tom abaixo">−½</button><button id="tUp" aria-label="Meio tom acima">+½</button><span class="xl">Letra</span><button id="fDn" aria-label="Diminuir fonte">A−</button><button id="fUp" aria-label="Aumentar fonte">A+</button><button id="capoB" aria-label="Capotraste">Capo</button></div>
+    </div>
+  </div>
+  <div class="sub" id="sub"></div>
+  <div class="set" id="set" role="tablist"></div>
+</header>
+<main id="m"></main>
+<main id="k" hidden></main>
+<nav class="pg"><button id="prev">‹</button><button id="next">›</button></nav>
+<script>
+{
+//@JS
+}
+</script>
+</body>
+</html>
