@@ -2,7 +2,7 @@
 
 > **Tudo aqui é beta.** O app está em teste com a equipe e pode ter erro. Mapas com o selo **conferida** foram tocados e conferidos por alguém; os outros devem ser conferidos antes do culto.
 
-Repertório do ministério com mapa de acordes em graus (1, 4, 5…) ou acordes, transposição, Modo Culto, pedal Bluetooth e funcionamento sem internet.
+Repertório do ministério com mapa de acordes em graus (I, IV, V…) ou acordes, transposição, Modo Culto, pedal Bluetooth e funcionamento sem internet.
 
 Acesse: https://jhonstrider.github.io/study-musics/
 
@@ -87,5 +87,5 @@ Pelo menu ⋯ da música (ou em Estudar), **Ouvir o mapa** toca o mapa com piano
 ### Percepção
 
 Treino de ouvido em níveis, com XP, estrelas, sequência de dias, meta diária, desafio do dia e conquistas
-(progresso salvo no aparelho). Trilhas: acordes em números (1, 4, 5, 6…), progressões (incluindo ditado),
+(progresso salvo no aparelho). Trilhas: acordes em graus (I, IV, V, VI…), progressões (incluindo ditado),
 notas na escala, maior ou menor e intervalos. 8 de 10 acertos liberam o próximo nível.

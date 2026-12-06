@@ -41,7 +41,7 @@ function ajHTML(){const s=aj.s,cur=ajTok();
  '<div class="ajh"><span class="lbl">Ouvi</span><b id="ajHeard">'+(aj.det?esc(ajName(aj.det.dg)):"–")+'</b><small id="ajHd">'+(aj.det?esc(simple(aj.det.dg)+(isMinD(aj.det.dg)?"m":"")):(aj.on?"toque um acorde":"toque em Escutar"))+'</small><div class="lvl"><i id="ajLv"></i></div></div>'+
  '<p class="meta ajtip">'+(aj.mode=="passo"?'Toque o acorde marcado e confirme (pedal, espaço ou o botão). Sem acorde ouvido, confirmar mantém o que está escrito.':'Toque a música: a cada troca de acorde ele grava no lugar marcado e avança. Acorde repetido: aperte o pedal para pular.')+'</p>'+
  '<div class="ajx"><button type="button" class="go" id="ajOk">'+(aj.mode=="passo"?"Confirmar":"Avançar")+'</button><button type="button" id="ajBk">‹ Voltar</button><button type="button" id="ajIn">+ Inserir depois</button><button type="button" id="ajDel">Apagar</button><button type="button" id="ajNl">Quebrar linha aqui</button>'+
- '<span class="ajman"><input id="ajMan" class="inp" placeholder="Corrigir: 6m, 4, b7, Am…" autocomplete="off" autocapitalize="off"><button type="button" id="ajManB">OK</button></span></div></div>'+
+ '<span class="ajman"><input id="ajMan" class="inp" placeholder="Corrigir: VI, IV, bVII, Am…" autocomplete="off" autocapitalize="off"><button type="button" id="ajManB">OK</button></span></div></div>'+
  '<div class="grid">'+aj.S.map((S,si)=>'<section class="sec'+(si==aj.sec?" now":"")+'"><h3>'+esc(S.nm)+'<button type="button" class="ajrw" data-s="'+si+'">'+(S.rw?"Regravando…":"Regravar do zero")+'</button></h3>'+
   S.lines.map((l,li)=>'<div class="ln ajln">'+l.map((t,ti)=>t.fx?(t.c=="_"?'':'<span class="x">'+esc(t.c)+'</span>'):ajChip(t,si,li,ti,cur===t)).join("")+(S.rw&&si==aj.sec&&li==S.lines.length-1?'<span class="x">…</span>':'')+'</div>').join("")+'</section>').join("")+'</div>'+
  '<div class="acts ajf"><button type="button" class="go" id="ajSv">Salvar ajuste</button><button type="button" id="ajCp">Gerar texto para o banco</button><button type="button" id="ajWa">Enviar para o banco</button>'+(s.fx?'<button type="button" id="ajUn">Voltar ao original do banco</button>':'')+'<button type="button" id="ajX">Sair</button></div>';
@@ -60,7 +60,7 @@ function ajView(){sub.innerHTML='<button id="ajBack">‹ Sair do ajuste</button>
  $("ajSv").onclick=ajSave;$("ajCp").onclick=ajCopy;$("ajWa").onclick=ajWa;$("ajX").onclick=ajExit;const un=$("ajUn");if(un)un.onclick=ajUndo;
  m.querySelector(".ajt.cur")?.scrollIntoView?.({block:"center",behavior:"smooth"})}
 // "6m", "b7", "4/1", "2m7" ou nome de acorde no tom tocado ("Am", "F/A")
-function ajParseMan(v){v=v.replace(/\s+/g,"");const RN=["","I","II","III","IV","V","VI","VII"];
+function ajParseMan(v){v=v.replace(/\s+/g,"");if(/^(b|#)?(VII|VI|V|IV|III|II|I)/.test(v))return isCh(v)?v:null;const RN=["","I","II","III","IV","V","VI","VII"];
  if(/^(b|#)?[1-7]/.test(v))return v.replace(/(^|\/)(b|#)?([1-7])/g,(m,p,a,n)=>p+(a||"")+RN[+n]);
  if(/^[A-G][#b]?/.test(v)){const r=deg(v,tn(aj.s.o,aj.d,aj.sh));return isCh(r)?r:null}return null}
 function ajPut(dg,force){const S=aj.S[aj.sec];

@@ -43,7 +43,9 @@ const kn=(s,d)=>s.o?tn(s.o,d,sharpOf(s,d))+(s.mi?"m":""):"–";
 function CS(){if(view=="bank"||view=="song"){return{s:BANK[bid],sh:0,key:null}}const L=SETS[li],x=L.S[cur],s=BANK[x.b];return{s,sh:shOf(s,x.k),key:x.k,g:x.g,o:x.o}}
 // grau simples para o dia a dia: só o número (b7, #4 quando é emprestado), sem baixo nem qualidade
 const NUM={I:1,II:2,III:3,IV:4,V:5,VI:6,VII:7};
-const simple=w=>{const r=w.match(/^(b|#)?(VII|VI|V|IV|III|II|I)/);return r?(r[1]||"")+NUM[r[2]]:w};
+const simple=w=>{const r=w.match(/^(b|#)?(VII|VI|V|IV|III|II|I)/);return r?(r[1]||"")+r[2]:w};
+// números → romanos, para rótulos como "b7", "4m", "5/7" ou "1 5 6 4"
+const ROMN=["","I","II","III","IV","V","VI","VII"],toRom=s=>String(s).replace(/(^|[\s\/b#])([1-7])(?![0-9ªº])/g,(m,p,d)=>p+ROMN[d]);
 function chip(w,s,d,sh){const c=fromDeg(w,s.o,d,sh),g=simple(w);return '<span class="c">'+esc(mode==1?g:c)+(mode==2?'<small>'+esc(g)+'</small>':'')+'</span>'}
 // linha com tempo estimado ("IV~4 I~4"): vira dois compassos, cada acorde no compasso em que entra
 function bars(l){const it=l.trim().split(/\s+/).filter(t=>t!="_").map(t=>{const r=t.match(/^(.*)~(\d+)$/);return r?{c:r[1],w:+r[2]}:{c:t,w:0}});

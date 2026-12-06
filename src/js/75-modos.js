@@ -67,7 +67,7 @@ function dinDlg(s){const L=SETS[li],x=L.S[cur],din=JSON.parse(JSON.stringify(x.d
 // ---- Estudar
 function estView(){sub.innerHTML="";set.hidden=true;document.querySelector("nav.pg").hidden=true;hs("#estudar");
  m.innerHTML='<div class="head"><div><h2>Estudar '+BETA+'</h2><div class="meta">Ferramentas para treinar em casa ou no ensaio. Ficam fora do repertório para não atrapalhar no culto.</div></div></div><div class="esth">'+
-  [["studio","🎧","Estúdio","Treine em cima da gravação: velocidade, tom, metrônomo, loop e acordes tirados do áudio."],["treino","👂","Percepção","Treino de ouvido em níveis: acordes em números, progressões, notas e intervalos."],["mapa","🎹","Ouvir o mapa","Escolha uma música e o app toca o mapa com piano e clique, no BPM que você marcar."]]
+  [["studio","🎧","Estúdio","Treine em cima da gravação: velocidade, tom, metrônomo, loop e acordes tirados do áudio."],["treino","👂","Percepção","Treino de ouvido em níveis: acordes em graus (I, IV, V…), progressões, notas e intervalos."],["mapa","🎹","Ouvir o mapa","Escolha uma música e o app toca o mapa com piano e clique, no BPM que você marcar."]]
   .map(([v,i,t,d])=>'<button type="button" class="estc" data-v="'+v+'"><i>'+i+'</i><b>'+t+' '+BETA+'</b><span>'+d+'</span></button>').join("")+'</div>';
  m.querySelectorAll(".estc").forEach(b=>b.onclick=()=>{const v=b.dataset.v;if(v=="mapa"){picker(id=>{bid=id;view="song";MP.show=id;track("ouvir-mapa");render();scrollTo(0,0)},true,"Qual música você quer ouvir?");return}view=v;render();scrollTo(0,0)})}
 

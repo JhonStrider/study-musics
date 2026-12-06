@@ -67,7 +67,7 @@ function keyPick(b,cb){const t=BANK[b];if(!t.o){closeDlg();cb(b,null);return}
 function fbDlg(s){const id=idOf(s),tipos=["Acorde errado","Tom errado","Outra versão","Falta parte","Outro"];
  openDlg('<h3>Algo errado em “'+esc(s.t)+'”?</h3><div class="chips2 tp">'+tipos.map((t,i)=>'<button type="button" data-t="'+t+'"'+(i?'':' class="on"')+'>'+t+'</button>').join("")+'</div>'+
  (s.s?'<label class="lb">Onde<select id="fbS" class="inp"><option value="">Música toda</option>'+s.s.map(x=>'<option>'+esc(x[0])+'</option>').join("")+'</select></label>':'')+
- '<label class="lb">O que está errado<textarea id="fbT" class="inp" rows="3" placeholder="Ex.: no refrão o 3º compasso é 6, não 4"></textarea></label><div class="acts"><button type="button" class="go" id="fbGo">Enviar</button></div>',d=>{
+ '<label class="lb">O que está errado<textarea id="fbT" class="inp" rows="3" placeholder="Ex.: no refrão o 3º compasso é VI, não IV"></textarea></label><div class="acts"><button type="button" class="go" id="fbGo">Enviar</button></div>',d=>{
   d.querySelectorAll(".tp button").forEach(b=>b.onclick=()=>d.querySelectorAll(".tp button").forEach(x=>x.classList.toggle("on",x==b)));
   d.querySelector("#fbGo").onclick=()=>{const t=d.querySelector(".tp .on").dataset.t,se=d.querySelector("#fbS")?.value,tx=d.querySelector("#fbT").value.trim(),base=view=="set"?CS().sh:0;
    const tom=s.o?kn(s,base+off):"";track("erro");

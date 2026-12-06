@@ -1,7 +1,7 @@
 // Meu Repertório: funciona sem internet depois da primeira visita.
 // Página e banco (html/json): tenta a rede por até 3,5 s e guarda a cópia; sem rede, usa a última cópia.
 // Fontes e ícones: usa a cópia guardada.
-const C="repertorio-a53e6a5d";
+const C="repertorio-2a3448df";
 self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(["./","db/musicas.json","db/repertorios.json","manifest.webmanifest","icon-192.png"])).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!=C).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener("fetch",e=>{const r=e.request;if(r.method!="GET")return;const u=new URL(r.url);

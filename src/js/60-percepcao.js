@@ -29,7 +29,7 @@ function qProg(cfg){const k=Math.floor(Math.random()*12),p=pmRnd(PPROG),snd=o=>[
  if(cfg.dit)return{cad:k,ans:p,dit:["1","2","3","4","5","6"],snd,only:snd};
  const opts=pmShuf([p,...pmShuf(PPROG.filter(x=>x!=p)).slice(0,cfg.k-1)]);return{cad:k,ans:p,opts,snd,only:snd}}
 const PT=[
- {id:"acordes",nm:"Acordes em números",ic:"🎹",ds:"Ouça o tom e diga o grau do acorde",lv:[["1","4","5"],["1","4","5","6"],["1","2","4","5","6"],["1","2","3","4","5","6"],["1","4","5","6","b7","4m"],["1","5/7","6","4","1/3","2"]],gen:qAcorde},
+ {id:"acordes",nm:"Acordes em graus",ic:"🎹",ds:"Ouça o tom e diga o grau do acorde",lv:[["1","4","5"],["1","4","5","6"],["1","2","4","5","6"],["1","2","3","4","5","6"],["1","4","5","6","b7","4m"],["1","5/7","6","4","1/3","2"]],gen:qAcorde},
  {id:"prog",nm:"Progressões",ic:"🔁",ds:"Reconheça a sequência de 4 acordes",lv:[{k:2},{k:3},{k:4},{dit:1}],gen:qProg,lvn:["Escolha entre 2","Escolha entre 3","Escolha entre 4","Ditado: monte os 4 acordes"]},
  {id:"graus",nm:"Notas na escala",ic:"🎵",ds:"Ouça o tom e diga o grau da nota",lv:[["1","3","5"],["1","2","3","4","5"],["1","2","3","4","5","6","7"],["1","2","b3","3","4","5","6","b7","7"]],gen:qGrau},
  {id:"qual",nm:"Maior ou menor",ic:"🙂",ds:"Diga o tipo do acorde",lv:[["maior","menor"],["maior","menor","diminuto"],["maior","menor","7","7M"],["maior","menor","7","7M","m7","sus4"]],gen:qQual},
@@ -60,7 +60,7 @@ function pmEnd(){PR.done=true;pmHush();const r=PR.ok/PR.qs.length,st=r==1?3:r>=.
  const has=a=>PS.ach.includes(a),give=a=>{if(!has(a)){PS.ach.push(a);PR.newAch.push(a)}};
  give("primeiro");if(st==3)give("perfeito");if(pmStars("acordes",0)>=2)give("145");if(PS.cmax>=10)give("combo10");if(PS.streak>=3)give("fogo3");if(PS.streak>=7)give("semana");if(PS.ok>=100)give("cem");if(PR.daily)give("desafio");if(pmStars("prog",3)>=2)give("ditado");
  if(PT.every(T=>pmOpen(T.id,2)))give("completo");pmSave();pmView()}
-function pmLab(q,o){if(q.lab)return q.lab(o);return o}
+function pmLab(q,o){if(q.lab)return q.lab(o);return ["acordes","prog","graus"].includes(PT[q.ti].id)?toRom(o):o}
 function pmView(){if(view!="treino")return;set.hidden=true;document.querySelector("nav.pg").hidden=true;hs("#percepcao");
  if(!PR){sub.innerHTML='';m.innerHTML=pmHome();pmBindHome();return}
  sub.innerHTML='<button id="pmX">‹ Sair da rodada</button>';document.getElementById("pmX").onclick=()=>{clearTimeout(PR.tm);pmHush();PR=null;pmView()};
@@ -70,10 +70,10 @@ function pmView(){if(view!="treino")return;set.hidden=true;document.querySelecto
   '<div class="pmdots">'+PR.qs.map((_,i)=>'<i class="'+(i<PR.i?"d":i==PR.i?"c":"")+'"></i>').join("")+'</div>'+
   '<p class="pmq">'+(PR.daily?T.ic+" "+esc(T.ds):esc(T.ds))+(q.hint?' <small>('+q.hint+')</small>':'')+'</p>'+
   '<div class="strow pmplay"><button type="button" class="go big" id="pmPl">▶ Ouvir de novo</button>'+(q.cad!=null?'<button type="button" id="pmCd">Ouvir o tom</button>':'')+'</div>';
- if(q.dit){const sl=[0,1,2,3].map(i=>PR.dit[i]||"?");h+='<div class="pmslots">'+sl.map((x,i)=>'<span class="'+(pk!=null?(q.ans.split(" ")[i]==x?"okd":"bad"):"")+'">'+x+'</span>').join("")+'</div>';
-  if(pk==null)h+='<div class="pmopts">'+q.dit.map((o,i)=>'<button type="button" data-d="'+o+'"><b>'+o+'</b><small>'+(i+1)+'</small></button>').join("")+'<button type="button" id="pmUndo">⌫</button></div>'}
+ if(q.dit){const sl=[0,1,2,3].map(i=>PR.dit[i]||"?");h+='<div class="pmslots">'+sl.map((x,i)=>'<span class="'+(pk!=null?(q.ans.split(" ")[i]==x?"okd":"bad"):"")+'">'+(x=="?"?x:toRom(x))+'</span>').join("")+'</div>';
+  if(pk==null)h+='<div class="pmopts">'+q.dit.map((o,i)=>'<button type="button" data-d="'+o+'"><b>'+toRom(o)+'</b><small>'+(i+1)+'</small></button>').join("")+'<button type="button" id="pmUndo">⌫</button></div>'}
  else h+='<div class="pmopts'+(q.opts.some(o=>String(o).length>4)?' wide':'')+'">'+q.opts.map((o,i)=>'<button type="button" data-o="'+esc(o)+'" class="'+(pk!=null?(o==q.ans?"okd":o==pk?"bad":"dim"):"")+'"><b>'+esc(pmLab(q,o))+'</b><small>'+(i+1)+'</small></button>').join("")+'</div>';
- if(pk!=null){h+='<div class="pmfb '+(ok?"ok":"no")+'">'+(ok?pmRnd(["Isso!","Mandou bem!","Certo!","Ouvido afiado!"]):'Era <b>'+esc(q.dit?q.ans:pmLab(q,q.ans))+'</b>.')+'</div>';
+ if(pk!=null){h+='<div class="pmfb '+(ok?"ok":"no")+'">'+(ok?pmRnd(["Isso!","Mandou bem!","Certo!","Ouvido afiado!"]):'Era <b>'+esc(q.dit?toRom(q.ans):pmLab(q,q.ans))+'</b>.')+'</div>';
   if(!ok){h+='<div class="strow pmcmp"><button type="button" id="pmHa">Ouvir o certo</button>'+(!q.dit?'<button type="button" id="pmHb">Ouvir o que marquei</button>':'')+'<button type="button" class="go" id="pmNx">Próxima ›</button></div>'}}
  h+='</div>';m.innerHTML=h;pmBindQ()}
 function pmBindQ(){const q=PR.qs[PR.i],$=i=>document.getElementById(i);
@@ -97,8 +97,8 @@ function pmHome(){const{r,n}=pmRank(),today=PS.days[pmDay()]||0,goal=60,alive=PS
   '<div class="pmst"><span class="big">'+Math.min(today,goal)+'/'+goal+'</span><span>meta de hoje</span><div class="pmbar"><i style="width:'+Math.min(100,Math.round(100*today/goal))+'%"></i></div></div></div>'+
  '<button type="button" class="pmdaily'+(PS.dd==pmDay()?' done':'')+'" id="pmDy"><b>⚡ Desafio do dia</b><span>'+(PS.dd==pmDay()?'Feito hoje ✓ (pode jogar de novo, sem bônus)':'10 perguntas misturadas · XP em dobro + 30 de bônus')+'</span></button>'+
  '<div class="pmtracks">'+PT.map((T,ti)=>'<section class="pmtrack"><h3>'+T.ic+' '+esc(T.nm)+'</h3><p class="meta">'+esc(T.ds)+'</p><div class="pmlv">'+T.lv.map((L,li)=>{const op=pmOpen(T.id,li),s=pmStars(T.id,li);
-   return '<button type="button" data-t="'+ti+'" data-l="'+li+'"'+(op?'':' disabled')+' title="'+esc(T.lvn?T.lvn[li]:L.map(x=>T.id=="int"?PIN[x]:x).join(", "))+'"><b>'+(op?li+1:'🔒')+'</b><small>'+(op?'★★★'.slice(0,s)+'<em>'+'★★★'.slice(s)+'</em>':'&nbsp;')+'</small></button>'}).join("")+'</div>'+
-   '<p class="pmnext meta">'+(()=>{let li=T.lv.findIndex((_,i)=>pmOpen(T.id,i)&&pmStars(T.id,i)<2);if(li<0)li=T.lv.length-1;return'Nível '+(li+1)+': '+esc(T.lvn?T.lvn[li]:T.lv[li].map(x=>T.id=="int"?PIN[x]:x).join(", "))})()+'</p></section>').join("")+'</div>'+
+   return '<button type="button" data-t="'+ti+'" data-l="'+li+'"'+(op?'':' disabled')+' title="'+esc(T.lvn?T.lvn[li]:L.map(x=>T.id=="int"?PIN[x]:["acordes","graus"].includes(T.id)?toRom(x):x).join(", "))+'"><b>'+(op?li+1:'🔒')+'</b><small>'+(op?'★★★'.slice(0,s)+'<em>'+'★★★'.slice(s)+'</em>':'&nbsp;')+'</small></button>'}).join("")+'</div>'+
+   '<p class="pmnext meta">'+(()=>{let li=T.lv.findIndex((_,i)=>pmOpen(T.id,i)&&pmStars(T.id,i)<2);if(li<0)li=T.lv.length-1;return'Nível '+(li+1)+': '+esc(T.lvn?T.lvn[li]:T.lv[li].map(x=>T.id=="int"?PIN[x]:["acordes","graus"].includes(T.id)?toRom(x):x).join(", "))})()+'</p></section>').join("")+'</div>'+
  '<section class="sec"><h3>Conquistas <span class="meta">'+PS.ach.length+' de '+PACH.length+'</span></h3><div class="pmachs">'+PACH.map(([id,nm,ds])=>'<div class="'+(PS.ach.includes(id)?"on":"")+'"><b>'+(PS.ach.includes(id)?"🏅":"🔒")+' '+nm+'</b><small>'+ds+'</small></div>').join("")+'</div></section>'+
  '<div class="acts"><button type="button" id="pmSh">Enviar meu progresso</button><button type="button" id="pmRs" class="danger">Zerar progresso</button></div>';return h}
 function pmBindHome(){m.querySelectorAll(".pmlv button").forEach(b=>b.onclick=()=>pmStart(+b.dataset.t,+b.dataset.l));
