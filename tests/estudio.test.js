@@ -18,7 +18,7 @@ const dom=new JSDOM(html,{runScripts:"dangerously",url:"https://x.test/#estudio"
  w.navigator.clipboard={writeText:t=>{w.__clip=t;return Promise.resolve()}};}});
 const w=dom.window,d=w.document,t=s=>d.querySelector(s);
 setTimeout(async()=>{
- console.log("tab on",t('#tabs [data-v="studio"]').className,"| intro:",!!t(".stl"));
+ console.log("tab on",t('#tabs [data-v="estudar"]').className,"| intro:",!!t(".stl"));
  const inp=t("#stF");const file=new w.File([new Uint8Array(10)],"Teste Música.mp3");Object.defineProperty(inp,"files",{value:[file]});inp.dispatchEvent(new w.Event("change"));
  await new Promise(r=>setTimeout(r,8000));
  console.log("errs",errs.slice(0,3),"m:",t("#m").textContent.slice(0,200));
@@ -32,5 +32,5 @@ setTimeout(async()=>{
  t("#stD").click();console.log("x2 bpm",t(".bpm").textContent);t("#stH").click();console.log("/2 bpm",t(".bpm").textContent);
  // map player on a song
  t('#tabs [data-v="bank"]').click();const q=t("#q");q.value="quao formoso";q.dispatchEvent(new w.Event("input"));t(".card").click();
- console.log("mp bar",!!t(".mpb"),t("#mpBpm").textContent);t("#mpUp").click();console.log("bpm+",t("#mpBpm").textContent);t("#mpGo").click();console.log("playing btn",t("#mpGo").textContent);
+ t("#smBtn").click();d.querySelector('.mlist [data-k="mp"]').click();console.log("mp bar",!!t(".mpb"),t("#mpBpm").textContent);t("#mpUp").click();console.log("bpm+",t("#mpBpm").textContent);t("#mpGo").click();console.log("playing btn",t("#mpGo").textContent);
  console.log("errs",errs);process.exit(0)},900);

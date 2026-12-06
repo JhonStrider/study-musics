@@ -193,3 +193,27 @@ nav.pg button{pointer-events:auto;min-height:52px;font-size:17px;max-width:46%;o
 @media(max-width:600px){.c{font-size:calc(22px*var(--fs))}.top h1{font-size:17px}}
 @media(prefers-reduced-motion:no-preference){main.in{animation:f .25s ease-out}@keyframes f{from{opacity:0;transform:translateY(6px)}}}
 #toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(90px + env(safe-area-inset-bottom));z-index:20;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;font:500 15px Archivo;box-shadow:0 6px 24px #0004;max-width:92vw;cursor:pointer}#toast[hidden]{display:none}
+/* ---- beta, modos, conferência ---- */
+.beta{display:inline-block;vertical-align:middle;font:700 11px/1 Archivo;letter-spacing:.06em;text-transform:uppercase;color:#7a5b00;background:light-dark(#fff1c2,#3a3010);border:1px solid #e0b84a;border-radius:6px;padding:3px 5px;margin-left:4px}
+.exp{font:700 11px Archivo;text-transform:uppercase;color:#c62828;border:1px solid #c62828;border-radius:6px;padding:2px 5px;vertical-align:middle}
+.pill.ok{color:#2e7d32;border-color:#2e7d32;background:light-dark(#e8f5e9,#16301a)}.pill.nc{color:var(--mut);border-color:var(--line);font-weight:500}
+.smb{min-width:48px;font-size:22px;line-height:1;align-self:center}
+.mlist{display:flex;flex-direction:column;gap:8px}.mlist button{display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:10px 14px;min-height:54px}.mlist b{font:700 17px Archivo}.mlist small{color:var(--mut);font-size:14px}
+details.mais{margin-top:18px;border:1px solid var(--line);border-radius:12px;padding:8px 12px;background:var(--card)}details.mais>summary{cursor:pointer;font:600 15px Archivo;color:var(--mut);min-height:36px;display:flex;align-items:center}details.mais .riff{margin-top:10px}
+.dtags{display:inline-flex;gap:4px;margin-left:8px;vertical-align:middle;flex-wrap:wrap}.dtags b{font:700 12px Archivo;color:var(--bg);background:var(--acc);border-radius:6px;padding:2px 6px}
+body.culto .dtags b{font-size:15px;padding:3px 8px}
+.rpw{opacity:.4}
+.esth{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:12px}.estc{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:6px;padding:16px;min-height:150px;border-radius:16px}.estc i{font-size:34px;font-style:normal}.estc b{font:800 20px Archivo}.estc span{color:var(--mut);font-size:15px;line-height:1.4}
+.cflist{margin:10px 0 0;padding-left:28px;display:flex;flex-direction:column;gap:6px}.cflist button{display:flex;flex-direction:column;align-items:flex-start;width:100%;text-align:left;padding:8px 12px}.cflist small{color:var(--mut);font-size:13px}
+.ghl{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}.ghl li{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:8px 10px}.ghl b{flex:1 1 260px}.ghl small{color:var(--mut)}.ghl span{display:flex;gap:6px}
+.btnl{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;font:600 15px Archivo;background:var(--card)}
+.cfp{display:flex;flex-direction:column;gap:2px;margin:6px 0}.cfp small{color:var(--mut);font-size:13px}.tapb{align-self:end;min-height:44px}
+.drow{margin-top:10px}.drow>b{display:block;font:700 15px Archivo;margin-bottom:4px}.drow button.on{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+.intro{display:flex;flex-direction:column;gap:10px}.intro div{border:1px solid var(--line);border-radius:12px;padding:10px 12px}.intro b{font:700 16px Archivo}.intro p{margin:4px 0 0;color:var(--mut);line-height:1.45}
+.ckl{display:flex;align-items:center;gap:6px;font:600 15px Archivo;margin-top:10px}.ckl.bad{color:#c62828}.xtra .ckl{margin:0 4px}.xsep{flex-basis:100%;height:0}
+.ver{flex-basis:100%;font:500 12px Archivo;color:var(--mut)}.ver b{color:#ef6c00;font-weight:600}
+.uso span{border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:13px}.uso b{color:var(--acc)}
+.sub3{margin:16px 0 0;font:700 16px Archivo}
+@media (min-width:1000px){.xsep{display:none}.ver{flex-basis:auto}}
+@media (max-width:700px){#tabs{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:1fr}#tabs button[hidden]{display:none}.top h1 .beta{display:none}}
+h2 .beta,h3 .beta,.estc .beta,dialog .beta{font:700 11px/1 Archivo;letter-spacing:.06em}

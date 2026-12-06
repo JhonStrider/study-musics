@@ -18,13 +18,13 @@
 <body>
 <header>
   <div class="top">
-    <h1>Meu Repertório</h1>
-    <nav class="lists" id="tabs"><button data-v="set"><i>📋</i><span>Repertórios</span></button><button data-v="bank"><i>🎼</i><span>Banco</span></button><button data-v="studio"><i>🎧</i><span>Estúdio</span></button><button data-v="treino"><i>👂</i><span>Percepção</span></button><button data-v="k"><i>🎤</i><span class="lg">Qual o tom?</span><span class="sm">Tom</span></button></nav>
+    <h1>Meu Repertório <span class="beta" title="Em teste: pode mudar e pode ter erro">beta</span></h1>
+    <nav class="lists" id="tabs"><button data-v="set"><i>📋</i><span>Repertório</span></button><button data-v="bank"><i>🎼</i><span>Banco</span></button><button data-v="k"><i>🎤</i><span class="lg">Qual o tom?</span><span class="sm">Tom</span></button><button data-v="estudar"><i>📚</i><span>Estudar</span></button><button data-v="cuidar" hidden><i>🛠</i><span class="lg">Cuidar do banco</span><span class="sm">Cuidar</span></button></nav>
     <div class="ctl">
       <button id="mode" aria-label="Alternar acordes e graus">Acordes</button>
       <button id="culto" aria-label="Modo Culto">Modo Culto</button>
       <button id="cfgB" aria-expanded="false" aria-label="Mais ajustes">Ajustes ▾</button>
-      <div class="xtra"><span class="xl">Tom</span><button id="tDn" aria-label="Meio tom abaixo">−½</button><button id="tUp" aria-label="Meio tom acima">+½</button><span class="xl">Letra</span><button id="fDn" aria-label="Diminuir fonte">A−</button><button id="fUp" aria-label="Aumentar fonte">A+</button><button id="capoB" aria-label="Capotraste">Capo</button></div>
+      <div class="xtra"><span class="xl">Tom</span><button id="tDn" aria-label="Meio tom abaixo">−½</button><button id="tUp" aria-label="Meio tom acima">+½</button><span class="xl">Letra</span><button id="fDn" aria-label="Diminuir fonte">A−</button><button id="fUp" aria-label="Aumentar fonte">A+</button><button id="capoB" aria-label="Capotraste">Capo</button><span class="xsep"></span><button id="helpB">Como usar</button><label class="ckl" title="Mostra a aba Cuidar do banco: conferência, fila de correções e repertórios oficiais"><input type="checkbox" id="cuidarT"> Cuido do banco</label><span class="ver" id="verL"></span></div>
     </div>
   </div>
   <div class="sub" id="sub"></div>

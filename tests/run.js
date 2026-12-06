@@ -9,6 +9,7 @@ const T=[
  ["estudio.test.js",[/errs \[\]/,/bpm 7[5-7]/]],
  ["percepcao.test.js",[/errs \[\]/,/end: \d+ de 10/]],
  ["ditado.test.js",[/errs \[\]/,/unlocked true/]],
+ ["modos.test.js",[/errs \[\]/,/aba cuidar visivel true/,/issue true true true true/,/selo agora conferida aqui/,/fila \[correção\] Teu Toque/]],
  ["analise.test.js",[/bpm 7[5-7](\.\d)? \(real 76\)/,/\| G G G G \| D\/F# D\/F# D\/F# D\/F# \| Em Em Em Em \| C C C C/],["76"]],
 ];
 let fail=0;

@@ -91,7 +91,7 @@ function pmEndHTML(){const T=PT[PR.ti],st=PR.st;
   '<div class="acts">'+(PR.daily?'':'<button type="button" class="go" id="pmAg">Jogar de novo</button>')+(PR.unl?'<button type="button" class="go" id="pmNl">Próximo nível ›</button>':'')+'<button type="button" id="pmHm">Voltar às trilhas</button></div></div>'}
 function pmBindEnd(){const $=i=>document.getElementById(i),ti=PR.ti,li=PR.li;const ag=$("pmAg");if(ag)ag.onclick=()=>pmStart(ti,li);const nl=$("pmNl");if(nl)nl.onclick=()=>pmStart(ti,li+1);$("pmHm").onclick=()=>{PR=null;pmView()}}
 function pmHome(){const{r,n}=pmRank(),today=PS.days[pmDay()]||0,goal=60,alive=PS.last==pmDay()||PS.last==pmDay(new Date(Date.now()-864e5));
- let h='<div class="head"><div><h2>Percepção</h2><div class="meta">Treine o ouvido em níveis. 8 de 10 libera o próximo nível.</div></div></div>'+
+ let h='<div class="head"><div><h2>Percepção '+BETA+'</h2><div class="meta">Treine o ouvido em níveis. 8 de 10 libera o próximo nível.</div></div></div>'+
  '<div class="pmhud"><div class="pmrk"><b>'+r[1]+'</b><span>'+PS.xp+' XP'+(n?' · faltam '+(n[0]-PS.xp)+' para '+n[1]:'')+'</span><div class="pmbar"><i style="width:'+(n?Math.round(100*(PS.xp-r[0])/(n[0]-r[0])):100)+'%"></i></div></div>'+
   '<div class="pmst"><span class="big">🔥 '+(alive?PS.streak:0)+'</span><span>dia'+((alive?PS.streak:0)==1?'':'s')+' seguido'+((alive?PS.streak:0)==1?'':'s')+'</span></div>'+
   '<div class="pmst"><span class="big">'+Math.min(today,goal)+'/'+goal+'</span><span>meta de hoje</span><div class="pmbar"><i style="width:'+Math.min(100,Math.round(100*today/goal))+'%"></i></div></div></div>'+

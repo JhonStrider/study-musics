@@ -9,7 +9,7 @@ function lxHits(v){const ph=lxN(v);if(ph.length<8||ph.split(" ").length<2)return
  for(const id of ORDER){const x=LX.d[id];if(!x||!x.l)continue;if(x.l.includes(ph))A.push(id);else if(tk.length>=3&&tk.every(w=>x.l.includes(w)))B.push(id)}return A.concat(B)}
 function lxStatus(){const n=ORDER.length,f=ORDER.filter(k=>LX.d[k]&&LX.d[k].l).length,c=ORDER.filter(k=>LX.d[k]).length;
  if(!n)return"";if(c<n)return"Busca por trecho da letra: preparando neste aparelho ("+c+" de "+n+")…"+(navigator.onLine===false?" (sem internet agora)":"");
- return"Busca por trecho da letra: "+f+" de "+n+" músicas."}
+ return"Busca por trecho da letra (beta): "+f+" de "+n+" músicas."}
 async function lxOne(id){const s=BANK[id],t=lxN((s.n||s.t).replace(/\(.*?\)/g,"")),a=lxN(s.a||""),w2=t.split(" ").slice(0,2).join(" ");
  const r=await fetch("https://lrclib.net/api/search?q="+encodeURIComponent(t+" "+a));if(r.status==429)return"wait";if(!r.ok)return"err";
  const L=(await r.json()).filter(y=>y.plainLyrics&&lxN(y.trackName).startsWith(w2));

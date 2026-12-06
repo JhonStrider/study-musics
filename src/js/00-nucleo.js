@@ -1,14 +1,14 @@
 // Os dados ficam em db/musicas.json (banco, acordes em graus) e db/repertorios.json (repertórios por data).
 // A aplicação só lê esses arquivos; para editar o repertório, edite o JSON.
 const DB_MUSICAS="db/musicas.json",DB_REPERTORIOS="db/repertorios.json";
-let BANK={},SETS=[],PLAYED={},ORDER=[];
+let BANK={},SETS=[],PLAYED={},ORDER=[],LASTW=null,LASTV="",DBDATE="",CUIDAR=false;try{CUIDAR=localStorage.getItem("ss-cuidar")=="1"}catch(e){}
 const NF=["C","Db","D","Eb","E","F","Gb","G","Ab","A","Bb","B"],NS=["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"],I={C:0,"B#":0,"C#":1,Db:1,D:2,"D#":3,Eb:3,E:4,Fb:4,F:5,"E#":5,"F#":6,Gb:6,G:7,"G#":8,Ab:8,A:9,"A#":10,Bb:10,B:11,Cb:11};
 const md=x=>((x%12)+12)%12;
 const tn=(n,d,sh)=>{const i=md(I[n]+d);return sh?NS[i]:(i==6?"F#":NF[i])};
 const tr=(c,d,sh)=>c.replace(/(^|\/)([A-G][#b]?)/g,(m,p,n)=>I[n]==null?m:p+tn(n,d,sh));
 const R=["I","bII","II","bIII","III","IV","#IV","V","bVI","VI","bVII","VII"];
 const deg=(c,k)=>c.replace(/(^|\/)([A-G][#b]?)/g,(m,p,n)=>I[n]==null?m:p+R[md(I[n]-I[k])]);
-const MODES=["Acordes","Graus","Ambos"];
+const MODES=["Acordes","Graus","Acordes + graus"];
 const RX=/(^|\/)(b|#)?(VII|VI|V|IV|III|II|I)/g,RB={I:0,II:2,III:4,IV:5,V:7,VI:9,VII:11};
 const isCh=w=>/^(b|#)?(VII|VI|V|IV|III|II|I)(?![a-z])/.test(w)||/^(b|#)?(VII|VI|V|IV|III|II|I)m/.test(w);
 // grau -> acorde no tom (tônica s.o deslocada de d semitons)
@@ -19,9 +19,10 @@ function load(M,Rp){
  for(const [id,x] of Object.entries(M.musicas)){const tom=x.tom||"",mi=/m$/.test(tom);
   BANK[id]={t:x.titulo,n:x.nomeOficial,a:x.artista,o:tom?tom.replace(/m$/,""):null,mi:mi?1:0,od:x.tomPelosAcordes,sp:x.sustenidos,u:x.cifraclub,
    s:x.secoes?x.secoes.map(c=>[c.nome,c.deixa||"",c.graus.replace(/\s*;\s*/g,";").replace(/\s*\|\s*/g,"|"),c.repete,c.nota||""]):null,
-   tb:(x.secoes||[]).filter(c=>c.tab).map(c=>c.nome),raw:x.secoes||null,nc:x.semCifra,p:x.aConfirmar,pn:x.obs,al:x.apelidos||[]}}
+   tb:(x.secoes||[]).filter(c=>c.tab).map(c=>c.nome),raw:x.secoes||null,cf:x.conferida||null,bpm:x.bpm||null,nc:x.semCifra,p:x.aConfirmar,pn:x.obs,al:x.apelidos||[]}}
  SETS=Rp.repertorios.slice().sort((a,b)=>b.data.localeCompare(a.data)).map(r=>{const[y,mo,da]=r.data.split("-");
-  return{id:r.id,g:r.sala,iso:r.data,d:da+"/"+mo+"/"+y.slice(2),S:r.musicas.filter(i=>BANK[i.musica]).map(i=>({b:i.musica,k:i.tom||null,g:i.bloco||"",o:i.obs||""}))}});
+  return{id:r.id,g:r.sala,iso:r.data,d:da+"/"+mo+"/"+y.slice(2),S:r.musicas.filter(i=>BANK[i.musica]).map(i=>({b:i.musica,k:i.tom||null,g:i.bloco||"",o:i.obs||"",...(i.dinamica?{din:i.dinamica}:{})}))}});
+ DBDATE=M.atualizado||"";confApply();
  // edições feitas no aparelho (músicas puxadas na hora) e repertórios criados no app
  SETS.forEach(L=>{L.S0=L.S.map(x=>({...x}));try{const ov=localStorage.getItem("ss-ov-"+L.id);if(ov){L.S=JSON.parse(ov).filter(x=>BANK[x.b]);L.ov=1}}catch(e){}});
  try{JSON.parse(localStorage.getItem("ss-sets")||"[]").forEach(L=>{L.S=L.S.filter(x=>BANK[x.b]);L.loc=1;SETS.push(L)})}catch(e){}
@@ -51,24 +52,25 @@ function bars(l){const it=l.trim().split(/\s+/).filter(t=>t!="_").map(t=>{const 
  return B.map(b=>b.length?b.join(" "):"%").join(" | ")}
 const dedup=ws=>mode==1?ws.filter((w,i)=>!(isCh(w)&&i>0&&isCh(ws[i-1])&&simple(w)===simple(ws[i-1]))):ws;
 function line(l,d,s,sh){if(/~\d/.test(l))l=bars(l);
- return '<div class="ln">'+l.split("|").map(b=>'<span class="bar">'+dedup(b.trim().split(/\s+/)).map(w=>isCh(w)?chip(w,s,d,sh):w=="%"?'<span class="x rp" title="repete o acorde anterior">%</span>':'<span class="x">'+esc(w)+'</span>').join("")+'</span>').join("")+'</div>'}
+ return '<div class="ln">'+l.split("|").map(b=>'<span class="bar">'+dedup(b.trim().split(/\s+/)).map(w=>(isCh(w)&&(LASTW=w),0)||isCh(w)?chip(w,s,d,sh):w=="%"?(LASTW?'<span class="rpw" title="mesmo acorde do compasso anterior">'+chip(LASTW,s,d,sh)+'</span>':'<span class="x rp">%</span>'):'<span class="x">'+esc(w)+'</span>').join("")+'</span>').join("")+'</div>'}
 const pname=L=>L.g+" "+L.d.slice(0,5);
 function song(s,base,it){
  const d0=base+off,key=kn(s,d0),cp=mode!=1&&s.o?capo:0,d=d0-cp,sh=s.o?sharpOf(s,d):false;
- const fxp=s.fx?'<span class="pill lx" title="Mapa corrigido no Modo Ajuste, salvo só neste aparelho">ajustada aqui</span>':'';const pend=s.p?'<span class="pill warn" title="'+esc(s.pn||"Versão ainda não confirmada")+'">a confirmar</span>':'';
- let h='<div class="head"><div style="flex:1 1 300px"><h2>'+esc(s.t)+' '+pend+fxp+'</h2><div class="meta">'+esc([s.n?"“"+s.n+"”":"",s.a].filter(Boolean).join(" · "))+(s.o?' · original em '+s.o+(s.mi?"m":"")+(s.od?' (pelos acordes)':''):'')+'</div></div>'+(s.o?'<div class="tom">Tom <b>'+key+'</b>'+(cp?'<span class="capo">capo '+cp+'<br><small>formas de '+kn(s,d)+'</small></span>':'')+'</div>':'')+'<button class="fb" id="fbBtn" title="Avisar erro nesta música">Algo errado?</button>'+(s.s&&s.o?'<button class="fb" id="ajBtn" title="Tocar e corrigir o mapa">Ajustar tocando</button>':'')+'</div>';
+ const fxp=(s.fx?'<span class="pill lx" title="Mapa corrigido no Modo Ajuste, salvo só neste aparelho">ajustada aqui</span>':'')+cfPill(s);const pend=s.p?'<span class="pill warn" title="'+esc(s.pn||"Versão ainda não confirmada")+'">a confirmar</span>':'';
+ let h='<div class="head"><div style="flex:1 1 300px"><h2>'+esc(s.t)+' '+pend+fxp+'</h2><div class="meta">'+esc([s.n?"“"+s.n+"”":"",s.a].filter(Boolean).join(" · "))+(s.o?' · original em '+s.o+(s.mi?"m":"")+(s.od?' (pelos acordes)':''):'')+'</div></div>'+(s.o?'<div class="tom">Tom <b>'+key+'</b>'+(cp?'<span class="capo">capo '+cp+'<br><small>formas de '+kn(s,d)+'</small></span>':'')+'</div>':'')+'<button class="smb" id="smBtn" aria-label="Mais opções desta música">⋯</button></div>';
  if(it&&it.o)h+='<p class="dyn"><b>Dinâmica:</b> '+esc(it.o)+'</p>';
  if(s.pn)h+='<p class="note warnt">'+esc(s.pn)+'</p>';
  if(!s.s){h+='<p class="note">Ainda não tenho o mapa de acordes desta música.</p><div class="foot">'+(s.u?'<a href="https://www.cifraclub.com.br/'+s.u+'/" target="_blank" rel="noopener">Abrir no Cifra Club ↗</a>':'<a href="https://www.cifraclub.com.br/?q='+encodeURIComponent(s.n||s.t)+'" target="_blank" rel="noopener">Procurar no Cifra Club ↗</a>')+'<a href="https://www.youtube.com/results?search_query='+encodeURIComponent((s.n||s.t)+" "+(s.a||""))+'" target="_blank" rel="noopener">Procurar no YouTube ↗</a></div>'}
  else{
- h+=(s.o?mpHTML(s):'')+'<div class="grid">'+
- s.s.map(([lb,cue,ls,x,nt])=>'<section class="sec"><h3>'+esc(lb)+(cue?' <i>'+esc(cue)+'</i>':'')+(x?'<em>'+x+'</em>':'')+((s.tb||[]).includes(lb)?'<a class="tb" href="https://www.cifraclub.com.br/'+s.u+'/" target="_blank" rel="noopener" title="Tab no tom original ('+s.o+')">TAB ↗</a>':'')+'</h3>'+(nt?'<div class="nota">'+esc(nt)+'</div>':'')+
+ const din=it&&it.din||{};
+ h+=(s.o&&(MP.show===idOf(s)||MP.on&&MP.id==idOf(s))?mpHTML(s):'')+'<div class="grid">'+
+ s.s.map(([lb,cue,ls,x,nt])=>(LASTW=null,'')+'<section class="sec"><h3>'+esc(lb)+((din[lb]||[]).length?'<span class="dtags">'+din[lb].map(t=>'<b>'+esc(t)+'</b>').join("")+'</span>':'')+(cue?' <i>'+esc(cue)+'</i>':'')+(x?'<em>'+x+'</em>':'')+((s.tb||[]).includes(lb)?'<a class="tb" href="https://www.cifraclub.com.br/'+s.u+'/" target="_blank" rel="noopener" title="Tab no tom original ('+s.o+')">TAB ↗</a>':'')+'</h3>'+(nt?'<div class="nota">'+esc(nt)+'</div>':'')+
    (/→/.test(ls)?'<div class="note" style="margin:0">'+esc(ls.replace(/(\S+)$/,w=>isCh(w)&&mode!=1?fromDeg(w,s.o,d,sh):w))+'</div>':ls.split(";").map(l=>line(l,d,s,sh)).join(""))+'</section>').join("")+'</div>'+
- '<div class="riff"><h3>Meus riffs e anotações <span>Escreva ou cole a sua tab aqui; fica salvo neste aparelho.'+(s.tb&&s.tb.length?' A tab do Cifra Club está no tom original ('+s.o+(s.mi?'m':'')+').':'')+'</span><button id="cp">Copiar</button></h3><textarea id="nt" spellcheck="false" autocapitalize="off" autocorrect="off" placeholder="e|----------------|&#10;B|----------------|&#10;G|----------------|&#10;D|----------------|&#10;A|----------------|&#10;E|----------------|"></textarea></div>'+
+ '<details class="mais" id="mais"><summary>Mais desta música: riffs, Cifra Club, quando foi tocada</summary><div class="riff"><h3>Meus riffs e anotações <span>Escreva ou cole a sua tab aqui; fica salvo neste aparelho.'+(s.tb&&s.tb.length?' A tab do Cifra Club está no tom original ('+s.o+(s.mi?'m':'')+').':'')+'</span><button id="cp">Copiar</button></h3><textarea id="nt" spellcheck="false" autocapitalize="off" autocorrect="off" placeholder="e|----------------|&#10;B|----------------|&#10;G|----------------|&#10;D|----------------|&#10;A|----------------|&#10;E|----------------|"></textarea></div>'+
  '<div class="foot"><a href="https://www.cifraclub.com.br/'+s.u+'/#key='+md(I[s.o]+d-9)+'" target="_blank" rel="noopener">Abrir cifra completa com letra no Cifra Club ('+esc(key)+') ↗</a></div>'}
- if(s.o)h+=emenda(s,d0);
  const pl=PLAYED[idOf(s)]||[];
- if(pl.length)h+='<div class="played"><h3>Tocada em</h3><div class="chips2">'+pl.map(p=>'<button data-li="'+p.li+'" data-i="'+p.i+'">'+esc(pname(SETS[p.li]))+(p.k?' · <b>'+esc(p.k)+'</b>':'')+'</button>').join("")+'</div></div>';
+ if(pl.length)h+=(s.s?'':'<details class="mais" id="mais"><summary>Quando foi tocada</summary>')+'<div class="played"><h3>Tocada em</h3><div class="chips2">'+pl.map(p=>'<button data-li="'+p.li+'" data-i="'+p.i+'">'+esc(pname(SETS[p.li]))+(p.k?' · <b>'+esc(p.k)+'</b>':'')+'</button>').join("")+'</div></div>'+(s.s?'':'</details>');
+ if(s.s)h+='</details>';
  if(off)h+='<p class="note">Transposição extra ativa: '+(off>0?"+":"")+off*0.5+' tom. <button id="rst">Zerar</button></p>';
  return h}
 const idOf=s=>Object.keys(BANK).find(k=>BANK[k]===s);
@@ -78,16 +80,15 @@ function after(s){
  document.getElementById("cp").onclick=async e=>{try{await navigator.clipboard.writeText(nt.value);e.target.textContent="Copiado"}catch(_){nt.select()}}}
  const r=document.getElementById("rst");if(r)r.onclick=()=>{off=0;save();render()};
  m.querySelectorAll(".played button").forEach(b=>b.onclick=()=>{view="set";li=+b.dataset.li;cur=+b.dataset.i;render();scrollTo(0,0)});
- const fb=document.getElementById("fbBtn");if(fb)fb.onclick=()=>fbDlg(s);
- if(MP.on&&MP.id!=idOf(s))mpStop();if(s.s&&s.o)mpBind(s,view=="set"?CS().sh:0);
- const ab=document.getElementById("ajBtn");if(ab)ab.onclick=()=>ajOpen(s,view=="set"?CS().sh:0);
- m.querySelectorAll(".emenda button").forEach(b=>b.onclick=()=>emendar(b.dataset.b,b.dataset.k));
+ const sm=document.getElementById("smBtn");if(sm)sm.onclick=()=>songMenu(s);
+ if(MP.on&&MP.id!=idOf(s))mpStop();if(s.s&&s.o)mpBind(s,view=="set"?CS().sh:0);track("musica");
  secI=-1;
  m.classList.remove("in");void m.offsetWidth;m.classList.add("in")}
-function tabs(){document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.v==(view=="song"?"bank":view)))}
+const tabOf=v=>v=="song"?"bank":v=="studio"||v=="treino"||v=="estudar"?"estudar":v;
+function tabs(){document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.v==tabOf(view)));const c=document.querySelector('#tabs [data-v="cuidar"]');if(c)c.hidden=!CUIDAR;updVer()}
 function render(){
  document.documentElement.style.setProperty("--fs",fs*(culto?1.35:1));
- document.getElementById("mode").textContent=MODES[mode];tabs();updCtl();document.body.dataset.v=view;if(MP.on&&view!="set"&&view!="song")mpStop();if(aj){ajView();return}
+ document.getElementById("mode").textContent=MODES[mode];tabs();updCtl();document.body.dataset.v=view;if(view!=LASTV){LASTV=view;track("tela:"+view)}if(MP.on&&view!="set"&&view!="song")mpStop();if(aj){ajView();return}
  const p=document.getElementById("prev"),n=document.getElementById("next");
  if(view=="set"){
   const L=SETS[li],S=L.S;if(cur>=S.length)cur=0;
@@ -118,7 +119,7 @@ function render(){
   p.textContent=i>0?"‹ "+BANK[bl[i-1]].t:"‹";p.disabled=i<=0;
   n.textContent=i>=0&&i<bl.length-1?BANK[bl[i+1]].t+" ›":"Fim";n.disabled=i<0||i>=bl.length-1;
   hs("#m/"+bid);
- }else if(view=="studio"){stView()}else if(view=="treino"){pmView()}}
+ }else if(view=="studio"){stView()}else if(view=="treino"){pmView()}else if(view=="estudar"){estView()}else if(view=="cuidar"){cuView()}}
 function list(){
  const cu=ccHit(q);if(cu){q="";bid=cu;view="song";render();scrollTo(0,0);return}
  const t=nrm(q).trim().split(/\s+/).filter(Boolean);
@@ -157,5 +158,7 @@ const fromHash=()=>{const h=decodeURIComponent(location.hash);let r;
  else if(r=h.match(/^#banco(?:\?q=(.*))?$/)){view="bank";q=r[1]||""}
  else if(h=="#estudio"){view="studio"}
  else if(h=="#percepcao"){view="treino"}
+ else if(h=="#estudar"){view="estudar"}
+ else if(h=="#cuidar"){view=CUIDAR?"cuidar":"set"}
  else if(r=location.hash.match(/^#s=([\w-]+)$/)){const i=importSet(r[1]);if(i>=0){view="set";li=i;cur=0}}};
 addEventListener("hashchange",()=>{fromHash();if(kOn)toggleK(false,true);render()});

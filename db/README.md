@@ -45,6 +45,8 @@ Para mudar um repertório ou corrigir uma música, edite o JSON e faça o commit
   - `aConfirmar` e `obs`: versão ainda não confirmada.
   - `semCifra`: ainda não tem mapa de acordes.
   - `bpm`: andamento, usado no **Ouvir o mapa** (sem ele, o app começa em 72 e cada aparelho guarda o que for ajustado).
+- `conferida` (opcional): `{"por": "Nome", "em": "2026-12-06"}`. Marca que alguém tocou o mapa inteiro e conferiu. O app mostra o selo **conferida**; sem ele, mostra **não conferida**.
+- `bpm` (opcional): andamento, usado no **Ouvir o mapa**.
 - `apelidos` serve para a busca. Escreva em minúsculas e sem acento. Pode ser um trecho que o grupo usa para lembrar a música (o botão **Já sei qual é** do app manda esses trechos no WhatsApp).
 - Só harmonia, sem letra.
 
@@ -68,6 +70,7 @@ Para mudar um repertório ou corrigir uma música, edite o JSON e faça o commit
 
 - `sala`: `Quarta`, `Sexta` ou `Geral`.
 - `tom`: o tom tocado naquele dia. Sem `tom`, a música fica no tom original.
+- `dinamica` (opcional): o que acontece em cada parte naquele dia, pelo nome da parte. Ex.: `{"Verso": ["Só voz"], "Refrão": ["Cresce"]}`. Valores usados pelo app: Só voz, Entra banda, Suave, Cresce, Para tudo, Repete, Final.
 - `obs` (opcional): dinâmica daquela música naquele dia (ex.: `"começa só teclado, sobe no 2º refrão"`). Aparece em destaque em cima do mapa.
 - A ordem das músicas no arquivo é a ordem no culto.
 

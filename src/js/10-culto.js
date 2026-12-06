@@ -13,7 +13,7 @@ const okey=t=>t.o?t.o+(t.mi?"m":""):"";
 const KEYS=NF.map(n=>n=="Gb"?"F#":n);
 
 // pedal / setas para baixo: passa de seção em seção; depois da última, vai para a próxima música
-function step(dir){const ss=[...m.querySelectorAll(".sec")];
+function step(dir){track("pedal");const ss=[...m.querySelectorAll(".sec")];
  if(!ss.length){go(cur+dir);return}
  const n=secI+dir;
  if(n>=ss.length){if(view=="set"&&cur<SETS[li].S.length-1||view=="song")go(cur+1);return}
@@ -30,7 +30,7 @@ function emenda(s,d0){const kk=md(I[s.o]+d0),me=idOf(s),here=new Set(view=="set"
   if(k)R.push({id,k,n:(PLAYED[id]||[]).length})}
  if(!R.length)return"";
  R.sort((a,b)=>b.n-a.n||BANK[a.id].t.localeCompare(BANK[b.id].t,"pt"));
- return '<details class="emenda"><summary>Emendar: músicas que cabem em <b>'+esc(kn(s,d0))+'</b> <span>('+R.length+')</span></summary><div class="chips2">'+
+ return '<details class="emenda"><summary>Músicas que cabem em <b>'+esc(kn(s,d0))+'</b> <span>('+R.length+')</span></summary><div class="chips2">'+
   R.slice(0,10).map(x=>'<button data-b="'+x.id+'" data-k="'+esc(x.k)+'">'+esc(BANK[x.id].t)+' · <b>'+esc(x.k)+'</b></button>').join("")+'</div>'+
   '<p class="meta">'+(view=="set"?'Toque para colocar logo depois desta música.':'Toque para abrir.')+'</p></details>'}
 function emendar(b,k){if(view!="set"){bid=b;view="song";render();scrollTo(0,0);return}addToSet(b,k)}
@@ -38,7 +38,7 @@ function emendar(b,k){if(view!="set"){bid=b;view="song";render();scrollTo(0,0);r
 // guardar mudanças feitas no aparelho
 function saveSet(L){try{if(L.loc)localStorage.setItem("ss-sets",JSON.stringify(SETS.filter(x=>x.loc).map(x=>({id:x.id,g:x.g,iso:x.iso,d:x.d,S:x.S}))));
  else{localStorage.setItem("ss-ov-"+L.id,JSON.stringify(L.S));L.ov=1}}catch(e){}}
-function addToSet(b,k){const L=SETS[li],t=BANK[b],at=L.S.length?cur+1:0;if(k==okey(t))k=null;
+function addToSet(b,k){track("mais");const L=SETS[li],t=BANK[b],at=L.S.length?cur+1:0;if(k==okey(t))k=null;
  L.S.splice(at,0,{b,k,g:L.S[cur]?.g||"",o:""});saveSet(L);reindex();li=SETS.indexOf(L);cur=at;closeDlg();render();scrollTo(0,0)}
 
 // puxar música: busca por texto ou voz, depois escolhe o tom
@@ -67,31 +67,42 @@ function keyPick(b,cb){const t=BANK[b];if(!t.o){closeDlg();cb(b,null);return}
 function fbDlg(s){const id=idOf(s),tipos=["Acorde errado","Tom errado","Outra versão","Falta parte","Outro"];
  openDlg('<h3>Algo errado em “'+esc(s.t)+'”?</h3><div class="chips2 tp">'+tipos.map((t,i)=>'<button type="button" data-t="'+t+'"'+(i?'':' class="on"')+'>'+t+'</button>').join("")+'</div>'+
  (s.s?'<label class="lb">Onde<select id="fbS" class="inp"><option value="">Música toda</option>'+s.s.map(x=>'<option>'+esc(x[0])+'</option>').join("")+'</select></label>':'')+
- '<label class="lb">O que está errado<textarea id="fbT" class="inp" rows="3" placeholder="Ex.: no refrão o 3º compasso é 6, não 4"></textarea></label><div class="acts"><button type="button" class="go" id="fbGo">Enviar no WhatsApp</button></div>',d=>{
+ '<label class="lb">O que está errado<textarea id="fbT" class="inp" rows="3" placeholder="Ex.: no refrão o 3º compasso é 6, não 4"></textarea></label><div class="acts"><button type="button" class="go" id="fbGo">Enviar</button></div>',d=>{
   d.querySelectorAll(".tp button").forEach(b=>b.onclick=()=>d.querySelectorAll(".tp button").forEach(x=>x.classList.toggle("on",x==b)));
   d.querySelector("#fbGo").onclick=()=>{const t=d.querySelector(".tp .on").dataset.t,se=d.querySelector("#fbS")?.value,tx=d.querySelector("#fbT").value.trim(),base=view=="set"?CS().sh:0;
-   wa("⚠️ "+t+": "+s.t+(se?" ("+se+")":"")+(s.o?"\nTom: "+kn(s,base+off):"")+(tx?"\n"+tx:"")+"\n"+SITE+"#m/"+id);closeDlg()}})}
+   const tom=s.o?kn(s,base+off):"";track("erro");
+   sendDlg("[correção] "+s.t+": "+t.toLowerCase()+(se?" ("+se+")":""),"**Música:** "+s.t+" (`"+id+"`)\n**Problema:** "+t+(se?"\n**Parte:** "+se:"")+(tom?"\n**Tom em que estava:** "+tom:"")+(tx?"\n\n"+tx:"")+"\n\n"+SITE+"#m/"+id+"\n\n_Enviado pelo app (versão "+APP_VERSION+")._",
+    "⚠️ "+t+": "+s.t+(se?" ("+se+")":"")+(tom?"\nTom: "+tom:"")+(tx?"\n"+tx:"")+"\n"+SITE+"#m/"+id)}})}
 
 // "Como foi?" — retorno rápido depois do culto
-function comoFoi(){const L=SETS[li];let nota=0;
+// "Como foi?" — relatório do culto: serve também para validar o app (beta) com a equipe
+function comoFoi(){const L=SETS[li];let nota=0,dnv="";
  openDlg('<h3>Como foi? '+esc(L.d+" · "+salaN(L.g))+'</h3><p class="meta">Nota do louvor</p><div class="chips2 sc">'+[1,2,3,4,5].map(n=>'<button type="button" data-n="'+n+'">'+n+'</button>').join("")+'</div>'+
- '<label class="lb">O que funcionou<textarea id="cfA" class="inp" rows="2"></textarea></label><label class="lb">O que ajustar na próxima<textarea id="cfB2" class="inp" rows="2"></textarea></label><div class="acts"><button type="button" class="go" id="cfGo">Enviar no WhatsApp</button></div>',d=>{
+ '<label class="lb">O que funcionou<textarea id="cfA" class="inp" rows="2"></textarea></label><label class="lb">O que ajustar na próxima<textarea id="cfB2" class="inp" rows="2"></textarea></label>'+
+ '<h3 class="sub3">Sobre o app '+BETA+'</h3><label class="lb">Algum mapa estava errado?<select id="cfM" class="inp"><option value="">Nenhum</option>'+L.S.map(x=>'<option>'+esc(BANK[x.b].t)+'</option>').join("")+'</select></label>'+
+ '<label class="lb">Algo na tela atrapalhou ou faltou?<textarea id="cfT" class="inp" rows="2" placeholder="Ex.: toquei no botão errado ao passar de música"></textarea></label>'+
+ '<p class="lb">Usaria o app de novo no culto?</p><div class="chips2 dn"><button type="button" data-v="Sim">Sim</button><button type="button" data-v="Talvez">Talvez</button><button type="button" data-v="Não">Não</button></div>'+
+ '<label class="ckl"><input type="checkbox" id="cfU" checked> Incluir resumo de uso deste aparelho</label>'+
+ '<div class="acts"><button type="button" class="go" id="cfGo">Enviar</button></div>',d=>{
   d.querySelectorAll(".sc button").forEach(b=>b.onclick=()=>{nota=+b.dataset.n;d.querySelectorAll(".sc button").forEach(x=>x.classList.toggle("on",+x.dataset.n<=nota))});
-  d.querySelector("#cfGo").onclick=()=>{const a=d.querySelector("#cfA").value.trim(),b=d.querySelector("#cfB2").value.trim();
-   wa("📋 Como foi: "+salaN(L.g)+" "+L.d+(nota?"\nNota: "+nota+"/5":"")+(a?"\n✅ "+a:"")+(b?"\n🔧 "+b:""));closeDlg()}})}
+  d.querySelectorAll(".dn button").forEach(b=>b.onclick=()=>{dnv=b.dataset.v;d.querySelectorAll(".dn button").forEach(x=>x.classList.toggle("on",x==b))});
+  d.querySelector("#cfGo").onclick=()=>{const v=i=>d.querySelector(i).value.trim(),a=v("#cfA"),b=v("#cfB2"),mp=v("#cfM"),tl=v("#cfT"),u=usoTxt();
+   const usoL=d.querySelector("#cfU").checked&&u.top.length?"Uso: "+u.top.slice(0,8).map(([k,n])=>usoNome(k)+" "+n).join(", "):"";
+   const txt=(nota?"Nota: "+nota+"/5\n":"")+(a?"✅ "+a+"\n":"")+(b?"🔧 "+b+"\n":"")+"\nApp (beta):\n• Mapa errado: "+(mp||"nenhum")+(tl?"\n• Tela: "+tl:"")+(dnv?"\n• Usaria de novo: "+dnv:"")+(usoL?"\n• "+usoL:"")+"\n• Versão "+APP_VERSION;
+   sendDlg("[culto] "+L.d+" · "+salaN(L.g),txt,"📋 Como foi: "+salaN(L.g)+" "+L.d+"\n"+txt)}})}
 
 // repertório compartilhável por link (#s=...)
 const b64e=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
 const b64d=c=>JSON.parse(decodeURIComponent(escape(atob(c.replace(/-/g,"+").replace(/_/g,"/")))));
-const encSet=L=>b64e({g:L.g,d:L.iso,S:L.S.map(x=>[x.b,x.k||"",x.g||"",x.o||""])});
+const encSet=L=>b64e({g:L.g,d:L.iso,S:L.S.map(x=>[x.b,x.k||"",x.g||"",x.o||"",...(x.din?[x.din]:[])])});
 function importSet(code){try{const o=b64d(code);if(!o||!/^\d{4}-\d\d-\d\d$/.test(o.d)||!Array.isArray(o.S))return -1;
- const S=o.S.filter(x=>BANK[x[0]]).map(x=>({b:x[0],k:x[1]||null,g:x[2]||"",o:x[3]||""}));
+ const S=o.S.filter(x=>BANK[x[0]]).map(x=>({b:x[0],k:x[1]||null,g:x[2]||"",o:x[3]||"",...(x[4]?{din:x[4]}:{})}));
  const same=SETS.findIndex(L=>L.loc&&L.iso==o.d&&L.g==o.g&&JSON.stringify(L.S)==JSON.stringify(S));if(same>=0)return same;
  const L={id:"local-"+Date.now().toString(36),g:o.g,iso:o.d,d:dOf(o.d),S,loc:1};SETS.push(L);saveSet(L);reindex();return SETS.indexOf(L)}catch(e){return -1}}
 function enviar(){const L=SETS[li];let lg=null,t="🎵 Repertório "+salaN(L.g)+" · "+L.d+"\n";
  L.S.forEach((x,i)=>{const s=BANK[x.b];if(x.g&&x.g!=lg){t+="\n*"+x.g+"*\n";lg=x.g}t+=(i+1)+". "+s.t+((x.k||okey(s))?" ("+(x.k||okey(s))+")":"")+(x.o?" · "+x.o:"")+"\n"});
  t+="\n"+SITE+(L.loc||L.ov?"#s="+encSet(L):"#r/"+L.id+"/1");wa(t)}
-function repJSON(L){return{id:L.loc?L.iso+"-"+String(L.g).toLowerCase():L.id,sala:L.g,data:L.iso,musicas:L.S.map(x=>{const o={musica:x.b};if(x.k)o.tom=x.k;if(x.g)o.bloco=x.g;if(x.o)o.obs=x.o;return o})}}
+function repJSON(L){return{id:L.loc?L.iso+"-"+String(L.g).toLowerCase():L.id,sala:L.g,data:L.iso,musicas:L.S.map(x=>{const o={musica:x.b};if(x.k)o.tom=x.k;if(x.g)o.bloco=x.g;if(x.o)o.obs=x.o;if(x.din)o.dinamica=x.din;return o})}}
 
 // criar e editar repertório no próprio app
 function novo(){const td=new Date(),iso=new Date(td-td.getTimezoneOffset()*6e4).toISOString().slice(0,10);
@@ -103,7 +114,7 @@ function editor(){const L=SETS[li],W=L.S.map(x=>({...x}));let delArm=false;
   '<ol class="ed">'+W.map((x,i)=>{const t=BANK[x.b];return '<li data-i="'+i+'"><div class="et"><b>'+esc(t.t)+'</b><span><button type="button" data-a="up"'+(i?'':' disabled')+' aria-label="Subir">↑</button><button type="button" data-a="dn"'+(i<W.length-1?'':' disabled')+' aria-label="Descer">↓</button><button type="button" data-a="rm" aria-label="Tirar">×</button></span></div>'+
    '<div class="ef"><select data-f="k" class="inp" title="Tom">'+["",...KEYS.flatMap(n=>[n,n+"m"])].map(k=>'<option value="'+k+'"'+(k==(x.k||"")?' selected':'')+'>'+(k||"Original"+(t.o?" ("+okey(t)+")":""))+'</option>').join("")+'</select>'+
    '<input data-f="g" class="inp" placeholder="Bloco" value="'+esc(x.g||"")+'"><input data-f="o" class="inp wide" placeholder="Dinâmica (ex.: só teclado no início, sobe no 2º refrão)" value="'+esc(x.o||"")+'"></div></li>'}).join("")+'</ol>'+
-  '<div class="acts"><button type="button" id="eAdd">+ Música</button><button type="button" class="go" id="eSv">Salvar</button>'+(L.ov?'<button type="button" id="eUn">Desfazer edições</button>':'')+(L.loc?'<button type="button" id="eDel" class="danger">Apagar</button>':'')+'<button type="button" id="eCp">Copiar para o banco</button></div>',d=>{
+  '<div class="acts"><button type="button" id="eAdd">+ Música</button><button type="button" class="go" id="eSv">Salvar</button>'+(L.ov?'<button type="button" id="eUn">Desfazer edições</button>':'')+(L.loc?'<button type="button" id="eDel" class="danger">Apagar</button>':'')+'<button type="button" id="eCp">Gerar texto para o banco</button></div>',d=>{
    const sync=()=>d.querySelectorAll(".ed li").forEach(n=>{const x=W[+n.dataset.i];n.querySelectorAll("[data-f]").forEach(f=>{const v=f.value.trim();x[f.dataset.f]=f.dataset.f=="k"?(v&&v!=okey(BANK[x.b])?v:null):v})});
    d.querySelectorAll(".ed [data-a]").forEach(b=>b.onclick=()=>{sync();const i=+b.closest("li").dataset.i,a=b.dataset.a;
     if(a=="rm")W.splice(i,1);else{const j=a=="up"?i-1:i+1;[W[i],W[j]]=[W[j],W[i]]}draw()});
@@ -123,7 +134,7 @@ function updCtl(){const cb=document.getElementById("capoB");if(cb){cb.textConten
  document.body.classList.toggle("culto",culto);if(culto)document.documentElement.dataset.theme="dark";else delete document.documentElement.dataset.theme;
  const cu=document.getElementById("culto");if(cu){cu.textContent=culto?"Sair":"Modo Culto";cu.classList.toggle("on",culto)}}
 document.getElementById("capoB").onclick=()=>{capo=(capo+1)%8;try{localStorage.setItem("ss-capo",capo)}catch(e){}render()};
-document.getElementById("culto").onclick=()=>{culto=!culto;try{localStorage.setItem("ss-culto",culto?"1":"0")}catch(e){}if(culto){wakeOn();if(kOn)toggleK(false,true);if(view=="bank")view="set"}render();scrollTo(0,0)};
+document.getElementById("culto").onclick=()=>{culto=!culto;if(culto)track("culto");try{localStorage.setItem("ss-culto",culto?"1":"0")}catch(e){}if(culto){wakeOn();if(kOn)toggleK(false,true);if(view=="bank")view="set"}render();scrollTo(0,0)};
 
 // funciona sem internet depois da primeira visita (GitHub Pages)
 // nova versão: o service worker novo assume sozinho; o app só avisa (nunca recarrega no meio do culto)

@@ -35,7 +35,7 @@ function ajName(dg){return fromDeg(dg,aj.s.o,aj.d,aj.sh)}
 function ajChip(t,si,li,ti,cur){const c=ajName(t.c),g=simple(t.c)+(isMinD(t.c)?"m":"");
  return '<button type="button" class="ajt'+(cur?" cur":"")+(t.ch?" chg":t.ok?" okd":"")+'" data-s="'+si+'" data-l="'+li+'" data-t="'+ti+'">'+esc(mode==1?simple(t.c):c)+(mode!=1?'<small>'+esc(g)+'</small>':'')+'</button>'}
 function ajHTML(){const s=aj.s,cur=ajTok();
- let h='<div class="head"><div style="flex:1 1 300px"><h2>Ajustar: '+esc(s.t)+'</h2><div class="meta">Toque no tom <b>'+esc(kn(s,aj.d))+'</b>. Verde = conferido, laranja = mudou.</div></div></div>'+
+ let h='<div class="head"><div style="flex:1 1 300px"><h2>Ajustar: '+esc(s.t)+' '+BETA+'</h2><div class="meta">Toque no tom <b>'+esc(kn(s,aj.d))+'</b>. Verde = conferido, laranja = mudou.</div></div></div>'+
  '<div class="ajp"><div class="ajm"><button type="button" data-m="passo" class="'+(aj.mode=="passo"?"on":"")+'">Passo a passo</button><button type="button" data-m="corrido" class="'+(aj.mode=="corrido"?"on":"")+'">Corrido</button>'+
  '<button type="button" id="ajL" class="go">'+(aj.on?"Pausar":"Escutar")+'</button><label class="ajb"><input type="checkbox" id="ajB"'+(aj.bass?" checked":"")+'> baixo</label></div>'+
  '<div class="ajh"><span class="lbl">Ouvi</span><b id="ajHeard">'+(aj.det?esc(ajName(aj.det.dg)):"–")+'</b><small id="ajHd">'+(aj.det?esc(simple(aj.det.dg)+(isMinD(aj.det.dg)?"m":"")):(aj.on?"toque um acorde":"toque em Escutar"))+'</small><div class="lvl"><i id="ajLv"></i></div></div>'+
@@ -44,7 +44,7 @@ function ajHTML(){const s=aj.s,cur=ajTok();
  '<span class="ajman"><input id="ajMan" class="inp" placeholder="Corrigir: 6m, 4, b7, Am…" autocomplete="off" autocapitalize="off"><button type="button" id="ajManB">OK</button></span></div></div>'+
  '<div class="grid">'+aj.S.map((S,si)=>'<section class="sec'+(si==aj.sec?" now":"")+'"><h3>'+esc(S.nm)+'<button type="button" class="ajrw" data-s="'+si+'">'+(S.rw?"Regravando…":"Regravar do zero")+'</button></h3>'+
   S.lines.map((l,li)=>'<div class="ln ajln">'+l.map((t,ti)=>t.fx?(t.c=="_"?'':'<span class="x">'+esc(t.c)+'</span>'):ajChip(t,si,li,ti,cur===t)).join("")+(S.rw&&si==aj.sec&&li==S.lines.length-1?'<span class="x">…</span>':'')+'</div>').join("")+'</section>').join("")+'</div>'+
- '<div class="acts ajf"><button type="button" class="go" id="ajSv">Salvar ajuste</button><button type="button" id="ajCp">Copiar para o banco</button><button type="button" id="ajWa">Enviar no WhatsApp</button>'+(s.fx?'<button type="button" id="ajUn">Voltar ao original do banco</button>':'')+'<button type="button" id="ajX">Sair</button></div>';
+ '<div class="acts ajf"><button type="button" class="go" id="ajSv">Salvar ajuste</button><button type="button" id="ajCp">Gerar texto para o banco</button><button type="button" id="ajWa">Enviar para o banco</button>'+(s.fx?'<button type="button" id="ajUn">Voltar ao original do banco</button>':'')+'<button type="button" id="ajX">Sair</button></div>';
  return h}
 function ajView(){sub.innerHTML='<button id="ajBack">‹ Sair do ajuste</button>';document.getElementById("ajBack").onclick=ajExit;
  set.hidden=true;document.querySelector("nav.pg").hidden=true;m.innerHTML=ajHTML();
@@ -96,7 +96,7 @@ function ajSave(){const G=ajGraus(),s=aj.s;try{localStorage.setItem("ss-fix-"+aj
 function ajUndo(){try{localStorage.removeItem("ss-fix-"+aj.id)}catch(e){}const s=aj.s;s.s=s.s0.map(c=>c.slice());delete s.fx;ajOpen(s,aj.d-off)}
 function ajJSON(){const G=ajGraus(),raw=aj.s.raw||[];return JSON.stringify({[aj.id]:{secoes:raw.map((c,i)=>({...c,graus:G[i]}))}},null,2)}
 async function ajCopy(e){const j=ajJSON(),b=document.getElementById("ajCp");try{await navigator.clipboard.writeText(j);b.textContent="Copiado ✓ (troque as secoes no musicas.json)"}catch(_){b.textContent="Não deu para copiar"}}
-function ajWa(){const G=ajGraus();wa("🎸 Ajuste em "+aj.s.t+" ("+aj.id+")\n"+aj.S.map((S,i)=>S.nm+": "+G[i]).join("\n")+"\n"+SITE+"#m/"+aj.id)}
+function ajWa(){const G=ajGraus();sendDlg("[ajuste] "+aj.s.t,"Mapa corrigido tocando (Ajustar tocando). Atualize a entrada `"+aj.id+"` em db/musicas.json:\n\n```json\n"+ajJSON()+"\n```\n\n"+SITE+"#m/"+aj.id,"🎸 Ajuste em "+aj.s.t+" ("+aj.id+")\n"+aj.S.map((S,i)=>S.nm+": "+G[i]).join("\n")+"\n"+SITE+"#m/"+aj.id)}
 function ajExit(){if(aj.dirty&&!aj.arm){aj.arm=true;const b=document.getElementById("ajX");if(b){b.textContent="Sair sem salvar? Toque de novo";b.classList.add("danger")}return}
  ajStop(false);const id=aj.id;aj=null;if(view!="set"){view="song";bid=id}render();scrollTo(0,0)}
 function ajKey(e){const k=e.key;

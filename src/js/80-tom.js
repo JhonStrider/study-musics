@@ -84,4 +84,4 @@ function liveStop(){live.on=false;clearInterval(live.tm);live.st?.getTracks().fo
 let wl=null;async function wakeOn(){try{wl=await navigator.wakeLock?.request("screen")}catch(e){}}
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")wakeOn()});
 addEventListener("click",()=>{if(!wl)wakeOn()},{once:true});
-function toggleK(on,quiet){if(!on&&live.on)liveStop();kOn=on;K.hidden=!on;m.hidden=on;document.getElementById("sub").hidden=on;set.hidden=on||view!="set";document.querySelector("nav.pg").hidden=on;document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",on?b.dataset.v=="k":b.dataset.v==(view=="song"?"bank":view)));if(on)renderK();else if(!quiet)render();scrollTo(0,0)}
+function toggleK(on,quiet){if(!on&&live.on)liveStop();kOn=on;K.hidden=!on;m.hidden=on;document.getElementById("sub").hidden=on;set.hidden=on||view!="set";document.querySelector("nav.pg").hidden=on;document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",on?b.dataset.v=="k":b.dataset.v==tabOf(view)));if(on)renderK();else if(!quiet)render();scrollTo(0,0)}
