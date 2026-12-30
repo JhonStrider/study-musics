@@ -1,8 +1,55 @@
 {
  "versao": 1,
- "atualizado": "2026-11-26",
+ "atualizado": "2026-12-30",
  "sobre": "Repertórios por data. 'musica' é o id em musicas.json; 'tom' é o tom tocado naquele dia (vazio = tom original).",
  "repertorios": [
+  {
+   "id": "2026-12-30-quarta",
+   "sala": "Quarta",
+   "data": "2026-12-30",
+   "musicas": [
+    {
+     "musica": "me-derramar",
+     "tom": "G",
+     "bloco": "Devocional"
+    },
+    {
+     "musica": "gratitude",
+     "tom": "G",
+     "bloco": "Devocional"
+    },
+    {
+     "musica": "te-agradeco",
+     "tom": "G",
+     "bloco": "Devocional"
+    },
+    {
+     "musica": "10-000-razoes",
+     "bloco": "Intercessão"
+    },
+    {
+     "musica": "aclame-ao-senhor",
+     "tom": "A",
+     "bloco": "Adoração"
+    },
+    {
+     "musica": "sou-grato-por-seu-amor",
+     "tom": "A",
+     "bloco": "Adoração"
+    },
+    {
+     "musica": "bondade-de-deus",
+     "tom": "A",
+     "bloco": "Adoração",
+     "obs": "Medley: emenda com Consagração"
+    },
+    {
+     "musica": "a-honra-a-gloria-a-forca",
+     "tom": "A",
+     "bloco": "Adoração"
+    }
+   ]
+  },
   {
    "id": "2026-11-25-quarta",
    "sala": "Quarta",
